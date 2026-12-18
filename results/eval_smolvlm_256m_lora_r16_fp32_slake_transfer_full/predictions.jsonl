@@ -1,0 +1,1061 @@
+{"sample_id": "slake_test_0", "question": "What modality is used to take this image?", "gold": "ct", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_1", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_2", "question": "What is the main organ in the image?", "gold": "lung, spinal cord", "pred": "heart", "answer_type": "open"}
+{"sample_id": "slake_test_3", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_4", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_5", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_6", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_7", "question": "What diseases are included in the picture?", "gold": "lung cancer", "pred": "koehler anemia", "answer_type": "closed"}
+{"sample_id": "slake_test_8", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_9", "question": "Where is/are the abnormality located?", "gold": "left lung, right", "pred": "left kidney", "answer_type": "open"}
+{"sample_id": "slake_test_10", "question": "Which is the biggest in this image,lung,liver or heart?", "gold": "lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_11", "question": "What modality is used to take this image?", "gold": "ct", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_12", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_13", "question": "What is the main organ in the image?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_14", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_15", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_16", "question": "Does the picture contain lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_17", "question": "What diseases are included in the picture?", "gold": "lung cancer", "pred": "heart disease", "answer_type": "closed"}
+{"sample_id": "slake_test_18", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_19", "question": "Where is/are the abnormality located?", "gold": "left lung, right", "pred": "right heart", "answer_type": "open"}
+{"sample_id": "slake_test_20", "question": "Which is the biggest in this image,lung,liver or heart?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_21", "question": "What modality is used to take this image?", "gold": "ct", "pred": "xray", "answer_type": "closed"}
+{"sample_id": "slake_test_22", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_23", "question": "What is the main organ in the image?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_24", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_25", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_26", "question": "Does the picture contain lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_27", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_28", "question": "What diseases are included in the picture?", "gold": "lung cancer", "pred": "pneumonia", "answer_type": "closed"}
+{"sample_id": "slake_test_29", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_30", "question": "Where is/are the abnormality located?", "gold": "right lung, left", "pred": "left kidney", "answer_type": "open"}
+{"sample_id": "slake_test_31", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_32", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_33", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_34", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "tuberculosis", "answer_type": "closed"}
+{"sample_id": "slake_test_35", "question": "Where is/are the abnormality located?", "gold": "center", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_36", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_37", "question": "Which organ is abnormal, heart or lung?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_38", "question": "What modality is used to take this image?", "gold": "mri", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_39", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_40", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "normal", "answer_type": "closed"}
+{"sample_id": "slake_test_41", "question": "Is there any abnormality in the spleen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_42", "question": "Does the liver look normal?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_43", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_44", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_45", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_46", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_47", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_48", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_49", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_50", "question": "What diseases are included in the picture?", "gold": "pneumonia", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_51", "question": "Where is/are the abnormality located?", "gold": "left lung, lower right", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_52", "question": "Does the lung look healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_53", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_54", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_55", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_56", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_57", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "pneumonia", "answer_type": "closed"}
+{"sample_id": "slake_test_58", "question": "Where is/are the abnormality located?", "gold": "center", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_59", "question": "Which organ is abnormal, heart or lung?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_60", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_61", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_62", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_63", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_64", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_65", "question": "Where is/are the abnormality located?", "gold": "center", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_66", "question": "Which organ is abnormal, heart or lung?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_67", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "portable", "answer_type": "closed"}
+{"sample_id": "slake_test_68", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_69", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_70", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_71", "question": "What diseases are included in the picture?", "gold": "atelectasis, mass", "pred": "p.a.", "answer_type": "closed"}
+{"sample_id": "slake_test_72", "question": "Where is/are the abnormality located?", "gold": "right lung", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_73", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_74", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_75", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_76", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_77", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_78", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_79", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "tuberculosis", "answer_type": "closed"}
+{"sample_id": "slake_test_80", "question": "Where is/are the abnormality located?", "gold": "center", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_81", "question": "Which organ is abnormal, heart or lung?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_82", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_83", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "thorax", "answer_type": "closed"}
+{"sample_id": "slake_test_84", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_85", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_86", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_87", "question": "Where is/are the abnormality located?", "gold": "center", "pred": "right vertebral body", "answer_type": "closed"}
+{"sample_id": "slake_test_88", "question": "Which organ is abnormal, heart or lung?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_89", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_90", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "larynx", "answer_type": "closed"}
+{"sample_id": "slake_test_91", "question": "Does this image look normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_92", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_93", "question": "What diseases are included in the picture?", "gold": "nodule", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_94", "question": "Where is/are the abnormality located?", "gold": "left lung, right", "pred": "the retrocardiac", "answer_type": "open"}
+{"sample_id": "slake_test_95", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_96", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_97", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_98", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_99", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_100", "question": "What diseases are included in the picture?", "gold": "nodule", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_101", "question": "Where is/are the abnormality located?", "gold": "right lung, left", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_102", "question": "Does this image look normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_103", "question": "Is the lung healthy?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_104", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_105", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "portable", "answer_type": "closed"}
+{"sample_id": "slake_test_106", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_107", "question": "Does this image look normal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_108", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_109", "question": "What diseases are included in the picture?", "gold": "atelectasis", "pred": "laryngitis", "answer_type": "closed"}
+{"sample_id": "slake_test_110", "question": "Where is/are the abnormality located?", "gold": "right lung, lower left", "pred": "lungs", "answer_type": "open"}
+{"sample_id": "slake_test_111", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_112", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_113", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_114", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_115", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_116", "question": "What diseases are included in the picture?", "gold": "pneumonia", "pred": "heart disease", "answer_type": "closed"}
+{"sample_id": "slake_test_117", "question": "Where is/are the abnormality located?", "gold": "left lung, right", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_118", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_119", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_120", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_121", "question": "What modality is used to take this image?", "gold": "mri", "pred": "MRI", "answer_type": "closed"}
+{"sample_id": "slake_test_122", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_123", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "1", "answer_type": "closed"}
+{"sample_id": "slake_test_124", "question": "How many kidneys are there in this image?", "gold": "1", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_125", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_126", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_127", "question": "Does the picture contain kidney?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_128", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_129", "question": "Does the liver look normal ?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_130", "question": "Does the kidney look abnormal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_131", "question": "Do the spleen look abnormal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_132", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_133", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_134", "question": "Does this image look abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_135", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_136", "question": "What diseases are included in the picture?", "gold": "pneumothorax", "pred": "tuberculosis", "answer_type": "closed"}
+{"sample_id": "slake_test_137", "question": "Where is/are the abnormality located?", "gold": "right lung, left", "pred": "lungs", "answer_type": "open"}
+{"sample_id": "slake_test_138", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_139", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_140", "question": "Which organ is abnormal, heart or lung?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_141", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_142", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_143", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_144", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_145", "question": "Does the picture contain kidney?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_146", "question": "Does the picture contain spleen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_147", "question": "Does the picture contain lung?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_148", "question": "Does the picture contain heart?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_149", "question": "Where is the liver?", "gold": "left", "pred": "right side", "answer_type": "closed"}
+{"sample_id": "slake_test_150", "question": "How many kidneys in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_151", "question": "Is the liver healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_152", "question": "Which is bigger in this image, kidney or liver?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_153", "question": "What is the organ located in the lower right corner of the body in this image?", "gold": "left kidney", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_154", "question": "What is the organ on the left side of this image?", "gold": "liver", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_155", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_156", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_157", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_158", "question": "Does this image look normal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_159", "question": "How many organs are there in this image?", "gold": "4", "pred": "4", "answer_type": "closed"}
+{"sample_id": "slake_test_160", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_161", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_162", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_163", "question": "Does the picture contain spleen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_164", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_165", "question": "Does the picture contain heart?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_166", "question": "Where is the liver?", "gold": "top", "pred": "right hemisphere", "answer_type": "closed"}
+{"sample_id": "slake_test_167", "question": "Is the liver healthy?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_168", "question": "Which is the biggest in this image, lung,heart or liver?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_169", "question": "What is the rightmost organ in this image?", "gold": "left lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_170", "question": "What is the organ on the left side of this image?", "gold": "right lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_171", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_172", "question": "What modality is used to take this image?", "gold": "ct", "pred": "1:16 scale-invariant transverse computed tomography", "answer_type": "closed"}
+{"sample_id": "slake_test_173", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_174", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_175", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_176", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_177", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_178", "question": "Does the picture contain lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_179", "question": "Does the picture contain heart?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_180", "question": "Where is the liver?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_181", "question": "How many kidneys in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_182", "question": "Which is the biggest in this image, spleen,lung, or liver?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_183", "question": "What is the organ on the left side of this image?", "gold": "liver", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_184", "question": "What is the organ on the lower right corner of the body in this image?", "gold": "spleen", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_185", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "grayscale", "answer_type": "closed"}
+{"sample_id": "slake_test_186", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_187", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_188", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_189", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_190", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_191", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_192", "question": "What diseases are included in the picture?", "gold": "liver cancer", "pred": "liver cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_193", "question": "Where is the liver?", "gold": "left and top", "pred": "right side", "answer_type": "open"}
+{"sample_id": "slake_test_194", "question": "Where is/are the abnormality located?", "gold": "liver", "pred": "right lobe", "answer_type": "closed"}
+{"sample_id": "slake_test_195", "question": "How many kidneys in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_196", "question": "Which is bigger in this image, kidney or spleen?", "gold": "liver", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_197", "question": "What is the organ on the left side of this image?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_198", "question": "Does this image look normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_199", "question": "Does the picture contain lung?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_200", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_201", "question": "What is the rightmost organ in this image?", "gold": "spleen", "pred": "the right side", "answer_type": "closed"}
+{"sample_id": "slake_test_202", "question": "What is the organ on the top of the body in this image?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_203", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_204", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_205", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_206", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_207", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_208", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_209", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_210", "question": "Where is the liver?", "gold": "left and top", "pred": "right side", "answer_type": "open"}
+{"sample_id": "slake_test_211", "question": "Where is/are the abnormality located?", "gold": "liver", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_212", "question": "How many kidneys in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_213", "question": "Does this image look normal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_214", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_215", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_216", "question": "Which is bigger in this image, liver or spleen?", "gold": "spleen", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_217", "question": "What is the organ on the lower right corner of this image?", "gold": "spleen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_218", "question": "What is the organ on the top of the body in this image?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_219", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_220", "question": "What modality is used to take this image?", "gold": "mri", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_221", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_222", "question": "What is the mr weighting in this image?", "gold": "t1", "pred": "1500", "answer_type": "closed"}
+{"sample_id": "slake_test_223", "question": "How many kidneys are there in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_224", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_225", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_226", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_227", "question": "What modality is used to take this image?", "gold": "mri", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_228", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_229", "question": "What is the mr weighting in this image?", "gold": "t1", "pred": "normal", "answer_type": "closed"}
+{"sample_id": "slake_test_230", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_231", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_232", "question": "Does the picture contain spleen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_233", "question": "Where is the liver?", "gold": "not seen", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_234", "question": "How many kidneys in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_235", "question": "What is the organ on the left side of this image?", "gold": "lung", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_236", "question": "What modality is used to take this image?", "gold": "ct", "pred": "CT", "answer_type": "closed"}
+{"sample_id": "slake_test_237", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_238", "question": "Does this image look normal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_239", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_240", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_241", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_242", "question": "Does the picture contain spleen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_243", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_244", "question": "Does the picture contain heart?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_245", "question": "What diseases are included in the picture?", "gold": "liver cancer", "pred": "cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_246", "question": "Where is the liver?", "gold": "upper left", "pred": "right side", "answer_type": "closed"}
+{"sample_id": "slake_test_247", "question": "Where is/are the abnormality located?", "gold": "liver", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_248", "question": "How many kidneys in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_249", "question": "Which is bigger in this image, liver or heart?", "gold": "liver", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_250", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_251", "question": "What organ is the black part on the left of the image?", "gold": "right lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_252", "question": "What is the organ on the top of the body in this image?", "gold": "heart and liver", "pred": "stomach", "answer_type": "open"}
+{"sample_id": "slake_test_253", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_254", "question": "What are the white points in the black part of the body?", "gold": "pulmonary bronchus", "pred": "aorta", "answer_type": "closed"}
+{"sample_id": "slake_test_255", "question": "Which is the kidney?", "gold": "symmetrical to the bone marrow", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_256", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_257", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "spine", "answer_type": "closed"}
+{"sample_id": "slake_test_258", "question": "Does this image look normal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_259", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_260", "question": "Does the picture contain liver?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_261", "question": "Does the picture contain kidney?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_262", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_263", "question": "Does the picture contain lung?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_264", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_265", "question": "What diseases are included in the picture?", "gold": "liver cancer", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_266", "question": "Where is/are the abnormality located?", "gold": "liver", "pred": "mid-back", "answer_type": "closed"}
+{"sample_id": "slake_test_267", "question": "How many kidneys in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_268", "question": "Which is bigger in this image, kidney or spleen?", "gold": "spleen", "pred": "spleen", "answer_type": "closed"}
+{"sample_id": "slake_test_269", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_270", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_271", "question": "What is the shape of the kidney in the picture?", "gold": "irregular", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_272", "question": "Which is the kidney?", "gold": "symmetrical to the bone marrow", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_273", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_274", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_275", "question": "Does this image look normal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_276", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_277", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_278", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_279", "question": "Does the picture contain spleen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_280", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_281", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_282", "question": "Where is the liver?", "gold": "left", "pred": "right side", "answer_type": "closed"}
+{"sample_id": "slake_test_283", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_284", "question": "What organ is the black part on the left of the image?", "gold": "right lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_285", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_286", "question": "What are the white spots in the black part of the lower part of body?", "gold": "pulmonary bronchus", "pred": "plaques", "answer_type": "closed"}
+{"sample_id": "slake_test_287", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_288", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "colon", "answer_type": "closed"}
+{"sample_id": "slake_test_289", "question": "What is the largest organ in the picture?", "gold": "small bowel", "pred": "intestines", "answer_type": "closed"}
+{"sample_id": "slake_test_290", "question": "Does the picture contain liver?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_291", "question": "Does the picture contain kidney?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_292", "question": "Does the picture contain spleen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_293", "question": "Does the picture contain lung?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_294", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_295", "question": "How many kidneys in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_296", "question": "What is the rightmost organ in this image?", "gold": "large bowel", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_297", "question": "What organ is the gray part on the left of the image?", "gold": "large bowel", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_298", "question": "What is the organ on the top of the body in this image?", "gold": "small bowel", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_299", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_300", "question": "Which is the kidney?", "gold": "symmetrical to the bone marrow", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_301", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_302", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "abdomen", "answer_type": "closed"}
+{"sample_id": "slake_test_303", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_304", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_305", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_306", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_307", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_308", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_309", "question": "What is the rightmost organ in this image?", "gold": "large bowel", "pred": "right side", "answer_type": "closed"}
+{"sample_id": "slake_test_310", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_311", "question": "What organ is the black part on the left of the image?", "gold": "right lung", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_312", "question": "What is the organ on the top of the body in this image?", "gold": "stomach", "pred": "pelvis", "answer_type": "closed"}
+{"sample_id": "slake_test_313", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_314", "question": "What organ is the black hole in the upper right corner?", "gold": "large bowel", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_315", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_316", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "pancreas", "answer_type": "closed"}
+{"sample_id": "slake_test_317", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_318", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_319", "question": "Does the picture contain kidney?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_320", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_321", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_322", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_323", "question": "How many kidneys in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_324", "question": "Which is bigger in this image, liver or spleen?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_325", "question": "What is the rightmost organ in this image?", "gold": "large bowel", "pred": "pancreas", "answer_type": "closed"}
+{"sample_id": "slake_test_326", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "pancreas", "answer_type": "closed"}
+{"sample_id": "slake_test_327", "question": "What organ is the black part on the left of the image?", "gold": "right lung", "pred": "pancreas", "answer_type": "closed"}
+{"sample_id": "slake_test_328", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_329", "question": "What organ is the black hole in the upper right corner?", "gold": "large bowel", "pred": "appendix", "answer_type": "closed"}
+{"sample_id": "slake_test_330", "question": "What type of medical image is this?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_331", "question": "What is the scanning plane of this image?", "gold": "coronal plane", "pred": "xray", "answer_type": "closed"}
+{"sample_id": "slake_test_332", "question": "Which part do the organs in this image locate from the aspect of the whole body?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_333", "question": "Which side of lung is abnormal in this image,left or right?", "gold": "right", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_334", "question": "What part of the lung is the pneumothorax located in?", "gold": "upper right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_335", "question": "Which organ system is imaged?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_336", "question": "Which organs appear in pairs?", "gold": "lung", "pred": "heart and lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_337", "question": "Is/Are there abnormalities in the patient's right lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_338", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_339", "question": "Can pneumothorax be observed on the lower left lung in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_340", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_341", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_342", "question": "What is the effect of the main organ in this picture?", "gold": "breathe", "pred": "ribcage", "answer_type": "closed"}
+{"sample_id": "slake_test_343", "question": "What kind of symptoms will the disease on the upper right of lung bring to the patient?", "gold": "chest pain, dyspnea", "pred": "weight loss", "answer_type": "open"}
+{"sample_id": "slake_test_344", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_345", "question": "What imaging modality was used?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_346", "question": "Is this a transverse plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_347", "question": "Which part of the human body is the organ located in the image?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_348", "question": "Where is the abnormality in this image?", "gold": "lower right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_349", "question": "Where is the atelectasis in this image?", "gold": "lower right lung", "pred": "right thoracic spine", "answer_type": "open"}
+{"sample_id": "slake_test_350", "question": "What is the organ system visualized?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_351", "question": "Is this a study of the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_352", "question": "What disease is/are shown on the right of lung?", "gold": "atelectasis", "pred": "pneumonia", "answer_type": "closed"}
+{"sample_id": "slake_test_353", "question": "Is/Are there abnormalities in the patient's right lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_354", "question": "Can atelectasis be observed on the upper right lung in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_355", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_356", "question": "How many existing lungs in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_357", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_358", "question": "What is the main cause of the disease on the lower right of the lung in the picture?", "gold": "bronchial obstruction", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_359", "question": "Which organs/organ in the picture belong to the circulatory system?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_360", "question": "Is this image taken via X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_361", "question": "Is this a transverse plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_362", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "trachea", "answer_type": "closed"}
+{"sample_id": "slake_test_363", "question": "Which side of lung is abnormal in this image,left or right?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_364", "question": "Where is the mass in this image?", "gold": "lower left lung", "pred": "thorasic aorta", "answer_type": "open"}
+{"sample_id": "slake_test_365", "question": "Is this a study of the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_366", "question": "Is this a study of the pelvic cavity?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_367", "question": "What disease is/are shown on the left of lung?", "gold": "pulmonary mass", "pred": "portable", "answer_type": "closed"}
+{"sample_id": "slake_test_368", "question": "Is the lung abnormal?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_369", "question": "Can mass be observed on the lower left lung in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_370", "question": "What color is the lung in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_371", "question": "How many existing heart in this image?", "gold": "1", "pred": "0", "answer_type": "closed"}
+{"sample_id": "slake_test_372", "question": "How much damage will be caused to the body taking such an image?", "gold": "a little", "pred": "no damage", "answer_type": "closed"}
+{"sample_id": "slake_test_373", "question": "How to prevent the occurrence of the disease on the lower left lobe of lung in this image?", "gold": "keep healthy", "pred": "smoking", "answer_type": "closed"}
+{"sample_id": "slake_test_374", "question": "Which organs/organ in the picture belong to the circulatory system?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_375", "question": "What type of medical image is this?", "gold": "x-ray", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_376", "question": "Is this a coronal section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_377", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_378", "question": "Where is the abnormality in this image?", "gold": "lower left lung", "pred": "rib cage", "answer_type": "open"}
+{"sample_id": "slake_test_379", "question": "Where is the atelectasis in this image?", "gold": "lower left lung", "pred": "thorax", "answer_type": "open"}
+{"sample_id": "slake_test_380", "question": "Is this a study of the neck?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_381", "question": "What is the main organ in the image?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_382", "question": "Does the patient have any abnormalities?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_383", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_384", "question": "Can atelectasis be observed on the lower left lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_385", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "black", "answer_type": "closed"}
+{"sample_id": "slake_test_386", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_387", "question": "How much damage will be caused to the body taking such an image?", "gold": "a little", "pred": "significant", "answer_type": "closed"}
+{"sample_id": "slake_test_388", "question": "How to treat the disease located on the left of lung in this image?", "gold": "physical therapy, surgical treatment", "pred": "surgery", "answer_type": "open"}
+{"sample_id": "slake_test_389", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_390", "question": "Is this image taken via X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_391", "question": "What is the scanning plane of this image?", "gold": "coronal plane", "pred": "portable", "answer_type": "closed"}
+{"sample_id": "slake_test_392", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_393", "question": "Which side of lung is abnormal in this image,left or right?", "gold": "right", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_394", "question": "Where is the pneumonia in the lung?", "gold": "right lung", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_395", "question": "What organ system is primarily present in this image?", "gold": "chest", "pred": "respiratory", "answer_type": "closed"}
+{"sample_id": "slake_test_396", "question": "What organ system is pictured?", "gold": "chest", "pred": "thoracic cavity", "answer_type": "closed"}
+{"sample_id": "slake_test_397", "question": "What disease is/are shown on the right of lung?", "gold": "pneumonia", "pred": "pneumonia", "answer_type": "closed"}
+{"sample_id": "slake_test_398", "question": "Does the lung look abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_399", "question": "Can pneumonia be observed on the right lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_400", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_401", "question": "How many existing lungs in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_402", "question": "What can the organ with black color in this image be used for?", "gold": "breathe", "pred": "respiratory", "answer_type": "closed"}
+{"sample_id": "slake_test_403", "question": "How to treat the disease located on the right of lung in this image?", "gold": "medical therapy, supportive therapy", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_404", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_405", "question": "What modality is shown in this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_406", "question": "Which plane is the image scanned, transverse plane or coronal plane?", "gold": "coronal plane", "pred": "transverse plane", "answer_type": "closed"}
+{"sample_id": "slake_test_407", "question": "Do the organs in the image exist in the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_408", "question": "Where is the abnormality in this image?", "gold": "heart", "pred": "right lung", "answer_type": "closed"}
+{"sample_id": "slake_test_409", "question": "Where is the cardiomegaly in this image?", "gold": "heart", "pred": "right thoracic", "answer_type": "closed"}
+{"sample_id": "slake_test_410", "question": "Which organs appear in pairs?", "gold": "lung", "pred": "heart and lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_411", "question": "Which organ system is imaged?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_412", "question": "What diseases are included in the picture?", "gold": "cardiomegaly", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_413", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_414", "question": "Can cardiomegaly be observed on the heart in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_415", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "black", "answer_type": "closed"}
+{"sample_id": "slake_test_416", "question": "How many organs are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_417", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_418", "question": "What kind of symptoms will the disease on the heart in this image bring to the patient?", "gold": "chest tightness, arrhythmia", "pred": "heart failure", "answer_type": "open"}
+{"sample_id": "slake_test_419", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_420", "question": "What type of medical image is this?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_421", "question": "Is this sagittal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_422", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_423", "question": "Which lobe is abnormal in this image?", "gold": "left", "pred": "right cerebellum", "answer_type": "closed"}
+{"sample_id": "slake_test_424", "question": "Where is the pulmonary infiltration in this image?", "gold": "lower left lung", "pred": "below the right hemidiaphragm", "answer_type": "open"}
+{"sample_id": "slake_test_425", "question": "What organ system is pictured?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_426", "question": "What organ system is primarily present in this image?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_427", "question": "Does the lung look abnormal?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_428", "question": "What diseases are included in the picture?", "gold": "pulmonary infiltration", "pred": "listeria", "answer_type": "open"}
+{"sample_id": "slake_test_429", "question": "Can pulmonary infiltration be observed on the upper right lung in this picture?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_430", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_431", "question": "How many organs are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_432", "question": "What is the effect of the main organ in this picture?", "gold": "breathe", "pred": "central", "answer_type": "closed"}
+{"sample_id": "slake_test_433", "question": "How to prevent the occurrence of the disease on the lower left lobe of lung in this image?", "gold": "live healthy, enhance physical fitness", "pred": "surgery", "answer_type": "open"}
+{"sample_id": "slake_test_434", "question": "Which organs/organ is part of the respiratory system in this image?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_435", "question": "What imaging modality was used?", "gold": "x-ray", "pred": "xray", "answer_type": "closed"}
+{"sample_id": "slake_test_436", "question": "Which plane is the image scanned, transverse plane or coronal plane?", "gold": "coronal plane", "pred": "coronal plane", "answer_type": "closed"}
+{"sample_id": "slake_test_437", "question": "Which part do the organs in this image locate from the aspect of the whole body?", "gold": "chest", "pred": "thoracic", "answer_type": "closed"}
+{"sample_id": "slake_test_438", "question": "Where is the abnormality in this image?", "gold": "lower left lung", "pred": "right lower lobe", "answer_type": "open"}
+{"sample_id": "slake_test_439", "question": "Where is the pulmonary nodule located in this image?", "gold": "lower left lung", "pred": "lower right side", "answer_type": "open"}
+{"sample_id": "slake_test_440", "question": "What is the organ system visualized?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_441", "question": "Which organ system is imaged?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_442", "question": "Is the lung normal appearing?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_443", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_444", "question": "Can nodule be observed on the lower left lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_445", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_446", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_447", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_448", "question": "How to treat the disease located on the lower left of lung in this image?", "gold": "medical treatment, surgical treatment", "pred": "smoking", "answer_type": "open"}
+{"sample_id": "slake_test_449", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_450", "question": "What imaging modality was used?", "gold": "x-ray", "pred": "xray", "answer_type": "closed"}
+{"sample_id": "slake_test_451", "question": "Which plane is the image scanned, transverse plane or coronal plane?", "gold": "coronal plane", "pred": "coronal plane", "answer_type": "closed"}
+{"sample_id": "slake_test_452", "question": "Which part of the human body is the organ located in the image?", "gold": "chest", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_453", "question": "Where is/are the abnormality located in this picture?", "gold": "upper right lung", "pred": "left lung", "answer_type": "open"}
+{"sample_id": "slake_test_454", "question": "Where is the nodule in this image?", "gold": "upper right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_455", "question": "Which organ system is imaged?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_456", "question": "What organ system is pictured?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_457", "question": "Does the patient have any abnormalities?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_458", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_459", "question": "Can nodule be observed on the upper right lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_460", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_461", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_462", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_463", "question": "What kind of symptoms will the disease on the upper right lung bring to the patient?", "gold": "chest tightness, fatigue", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_464", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_465", "question": "Is this an MRI scan?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_466", "question": "Is this a coronal plane?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_467", "question": "Do the organs in the image exist in the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_468", "question": "Where is the abnormality in this image?", "gold": "upper left lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_469", "question": "What part of the lung is the pneumothorax located in?", "gold": "upper left lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_470", "question": "What organ system is pictured?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_471", "question": "Which organ system is imaged?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_472", "question": "Is the lung normal appearing?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_473", "question": "Is/Are there abnormalities in the patient's left lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_474", "question": "Can pneumothorax be observed on the lower right lung in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_475", "question": "What color is the lung in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_476", "question": "How many organs are there in this image?", "gold": "2", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_477", "question": "How much damage will be caused to the body taking such an image?", "gold": "a little", "pred": "75%", "answer_type": "closed"}
+{"sample_id": "slake_test_478", "question": "How to treat the disease located on the upper left of lung in this image?", "gold": "medical therapy, supportive therapy", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_479", "question": "Which organs/organ in the picture belong to the circulatory system?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_480", "question": "Is this a X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_481", "question": "What scanning plane does this image belong to?", "gold": "coronal plane", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_482", "question": "Do the organs in the image exist in the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_483", "question": "Where is the abnormality in this image?", "gold": "lower left lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_484", "question": "Where is the pneumothorax in this image?", "gold": "lower left lung", "pred": "right thoracic", "answer_type": "open"}
+{"sample_id": "slake_test_485", "question": "What organ system is pictured?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_486", "question": "Which organ system is imaged?", "gold": "chest", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_487", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_488", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_489", "question": "Can pneumothorax be observed on the lower left lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_490", "question": "What color is the lung in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_491", "question": "How many existing heart in this image?", "gold": "1", "pred": "0", "answer_type": "closed"}
+{"sample_id": "slake_test_492", "question": "What is the effect of the center organ in this picture?", "gold": "promote blood flow", "pred": "increased opacity", "answer_type": "open"}
+{"sample_id": "slake_test_493", "question": "What is the main cause of the disease on the lower left of the lung in the picture?", "gold": "chest injury, lung disease, bullae", "pred": "pleural effusion", "answer_type": "open"}
+{"sample_id": "slake_test_494", "question": "Which organs/organ in the picture belong to the circulatory system?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_495", "question": "Is this image taken via X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_496", "question": "In what plane is this image scanned?", "gold": "coronal plane", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_497", "question": "Which part of the human body is the organ located in the image?", "gold": "chest", "pred": "ribcage", "answer_type": "closed"}
+{"sample_id": "slake_test_498", "question": "Where is the abnormality in this image?", "gold": "left lung", "pred": "right upper lobe", "answer_type": "closed"}
+{"sample_id": "slake_test_499", "question": "Where is/are the nodule located in this image?", "gold": "left lung", "pred": "right upper lobe", "answer_type": "closed"}
+{"sample_id": "slake_test_500", "question": "What is the main organ in the image?", "gold": "lung", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_501", "question": "What organ system is pictured?", "gold": "chest", "pred": "thoracic cavity", "answer_type": "closed"}
+{"sample_id": "slake_test_502", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_503", "question": "Is the lung abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_504", "question": "Can nodule be observed on the lower right lung in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_505", "question": "What color is the lung in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_506", "question": "How many organs are there in this image?", "gold": "2", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_507", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_508", "question": "How to prevent the occurrence of the disease on the left lobe of lung in this image?", "gold": "quit smoking, enhance physical fitness", "pred": "smoking", "answer_type": "open"}
+{"sample_id": "slake_test_509", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_510", "question": "Is this image taken via X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_511", "question": "What scanning plane does this image belong to?", "gold": "coronal plane", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_512", "question": "Where does the picture show?", "gold": "chest", "pred": "a chest x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_513", "question": "Which side of lung is abnormal in this image,left or right?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_514", "question": "What part of the lung is the pneumonia located in?", "gold": "lower left lung", "pred": "right upper lobe", "answer_type": "open"}
+{"sample_id": "slake_test_515", "question": "What is the organ system visualized?", "gold": "chest", "pred": "thorax", "answer_type": "closed"}
+{"sample_id": "slake_test_516", "question": "Which organs appear in pairs?", "gold": "lung", "pred": "heart and lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_517", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_518", "question": "Is the lung healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_519", "question": "Can pneumonia be observed on the upper right lung in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_520", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_521", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "4", "answer_type": "closed"}
+{"sample_id": "slake_test_522", "question": "What is the effect of the center organ in this picture?", "gold": "promote blood flow", "pred": "oxygen", "answer_type": "open"}
+{"sample_id": "slake_test_523", "question": "How to treat the disease located on the lower left of lung in this image?", "gold": "medical therapy, supportive therapy", "pred": "surgery", "answer_type": "open"}
+{"sample_id": "slake_test_524", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_525", "question": "What type of medical image is this?", "gold": "x-ray", "pred": "X-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_526", "question": "Is this a coronal plane?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_527", "question": "Which part do the organs in this image locate from the aspect of the whole body?", "gold": "chest", "pred": "thorax", "answer_type": "closed"}
+{"sample_id": "slake_test_528", "question": "Where is the abnormality in this image?", "gold": "upper right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_529", "question": "What part of the lung is the pneumonia located in?", "gold": "upper right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_530", "question": "Which organ system is imaged?", "gold": "chest", "pred": "retrocardiac", "answer_type": "closed"}
+{"sample_id": "slake_test_531", "question": "Is this a study of the neck?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_532", "question": "Does the lung look abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_533", "question": "Are there abnormalities in this image?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_534", "question": "Can pneumonia be observed on the upper right lung in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_535", "question": "What color is the lung in the picture?", "gold": "black", "pred": "black", "answer_type": "closed"}
+{"sample_id": "slake_test_536", "question": "How many existing heart in this image?", "gold": "1", "pred": "0", "answer_type": "closed"}
+{"sample_id": "slake_test_537", "question": "What is the function of the main organ in this picture?", "gold": "breathe", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_538", "question": "How to prevent the occurrence of the disease on the upper right lobe of lung in this image?", "gold": "pay attention to prevent cold and keep warm, enhance physical fitness", "pred": "smoking", "answer_type": "open"}
+{"sample_id": "slake_test_539", "question": "Which organs/organ is part of the respiratory system in this image?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_540", "question": "How was this image taken?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_541", "question": "Is this a transverse section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_542", "question": "Where does the picture show?", "gold": "chest", "pred": "chest", "answer_type": "closed"}
+{"sample_id": "slake_test_543", "question": "Which side of lung is abnormal in this image?", "gold": "right", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_544", "question": "Where is the pneumonia in the lung?", "gold": "lower right lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_545", "question": "Is this a study of the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_546", "question": "What is the organ system visualized?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_547", "question": "What disease is/are shown on the right of lung?", "gold": "pneumonia", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_548", "question": "Is the lung normal appearing?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_549", "question": "Can pneumonia be observed on the lower right lung in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_550", "question": "What color does the right lung show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_551", "question": "How many existing lungs in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_552", "question": "What is the effect of the center organ in this picture?", "gold": "promote blood flow", "pred": "Increased opacity", "answer_type": "open"}
+{"sample_id": "slake_test_553", "question": "How to prevent the occurrence of the disease on the lower right lobe of lung in this image?", "gold": "pay attention to prevent cold and keep warm, enhance physical fitness", "pred": "smoking", "answer_type": "open"}
+{"sample_id": "slake_test_554", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_555", "question": "Is this image taken via CT?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_556", "question": "Is this a transverse plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_557", "question": "Where does the picture show?", "gold": "chest", "pred": "thorax", "answer_type": "closed"}
+{"sample_id": "slake_test_558", "question": "Which side of lung is abnormal in this image?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_559", "question": "What part of the lung is the infiltration located in?", "gold": "lower left lung", "pred": "right lung", "answer_type": "open"}
+{"sample_id": "slake_test_560", "question": "Which organs appear in pairs?", "gold": "lung", "pred": "heart and lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_561", "question": "What is the main organ in the image?", "gold": "lung", "pred": "lung", "answer_type": "closed"}
+{"sample_id": "slake_test_562", "question": "Is/Are there abnormalities in the patient's left lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_563", "question": "What disease is/are shown on the lower left of lung?", "gold": "pulmonary infiltration", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_564", "question": "Can infiltration be observed on the lower left lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_565", "question": "What color is the lung in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_566", "question": "How many existing lungs in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_567", "question": "What can the organ with black color in this image be used for?", "gold": "breathe", "pred": "respiratory", "answer_type": "closed"}
+{"sample_id": "slake_test_568", "question": "What kind of symptoms will the disease on the lower left of lung bring to the patient?", "gold": "chest pain, cough, expectoration", "pred": "shortness of breath", "answer_type": "open"}
+{"sample_id": "slake_test_569", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_570", "question": "Is this image taken via X-Ray?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_571", "question": "Is this a coronal section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_572", "question": "Where does the image represent in the body?", "gold": "chest", "pred": "thorax", "answer_type": "closed"}
+{"sample_id": "slake_test_573", "question": "Which part of chest is abnormal in this image?", "gold": "lower left lung", "pred": "right hemidiaphragm", "answer_type": "open"}
+{"sample_id": "slake_test_574", "question": "Where is/are the effusion located?", "gold": "lower left lung", "pred": "upper larynx", "answer_type": "open"}
+{"sample_id": "slake_test_575", "question": "Which organ system is imaged?", "gold": "chest", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_576", "question": "Is this a study of the head?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_577", "question": "Does the patient have any abnormalities?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_578", "question": "Does the lung look abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_579", "question": "Can effusion be observed on the lower left lung in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_580", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_581", "question": "How many lungs are shown in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_582", "question": "What can the organ with black color in this image be used for?", "gold": "breathe", "pred": "oxygen", "answer_type": "closed"}
+{"sample_id": "slake_test_583", "question": "What is the main cause of the disease on the lower left of the lung in the picture?", "gold": "inflammation, malignant tumor, trauma, etc", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_584", "question": "Which organs/organ is part of the circulatory system in this image?", "gold": "heart", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_585", "question": "What modality is used to take this image?", "gold": "x-ray", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_586", "question": "What scanning plane does this image belong to?", "gold": "coronal plane", "pred": "x-ray", "answer_type": "closed"}
+{"sample_id": "slake_test_587", "question": "Do the organs in the image exist in the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_588", "question": "Where is the heart in this image?", "gold": "center", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_589", "question": "Where is the pleural effusion?", "gold": "lower left lung", "pred": "lungs", "answer_type": "open"}
+{"sample_id": "slake_test_590", "question": "Is this a study of the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_591", "question": "Is this a study of the pelvic cavity?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_592", "question": "What diseases are included in the picture?", "gold": "pleural effusion", "pred": "lung cancer", "answer_type": "closed"}
+{"sample_id": "slake_test_593", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_594", "question": "Can effusion be observed on the lower left lung in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_595", "question": "What color does the left lung show in the picture?", "gold": "black", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_596", "question": "How many organs are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_597", "question": "What is the effect of the main organ in this picture?", "gold": "breathe", "pred": "respiration", "answer_type": "closed"}
+{"sample_id": "slake_test_598", "question": "What kind of symptoms will the disease on the lower left of lung bring to the patient?", "gold": "chest tightness, dyspnea, chest pain", "pred": "pneumonia", "answer_type": "open"}
+{"sample_id": "slake_test_599", "question": "Which organs/organ is part of the respiratory system in this image?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_600", "question": "Which type of modality is shown about this image, MRI, CT or X-Ray?", "gold": "ct", "pred": "X-Ray", "answer_type": "closed"}
+{"sample_id": "slake_test_601", "question": "Is this sagittal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_602", "question": "Do the organs in the image exist in the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_603", "question": "Where is the brain stem in this image?", "gold": "center", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_604", "question": "Which organs appear in pairs?", "gold": "temporal lobe", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_605", "question": "Is this a study of the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_606", "question": "Does the picture contain spleen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_607", "question": "Does the temporal lobe appear in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_608", "question": "What color is the right temporal lobe in the picture?", "gold": "gray", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_609", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_610", "question": "How many ears are shown in this image?", "gold": "0", "pred": "1", "answer_type": "closed"}
+{"sample_id": "slake_test_611", "question": "How much damage will be caused to the body taking such an image?", "gold": "much", "pred": "moderate", "answer_type": "closed"}
+{"sample_id": "slake_test_612", "question": "Which organs/organ in the picture belong to the nervous system?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_613", "question": "Are there some organs controlling heartbeat and breathing in this image?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_614", "question": "Do any of the organs in the picture belong to the respiratory system?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_615", "question": "Is this a CT?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_616", "question": "Is this sagittal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_617", "question": "Where does the image represent in the body?", "gold": "head", "pred": "left cerebellum", "answer_type": "closed"}
+{"sample_id": "slake_test_618", "question": "Where is the brain stem in this image?", "gold": "center", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_619", "question": "What is the organ system visualized?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_620", "question": "What organ system is primarily present in this image?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_621", "question": "Does the ears exist in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_622", "question": "Does the picture contain bladder?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_623", "question": "What color is the ears in the picture?", "gold": "white", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_624", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_625", "question": "How many temporal lobes in this image?", "gold": "0", "pred": "1", "answer_type": "closed"}
+{"sample_id": "slake_test_626", "question": "What is the function of the tissue on the center of this image?", "gold": "control heartbeat and breathing", "pred": "brain", "answer_type": "open"}
+{"sample_id": "slake_test_627", "question": "Does the picture contain the organ which has the effect of storing urine?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_628", "question": "Do any of the organs in the picture belong to the digestive system?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_629", "question": "What modality is shown in this image?", "gold": "ct", "pred": "axial sagittal slice", "answer_type": "closed"}
+{"sample_id": "slake_test_630", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_631", "question": "Do the organs in the image exist in the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_632", "question": "Where is the tooth in this image?", "gold": "top", "pred": "left", "answer_type": "closed"}
+{"sample_id": "slake_test_633", "question": "Is this a study of the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_634", "question": "What is the organ system visualized?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_635", "question": "Does the picture contain mandible?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_636", "question": "Does the parotid appear in the image?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_637", "question": "What color does the brain stem show in the picture?", "gold": "gray", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_638", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_639", "question": "How many mandibles in this image?", "gold": "2", "pred": "0", "answer_type": "closed"}
+{"sample_id": "slake_test_640", "question": "What is the function of the organ on the top of this image?", "gold": "cutting, chewing, maintaining facial contour and assisting pronunciation", "pred": "brain", "answer_type": "open"}
+{"sample_id": "slake_test_641", "question": "Which organs/organ in the picture belong to nervous system?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_642", "question": "Are there organs in the picture that can digest food?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_643", "question": "Do any of the organs in the picture belong to the circulatory system?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_644", "question": "What modality is shown in this image?", "gold": "ct", "pred": "axial slice", "answer_type": "closed"}
+{"sample_id": "slake_test_645", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_646", "question": "Do the organs in the image exist in the head?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_647", "question": "What organ system is pictured?", "gold": "neck", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_648", "question": "Is there an esophagus in this image?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_649", "question": "Does the trachea exist in this picture?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_650", "question": "What is the shape of larynx in this image?", "gold": "oval", "pred": "trachea", "answer_type": "closed"}
+{"sample_id": "slake_test_651", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "larynx", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_652", "question": "Are there organs in the picture that can deliver food?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_653", "question": "Does the picture contain the organ which has the effect of gas delivery?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_654", "question": "Is this a CT?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_655", "question": "What scanning plane does this image belong to?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_656", "question": "Where does the image represent in the body?", "gold": "neck", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_657", "question": "Where is the esophagus in this image?", "gold": "under the trachea", "pred": "neck", "answer_type": "open"}
+{"sample_id": "slake_test_658", "question": "What organ system is primarily present in this image?", "gold": "neck", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_659", "question": "Does the ears exist in this picture?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_660", "question": "Is there small bowel in this image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_661", "question": "What color do the trachea show in the picture?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_662", "question": "What is the shape of trachea about this patient?", "gold": "irregular", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_663", "question": "What role does the black hollow tissue play in the human body?", "gold": "gas delivery", "pred": "soft tissue", "answer_type": "closed"}
+{"sample_id": "slake_test_664", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "trachea", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_665", "question": "Do any of the organs in the picture belong to the nervous system?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_666", "question": "Does the picture contain the organ that could be used for detoxicating?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_667", "question": "Is this an MRI scan?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_668", "question": "Is this a transverse section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_669", "question": "Which part of the body does this image belong to?", "gold": "neck", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_670", "question": "Which is trachea in this image?", "gold": "black hollow", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_671", "question": "What organ system is primarily present in this image?", "gold": "neck", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_672", "question": "Does the picture contain spinal cord?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_673", "question": "Are/Is there kidneys in the picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_674", "question": "What is the shape of trachea about this patient?", "gold": "irregular", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_675", "question": "What role does the black hollow tissue play in the human body?", "gold": "gas delivery", "pred": "CT", "answer_type": "closed"}
+{"sample_id": "slake_test_676", "question": "Which organs/organ in the picture belong to the digestive system?", "gold": "esophagus", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_677", "question": "Does the picture contain the organ which has the effect of discharging waste?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_678", "question": "Do any of the organs in the picture belong to the nervous system?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_679", "question": "Is this a CT scan?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_680", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t2", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_681", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "right-side", "answer_type": "closed"}
+{"sample_id": "slake_test_682", "question": "Do the organs in the image exist in the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_683", "question": "Which hemisphere is abnormal,left or right?", "gold": "right", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_684", "question": "Which organ system is imaged?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_685", "question": "What diseases are included in the picture?", "gold": "brain edema, brain enhancing tumor", "pred": "brain tumors", "answer_type": "open"}
+{"sample_id": "slake_test_686", "question": "How many kinds of abnormalities are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_687", "question": "What is the main cause of the disease on the right lobe of brain in this picture?", "gold": "brain embryonic tissue dysplasia, genetic factors, chemical factors", "pred": "Alzheimer's", "answer_type": "open"}
+{"sample_id": "slake_test_688", "question": "How was this image taken?", "gold": "mri", "pred": "4:20 light angle", "answer_type": "closed"}
+{"sample_id": "slake_test_689", "question": "Is this an MRI image with T1 weighted?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_690", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_691", "question": "Where does the picture show?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_692", "question": "Where is the brain non-enhancing tumor?", "gold": "upper left lobe", "pred": "left hemisphere", "answer_type": "open"}
+{"sample_id": "slake_test_693", "question": "Which organ system is imaged?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_694", "question": "Is the brain healthy?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_695", "question": "What is the color of abnormality in this image?", "gold": "white", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_696", "question": "What is the main cause of the disease on the upper left lobe of brain in this picture?", "gold": "brain embryonic tissue dysplasia, genetic factors, chemical factors", "pred": "lymphoma", "answer_type": "open"}
+{"sample_id": "slake_test_697", "question": "What modality is used to take this image?", "gold": "mri", "pred": "4-view", "answer_type": "closed"}
+{"sample_id": "slake_test_698", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t2", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_699", "question": "Is this sagittal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_700", "question": "Where does the picture show?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_701", "question": "Which hemisphere is abnormal,left or right?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_702", "question": "What organ system is primarily present in this image?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_703", "question": "What disease is/are shown on the left of brain?", "gold": "brain edema, brain enhancing tumor, brain non-enhancing tumor", "pred": "amnesia", "answer_type": "open"}
+{"sample_id": "slake_test_704", "question": "Is the tumor enhancing?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_705", "question": "How many kinds of abnormalities are there in this image?", "gold": "3", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_706", "question": "What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?", "gold": "visual impairment, vomiting, tinnitus, increased intracranial pressure", "pred": "cognitive impairment", "answer_type": "open"}
+{"sample_id": "slake_test_707", "question": "What modality is shown in this image?", "gold": "mri", "pred": "ms", "answer_type": "closed"}
+{"sample_id": "slake_test_708", "question": "Is this an MRI image with T1 weighted?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_709", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_710", "question": "Do the organs in the image exist in the chest?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_711", "question": "Where is the brain edema?", "gold": "left lobe", "pred": "left hemisphere", "answer_type": "closed"}
+{"sample_id": "slake_test_712", "question": "Is this a study of the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_713", "question": "Is the brain abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_714", "question": "How many kinds of abnormalities are there in this image?", "gold": "1", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_715", "question": "How to treat the most severe disease in this image?", "gold": "pharmacotherapy, rehabilitation", "pred": "surgery", "answer_type": "open"}
+{"sample_id": "slake_test_716", "question": "What modality is shown in this image?", "gold": "mri", "pred": "grayscale", "answer_type": "closed"}
+{"sample_id": "slake_test_717", "question": "Is this a T1 weighted or T2 weighted MRI image?", "gold": "t2", "pred": "T1 weighted", "answer_type": "closed"}
+{"sample_id": "slake_test_718", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_719", "question": "Do the organs in the image exist in the abdomen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_720", "question": "Where are the abnormalities in this image?", "gold": "upper left lobe", "pred": "brain", "answer_type": "open"}
+{"sample_id": "slake_test_721", "question": "Is this a study of the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_722", "question": "Is there evidence of a brain edema?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_723", "question": "Is the abnormality hyperdense or hypodense?", "gold": "hyperdense", "pred": "hyperdense", "answer_type": "closed"}
+{"sample_id": "slake_test_724", "question": "How many kinds of abnormalities are there in this image?", "gold": "1", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_725", "question": "How to treat the most severe disease in this image?", "gold": "pharmacotherapy, rehabilitation", "pred": "lymphoma", "answer_type": "open"}
+{"sample_id": "slake_test_726", "question": "What type of medical image is this?", "gold": "mri", "pred": "MRI", "answer_type": "closed"}
+{"sample_id": "slake_test_727", "question": "Is this a T1 weighted or T2 weighted MRI image?", "gold": "t2", "pred": "T1 weighted", "answer_type": "closed"}
+{"sample_id": "slake_test_728", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_729", "question": "Which part of the body does this image belong to?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_730", "question": "Where is the brain tumor?", "gold": "upper left lobe", "pred": "left", "answer_type": "open"}
+{"sample_id": "slake_test_731", "question": "What is the organ system visualized?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_732", "question": "Is this image normal?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_733", "question": "How to prevent the occurrence of the disease on the upper left lobe of brain in this image?", "gold": "pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma", "pred": "take antiepileptic drugs", "answer_type": "open"}
+{"sample_id": "slake_test_734", "question": "What imaging modality was used?", "gold": "mri", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_735", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t2", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_736", "question": "Is this a transverse section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_737", "question": "Which part of the body does this image belong to?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_738", "question": "Where is the brain tumor?", "gold": "upper right lobe", "pred": "left hemisphere", "answer_type": "open"}
+{"sample_id": "slake_test_739", "question": "Is this a study of the neck?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_740", "question": "What disease is/are shown on the upper right of brain?", "gold": "brain edema, brain non-enhancing tumor", "pred": "glioblastoma", "answer_type": "open"}
+{"sample_id": "slake_test_741", "question": "Is the abnormality hyperdense or hypodense?", "gold": "hyperdense", "pred": "hypodense", "answer_type": "closed"}
+{"sample_id": "slake_test_742", "question": "What kind of symptoms will the disease on the upper right lobe of brain in the picture bring to the patient?", "gold": "visual impairment, vomiting, tinnitus, increased intracranial pressure", "pred": "dementia", "answer_type": "open"}
+{"sample_id": "slake_test_743", "question": "How was this image taken?", "gold": "mri", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_744", "question": "Is this a T1 weighted or T2 weighted MRI image?", "gold": "t2", "pred": "T1 weighted", "answer_type": "closed"}
+{"sample_id": "slake_test_745", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_746", "question": "Do the organs in the image exist in the abdomen?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_747", "question": "Where is the brain tumor?", "gold": "upper right lobe", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_748", "question": "Which organ system is imaged?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_749", "question": "Is the brain abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_750", "question": "How to prevent the occurrence of the disease on the upper right lobe of brain in this image?", "gold": "pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma", "pred": "imaging", "answer_type": "open"}
+{"sample_id": "slake_test_751", "question": "Is this image taken via MRI?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_752", "question": "What is the mr weighting in this image?", "gold": "t1", "pred": "-0.5", "answer_type": "closed"}
+{"sample_id": "slake_test_753", "question": "What scanning plane does this image belong to?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_754", "question": "Where does the image represent in the body?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_755", "question": "Which lobe is abnormal,left or right?", "gold": "right", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_756", "question": "Is this a study of the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_757", "question": "What diseases are included in the picture?", "gold": "brain edema, brain non-enhancing tumor", "pred": "chorioretinitis", "answer_type": "open"}
+{"sample_id": "slake_test_758", "question": "How much damage will be caused to the body taking such an image?", "gold": "none", "pred": "little", "answer_type": "closed"}
+{"sample_id": "slake_test_759", "question": "What modality is used to take this image?", "gold": "mri", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_760", "question": "Which part of the body does this image belong to?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_761", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "normal", "answer_type": "closed"}
+{"sample_id": "slake_test_762", "question": "What is the main organ in the image?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_763", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_764", "question": "Does the picture contain brian?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_765", "question": "What diseases are included in the picture?", "gold": "brain edema", "pred": "chorioretinitis", "answer_type": "closed"}
+{"sample_id": "slake_test_766", "question": "Does the brain look abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_767", "question": "Where is/are the abnormality located?", "gold": "lower right", "pred": "left temporal lobe", "answer_type": "closed"}
+{"sample_id": "slake_test_768", "question": "Is this a X-Ray?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_769", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t1", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_770", "question": "Is this a coronal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_771", "question": "Which part of the body does this image belong to?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_772", "question": "Where is/are the abnormality located?", "gold": "upper right lobe", "pred": "right temporal lobe", "answer_type": "open"}
+{"sample_id": "slake_test_773", "question": "What organ system is pictured?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_774", "question": "Is/Are there abnormalities in the patient's left brain lobe?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_775", "question": "How many kinds of abnormalities are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_776", "question": "How much damage will be caused to the body taking such an image?", "gold": "none", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_777", "question": "Is this a CT scan?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_778", "question": "What is the mr weighting in this image?", "gold": "t1", "pred": "100", "answer_type": "closed"}
+{"sample_id": "slake_test_779", "question": "Is this sagittal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_780", "question": "Do the organs in the image exist in the pelvic cavity?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_781", "question": "Where are the abnormalities in this image?", "gold": "left lobe", "pred": "right hemisphere", "answer_type": "closed"}
+{"sample_id": "slake_test_782", "question": "Which organ system is imaged?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_783", "question": "What diseases are included in the picture?", "gold": "brain edema, brain enhancing tumor, brain non-enhancing tumor", "pred": "lymphoma", "answer_type": "open"}
+{"sample_id": "slake_test_784", "question": "Is the brain enhancing tumor hyperdense or hypodense?", "gold": "hyperdense", "pred": "hypodense", "answer_type": "closed"}
+{"sample_id": "slake_test_785", "question": "What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?", "gold": "visual impairment, vomiting, tinnitus, increased intracranial pressure", "pred": "cognitive decline", "answer_type": "open"}
+{"sample_id": "slake_test_786", "question": "Is this image taken via CT?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_787", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t1", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_788", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_789", "question": "Which part of the human body is the organ located in the image?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_790", "question": "Where is the brain tumor located?", "gold": "lower left lobe", "pred": "right cerebellum", "answer_type": "open"}
+{"sample_id": "slake_test_791", "question": "Is this a study of the chest?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_792", "question": "Does the patient have brain tumor?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_793", "question": "What is the main cause of the disease on the left lobe of brain in this picture?", "gold": "brain embryonic tissue dysplasia, genetic factors, chemical factors", "pred": "glioblastoma", "answer_type": "open"}
+{"sample_id": "slake_test_794", "question": "How was this image taken?", "gold": "mri", "pred": "radiographic", "answer_type": "closed"}
+{"sample_id": "slake_test_795", "question": "What type of MRI is shown in this image?", "gold": "t1", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_796", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_797", "question": "Where does the image represent in the body?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_798", "question": "Where is the brain tumor?", "gold": "left lobe", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_799", "question": "Is this a study of the abdomen?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_800", "question": "What diseases are included in the picture?", "gold": "brain edema, brain enhancing tumor, brain non-enhancing tumor", "pred": "cancer", "answer_type": "open"}
+{"sample_id": "slake_test_801", "question": "What density is the brain enhancing tumor ?", "gold": "hyperdense", "pred": "high", "answer_type": "closed"}
+{"sample_id": "slake_test_802", "question": "What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?", "gold": "visual impairment, vomiting, tinnitus, increased intracranial pressure", "pred": "weakness", "answer_type": "open"}
+{"sample_id": "slake_test_803", "question": "Is this a CT?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_804", "question": "Is this an MRI image with T2 weighted?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_805", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_806", "question": "Do the organs in the image exist in the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_807", "question": "Where is/are the abnormality located?", "gold": "lower left lobe", "pred": "left occipital lobe", "answer_type": "open"}
+{"sample_id": "slake_test_808", "question": "What organ system is primarily present in this image?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_809", "question": "What disease is/are shown on the lower left of brain?", "gold": "brain edema, brain enhancing tumor", "pred": "glioblastoma", "answer_type": "open"}
+{"sample_id": "slake_test_810", "question": "What is the color of brain enhancing tumor in this image?", "gold": "white", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_811", "question": "How many kinds of abnormalities are there in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_812", "question": "How to prevent the occurrence of the disease on the lower left lobe of brain in this image?", "gold": "pay attention to dietary hygiene, strengthen physical fitness and avoid brain trauma", "pred": "use medication", "answer_type": "open"}
+{"sample_id": "slake_test_813", "question": "What modality is used to take this image?", "gold": "mri", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_814", "question": "Is this an MRI image with T2 weighted?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_815", "question": "What is the scanning plane of this image?", "gold": "transverse plane", "pred": "mri", "answer_type": "closed"}
+{"sample_id": "slake_test_816", "question": "Do the organs in the image exist in the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_817", "question": "Where is the brain non-enhancing tumor?", "gold": "left lobe", "pred": "left hemisphere", "answer_type": "closed"}
+{"sample_id": "slake_test_818", "question": "Is this a study of the head?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_819", "question": "What disease is/are shown on the left of brain?", "gold": "brain edema, brain non-enhancing tumor", "pred": "glioblastoma", "answer_type": "open"}
+{"sample_id": "slake_test_820", "question": "How many kinds of abnormalities are there in this image?", "gold": "2", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_821", "question": "How much damage will be caused to the body taking such an image?", "gold": "none", "pred": "10%", "answer_type": "closed"}
+{"sample_id": "slake_test_822", "question": "Is this an MRI scan?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_823", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "0.99", "answer_type": "closed"}
+{"sample_id": "slake_test_824", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_825", "question": "Do the organs in the image exist in the neck?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_826", "question": "Where is the brain edema located?", "gold": "left lobe", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_827", "question": "What organ system is pictured?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_828", "question": "Is the brain normal appearing?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_829", "question": "How much damage will be caused to the body taking such an image?", "gold": "none", "pred": "moderate", "answer_type": "closed"}
+{"sample_id": "slake_test_830", "question": "What modality is used to take this image?", "gold": "mri", "pred": "MRI", "answer_type": "closed"}
+{"sample_id": "slake_test_831", "question": "Which part of the body does this image belong to?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_832", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "1.5", "answer_type": "closed"}
+{"sample_id": "slake_test_833", "question": "What is the main organ in the image?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_834", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_835", "question": "Does the picture contain brian?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_836", "question": "What diseases are included in the picture?", "gold": "none", "pred": "brain tumors", "answer_type": "closed"}
+{"sample_id": "slake_test_837", "question": "Does the brain look abnormal?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_838", "question": "Is this image taken via MRI?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_839", "question": "Which kind of weighting is this image generated with, t1 or t2?", "gold": "t2", "pred": "t1", "answer_type": "closed"}
+{"sample_id": "slake_test_840", "question": "Is this a transverse section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_841", "question": "Which part do the organs in this image locate from the aspect of the whole body?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_842", "question": "Where are the abnormalities in this image?", "gold": "lower left lobe", "pred": "brain", "answer_type": "open"}
+{"sample_id": "slake_test_843", "question": "Which organ system is imaged?", "gold": "head", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_844", "question": "What disease is/are shown on the left of brain?", "gold": "brain edema", "pred": "lymphoma", "answer_type": "closed"}
+{"sample_id": "slake_test_845", "question": "How many kinds of abnormalities are there in this image?", "gold": "1", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_846", "question": "How much damage will be caused to the body taking such an image?", "gold": "none", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_847", "question": "Which is the kidney in this image?", "gold": "symmetrical to the bottom spine", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_848", "question": "What organ is the gray part on the left of the image?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_849", "question": "Does the stomach appear in the image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_850", "question": "Does the picture contain spleen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_851", "question": "What color is the spleen in the picture?", "gold": "gray", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_852", "question": "Which is smaller in this image,liver or right kidney?", "gold": "right kidney", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_853", "question": "How many organs are there in this image?", "gold": "6", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_854", "question": "How much damage will be caused to the body taking such an image?", "gold": "much", "pred": "10%", "answer_type": "closed"}
+{"sample_id": "slake_test_855", "question": "Which organs/organ is part of the lymphatic system in this image?", "gold": "spleen", "pred": "left kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_856", "question": "Which organs/organ is part of the urinary system in this image?", "gold": "kidney", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_857", "question": "Does the picture contain the organ which has the effect of discharging waste?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_858", "question": "Do any of the organs in the picture belong to the respiratory system?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_859", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_860", "question": "Where is the colon in this image?", "gold": "upper right", "pred": "right side", "answer_type": "closed"}
+{"sample_id": "slake_test_861", "question": "Is this a study of the abdomen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_862", "question": "Does the trachea exist in this picture?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_863", "question": "Does the picture contain bladder?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_864", "question": "Which is smaller in this image,liver or lung?", "gold": "lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_865", "question": "How many lungs have existed in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_866", "question": "What is the effect of the organ on the upper left of this image?", "gold": "biotransformation, detoxification", "pred": "peritoneum", "answer_type": "open"}
+{"sample_id": "slake_test_867", "question": "Which organs/organ in the picture belong to the respiratory system?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_868", "question": "Does the picture contain the organ that could be used for secreting enzymes?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_869", "question": "Do any of the organs in the picture belong to the digestive system?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_870", "question": "Which organ system is imaged?", "gold": "abdomen", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_871", "question": "Does the larynx appear in the image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_872", "question": "Does the lung exist in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_873", "question": "Which is smaller in this image,colon or liver?", "gold": "colon", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_874", "question": "How many existing heart in this image?", "gold": "0", "pred": "1", "answer_type": "closed"}
+{"sample_id": "slake_test_875", "question": "What is the function of the organs appearing in pairs in the picture?", "gold": "breathe", "pred": "peritoneum", "answer_type": "closed"}
+{"sample_id": "slake_test_876", "question": "Which organs/organ is part of the digestive system in this image?", "gold": "stomach, colon", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_877", "question": "Which organs/organ in the picture belong to the urinary system?", "gold": "kidney", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_878", "question": "Does the picture contain the organ which has the effect of detoxicating?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_879", "question": "Does the picture contain the organ which has the effect of adjusting water and osmotic pressure balance?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_880", "question": "What organ is the gray part on the right of the image?", "gold": "small bowel", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_881", "question": "Does the picture contain colon?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_882", "question": "Does the picture contain brain stem?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_883", "question": "Which is smaller in this image,kidney or small bowel?", "gold": "kidney", "pred": "small bowel", "answer_type": "closed"}
+{"sample_id": "slake_test_884", "question": "How many existing heart in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_885", "question": "What is the effect of the organ on the top of this image?", "gold": "absorb nutrients, secrete enzymes, digest food", "pred": "fluid", "answer_type": "open"}
+{"sample_id": "slake_test_886", "question": "Are there some organs controlling heartbeat and breathing in this image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_887", "question": "Does the picture contain the organ which has the effect of digesting food?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_888", "question": "Which is the kidney in this image?", "gold": "symmetrical to the bottom spine", "pred": "right", "answer_type": "open"}
+{"sample_id": "slake_test_889", "question": "What organ is the black part on the upper left of the image?", "gold": "small bowel", "pred": "bowel", "answer_type": "closed"}
+{"sample_id": "slake_test_890", "question": "Does the rectum appear in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_891", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_892", "question": "What color does the left kidney show in the picture?", "gold": "gray", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_893", "question": "Which is smaller in this image, liver or right kidney?", "gold": "liver", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_894", "question": "How many organs are there in this image?", "gold": "5", "pred": "4", "answer_type": "closed"}
+{"sample_id": "slake_test_895", "question": "What is the shape of spinal cord in this image?", "gold": "circular", "pred": "cross-section", "answer_type": "closed"}
+{"sample_id": "slake_test_896", "question": "What is the effect of the organ on the top of this image?", "gold": "absorb nutrients, secrete enzymes, digest food", "pred": "infarct", "answer_type": "open"}
+{"sample_id": "slake_test_897", "question": "Which organs/organ is part of the nervous system in this image?", "gold": "spinal cord", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_898", "question": "Does the picture contain the organ which has the effect of digesting food?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_899", "question": "Does the picture contain the organ that could be used for secreting enzymes?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_900", "question": "Where is the liver in this image?", "gold": "left", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_901", "question": "Is this a study of the abdomen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_902", "question": "Does the picture contain colon?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_903", "question": "Does the humerus head exist in this picture?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_904", "question": "What color does the duodenum show in the picture?", "gold": "gray", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_905", "question": "Which is smaller in this image, spleen or kidney?", "gold": "spleen", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_906", "question": "How many lungs have existed in this image?", "gold": "0", "pred": "4", "answer_type": "closed"}
+{"sample_id": "slake_test_907", "question": "What is the shape of spleen in the picture?", "gold": "oval", "pred": "bean", "answer_type": "closed"}
+{"sample_id": "slake_test_908", "question": "What is the function of the organ on the center of this image?", "gold": "absorb nutrients, secrete enzymes, digest food", "pred": "kidney", "answer_type": "open"}
+{"sample_id": "slake_test_909", "question": "Which organs/organ is part of the nervous system in this image?", "gold": "spinal cord", "pred": "the right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_910", "question": "Are there organs in the picture that can adjust water and osmotic pressure balance?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_911", "question": "Are there any organs used for breathing in this image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_912", "question": "Is this a transverse section?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_913", "question": "Where is the stomach in this image?", "gold": "upper right", "pred": "abdomen", "answer_type": "closed"}
+{"sample_id": "slake_test_914", "question": "Which organ system is imaged?", "gold": "abdomen", "pred": "the gastrointestinal system", "answer_type": "closed"}
+{"sample_id": "slake_test_915", "question": "Does the picture contain eyes?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_916", "question": "Is there femoral head in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_917", "question": "Which is bigger in this image,liver or stomach?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_918", "question": "How many kidneys have existed in this image?", "gold": "0", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_919", "question": "What is the shape of spinal cord in this image?", "gold": "circular", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_920", "question": "What is the function of the rightmost organ in this picture?", "gold": "improve the body's immunity", "pred": "ortum", "answer_type": "open"}
+{"sample_id": "slake_test_921", "question": "Which organs/organ in the picture belong to the lymphatic system?", "gold": "spleen", "pred": "the liver", "answer_type": "closed"}
+{"sample_id": "slake_test_922", "question": "Does the picture contain the organ that could receive sound?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_923", "question": "Does the picture contain the organ which has the effect of gas delivery?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_924", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_925", "question": "Where is the esophagus in this image?", "gold": "center", "pred": "neck", "answer_type": "closed"}
+{"sample_id": "slake_test_926", "question": "What is the organ system visualized?", "gold": "abdomen", "pred": "aorta", "answer_type": "closed"}
+{"sample_id": "slake_test_927", "question": "Does the esophagus exist in this picture?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_928", "question": "Does the stomach appear in the image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_929", "question": "What color is the spleen in this image?", "gold": "gray", "pred": "gray", "answer_type": "closed"}
+{"sample_id": "slake_test_930", "question": "Which is the biggest in this image, spleen, heart or liver?", "gold": "liver", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_931", "question": "How many existing heart in this image?", "gold": "1", "pred": "1", "answer_type": "closed"}
+{"sample_id": "slake_test_932", "question": "How much damage will be caused to the body taking such an image?", "gold": "much", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_933", "question": "Are there organs in the picture that can digest food?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_934", "question": "What modality is used to take this image?", "gold": "mri", "pred": "t2 weighted", "answer_type": "closed"}
+{"sample_id": "slake_test_935", "question": "Which part of the body does this image belong to?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_936", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "4.5", "answer_type": "closed"}
+{"sample_id": "slake_test_937", "question": "What is the main organ in the image?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_938", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_939", "question": "Does the picture contain brian?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_940", "question": "What diseases are included in the picture?", "gold": "brain tumor, brain edema", "pred": "epilepsy", "answer_type": "open"}
+{"sample_id": "slake_test_941", "question": "Is the brain healthy?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_942", "question": "Where is/are the abnormality located?", "gold": "lower left", "pred": "left temporal lobe", "answer_type": "closed"}
+{"sample_id": "slake_test_943", "question": "Which part of the body does this image belong to?", "gold": "abdomen", "pred": "pelvis", "answer_type": "closed"}
+{"sample_id": "slake_test_944", "question": "Where is the heart in this image,left,top or upper left?", "gold": "top", "pred": "upper left", "answer_type": "closed"}
+{"sample_id": "slake_test_945", "question": "Is this a study of the abdomen?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_946", "question": "Does the picture contain heart?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_947", "question": "Does the picture contain stomach?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_948", "question": "Which is smaller in this image, esophagus or liver?", "gold": "esophagus", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_949", "question": "How many lungs have existed in this image?", "gold": "2", "pred": "2", "answer_type": "closed"}
+{"sample_id": "slake_test_950", "question": "How much damage will be caused to the body taking such an image?", "gold": "much", "pred": "no damage", "answer_type": "closed"}
+{"sample_id": "slake_test_951", "question": "Which organs/organ in the picture belong to the digestive system?", "gold": "esophagus", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_952", "question": "Does the picture contain the organ which has the effect of gas delivery?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_953", "question": "Does the picture contain the organ that could promote blood flow?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_954", "question": "In what plane is this image scanned?", "gold": "transverse plane", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_955", "question": "What is the leftmost organ in this image?", "gold": "right lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_956", "question": "Does the picture contain spinal cord?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_957", "question": "Does the rectum appear in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_958", "question": "What color is the lung in this image?", "gold": "black", "pred": "white", "answer_type": "closed"}
+{"sample_id": "slake_test_959", "question": "Which is smaller in this image,heart or esophagus?", "gold": "esophagus", "pred": "esophagus", "answer_type": "closed"}
+{"sample_id": "slake_test_960", "question": "How many organs are there in this image?", "gold": "4", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_961", "question": "What is the function of the organ on the top of this image?", "gold": "promote blood flow", "pred": "heart", "answer_type": "open"}
+{"sample_id": "slake_test_962", "question": "Does the picture contain the organ that could receive sound?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_963", "question": "Does the picture contain the organ which has the effect of sensing light?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_964", "question": "What modality is used to take this image?", "gold": "ct", "pred": "gyri", "answer_type": "closed"}
+{"sample_id": "slake_test_965", "question": "Where does the image represent in the body?", "gold": "pelvic cavity", "pred": "midline", "answer_type": "closed"}
+{"sample_id": "slake_test_966", "question": "Where is the rectum existing in this image?", "gold": "bottom", "pred": "bottom", "answer_type": "closed"}
+{"sample_id": "slake_test_967", "question": "What organ system is primarily present in this image?", "gold": "pelvic cavity", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_968", "question": "Does the picture contain bladder?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_969", "question": "Does the parotid appear in the image?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_970", "question": "Which is smaller in this image, bladder or rectum?", "gold": "rectum", "pred": "rectum", "answer_type": "closed"}
+{"sample_id": "slake_test_971", "question": "How many femoral heads are shown in this image?", "gold": "0", "pred": "3", "answer_type": "closed"}
+{"sample_id": "slake_test_972", "question": "What is the function of the organ on the bottom of this picture?", "gold": "store feces, excrete feces", "pred": "gut", "answer_type": "open"}
+{"sample_id": "slake_test_973", "question": "Which organs/organ in the picture belong to the digestive system?", "gold": "rectum", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_974", "question": "Does the picture contain the organ which has the effect of discharging waste?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_975", "question": "Does the picture contain the organ which has the effect of excreting feces?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_976", "question": "Is this a coronal section?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_977", "question": "Which part do the organs in this image locate from the aspect of the whole body?", "gold": "pelvic cavity", "pred": "right kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_978", "question": "Where is rectum in this image?", "gold": "bottom", "pred": "right", "answer_type": "closed"}
+{"sample_id": "slake_test_979", "question": "What is the organ system visualized?", "gold": "pelvic cavity", "pred": "endocrine", "answer_type": "closed"}
+{"sample_id": "slake_test_980", "question": "Does the picture contain rectum?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_981", "question": "Does the picture contain bladder?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_982", "question": "What is the largest organ in the picture?", "gold": "bladder", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_983", "question": "What is the effect of the gray organ on the center of this picture?", "gold": "store urine", "pred": "increased", "answer_type": "closed"}
+{"sample_id": "slake_test_984", "question": "Which organs/organ is part of the digestive system in this image?", "gold": "rectum", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_985", "question": "Does the picture contain the organ which has the effect of excreting feces?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_986", "question": "Does the picture contain the organ which has the effect of detoxicating?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_987", "question": "Which part of the body does this image belong to?", "gold": "pelvic cavity", "pred": "pelvis", "answer_type": "closed"}
+{"sample_id": "slake_test_988", "question": "Is this a study of the pelvic cavity?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_989", "question": "Does the picture contain colon?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_990", "question": "Which organs/organ in the picture belong to the urinary system?", "gold": "bladder", "pred": "kidneys", "answer_type": "closed"}
+{"sample_id": "slake_test_991", "question": "Are there organs in the picture that can deliver food?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_992", "question": "How was this image taken?", "gold": "ct", "pred": "with contrast", "answer_type": "closed"}
+{"sample_id": "slake_test_993", "question": "Where does the picture show?", "gold": "pelvic cavity", "pred": "left kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_994", "question": "Does the rectum exist in this picture?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_995", "question": "Which is bigger in this image, small bowel or colon?", "gold": "small bowel", "pred": "colon", "answer_type": "closed"}
+{"sample_id": "slake_test_996", "question": "What is the function of the organ on the bottom of this image?", "gold": "digest food, absorb water, excrete body waste", "pred": "liver", "answer_type": "open"}
+{"sample_id": "slake_test_997", "question": "Do any of the organs in the picture belong to the urinary system?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_998", "question": "What organ system is pictured?", "gold": "pelvic cavity", "pred": "lymphatic system", "answer_type": "closed"}
+{"sample_id": "slake_test_999", "question": "Is there colon in the image?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1000", "question": "Which is smaller in this image, colon or small bowel?", "gold": "colon", "pred": "small bowel", "answer_type": "closed"}
+{"sample_id": "slake_test_1001", "question": "What is the function of the organ on the top of this image?", "gold": "absorb nutrients, secrete enzymes, digest food", "pred": "heart", "answer_type": "open"}
+{"sample_id": "slake_test_1002", "question": "Do any of the organs in the picture belong to the digestive system?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1003", "question": "Is this a coronal plane?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1004", "question": "Which part of the human body is the organ located in the image?", "gold": "pelvic cavity", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_1005", "question": "Where is colon in this image?", "gold": "upper left", "pred": "iliac region", "answer_type": "closed"}
+{"sample_id": "slake_test_1006", "question": "What organ system is primarily present in this image?", "gold": "pelvic cavity", "pred": "gastrointestinal", "answer_type": "closed"}
+{"sample_id": "slake_test_1007", "question": "Is there spinal cord in this picture?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1008", "question": "What is the effect of the organ on the left of this picture?", "gold": "digest food, absorb water, excrete body waste", "pred": "horizontal", "answer_type": "open"}
+{"sample_id": "slake_test_1009", "question": "Which organs/organ is part of the digestive system in this image?", "gold": "colon, small bowel", "pred": "stomach", "answer_type": "open"}
+{"sample_id": "slake_test_1010", "question": "Are there organs in the picture that can promote blood flow?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1011", "question": "What modality is used to take this image?", "gold": "mri", "pred": "ms", "answer_type": "closed"}
+{"sample_id": "slake_test_1012", "question": "Which part of the body does this image belong to?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1013", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "right-right", "answer_type": "closed"}
+{"sample_id": "slake_test_1014", "question": "What is the main organ in the image?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1015", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1016", "question": "Does the picture contain brian?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1017", "question": "What diseases are included in the picture?", "gold": "none", "pred": "chorioretinitis", "answer_type": "closed"}
+{"sample_id": "slake_test_1018", "question": "Is the brain healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1019", "question": "What modality is used to take this image?", "gold": "mri", "pred": "rt", "answer_type": "closed"}
+{"sample_id": "slake_test_1020", "question": "Which part of the body does this image belong to?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1021", "question": "What is the mr weighting in this image?", "gold": "t2", "pred": "normal", "answer_type": "closed"}
+{"sample_id": "slake_test_1022", "question": "What is the main organ in the image?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1023", "question": "What is the largest organ in the picture?", "gold": "brain", "pred": "brain", "answer_type": "closed"}
+{"sample_id": "slake_test_1024", "question": "Does the picture contain brian?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1025", "question": "What diseases are included in the picture?", "gold": "none", "pred": "brain tumors", "answer_type": "closed"}
+{"sample_id": "slake_test_1026", "question": "Is the brain healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1027", "question": "What modality is used to take this image?", "gold": "ct", "pred": "ct", "answer_type": "closed"}
+{"sample_id": "slake_test_1028", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "left kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_1029", "question": "What is the main organ in the image?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_1030", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_1031", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1032", "question": "Does the picture contain lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1033", "question": "Does the picture contain heart?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1034", "question": "What diseases are included in the picture?", "gold": "none", "pred": "heart disease", "answer_type": "closed"}
+{"sample_id": "slake_test_1035", "question": "Is the lung healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1036", "question": "Which is the biggest in this image,lung,liver or heart?", "gold": "lung", "pred": "heart", "answer_type": "closed"}
+{"sample_id": "slake_test_1037", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_1038", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_1039", "question": "What is the main organ in the image?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_1040", "question": "What is the largest organ in the picture?", "gold": "liver", "pred": "stomach", "answer_type": "closed"}
+{"sample_id": "slake_test_1041", "question": "Does the picture contain liver?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1042", "question": "Does the picture contain lung?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1043", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1044", "question": "Does the lung look healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1045", "question": "Which is the biggest in this image,lung,liver or heart?", "gold": "liver", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_1046", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_1047", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_1048", "question": "What is the main organ in the image?", "gold": "lung, heart", "pred": "kidney", "answer_type": "closed"}
+{"sample_id": "slake_test_1049", "question": "What is the largest organ in the picture?", "gold": "lung", "pred": "lungs", "answer_type": "closed"}
+{"sample_id": "slake_test_1050", "question": "Does the picture contain liver?", "gold": "no", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1051", "question": "Does the picture contain lung?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1052", "question": "Does the picture contain heart?", "gold": "yes", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1053", "question": "Is the lung healthy?", "gold": "yes", "pred": "no", "answer_type": "closed"}
+{"sample_id": "slake_test_1054", "question": "Which is the biggest in this image,lung,liver or heart?", "gold": "lung", "pred": "liver", "answer_type": "closed"}
+{"sample_id": "slake_test_1055", "question": "What modality is used to take this image?", "gold": "ct", "pred": "axial", "answer_type": "closed"}
+{"sample_id": "slake_test_1056", "question": "Which part of the body does this image belong to?", "gold": "chest", "pred": "bowel", "answer_type": "closed"}
+{"sample_id": "slake_test_1057", "question": "What is the main organ in the image?", "gold": "spinal cord", "pred": "bowel", "answer_type": "closed"}
+{"sample_id": "slake_test_1058", "question": "Does the picture contain liver?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1059", "question": "Does the picture contain lung?", "gold": "no", "pred": "yes", "answer_type": "closed"}
+{"sample_id": "slake_test_1060", "question": "Does the picture contain heart?", "gold": "no", "pred": "yes", "answer_type": "closed"}

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import sys
 import time
 from pathlib import Path
@@ -12,6 +13,31 @@ from typing import Any, Dict, List, Optional
 import torch
 import yaml
 from tqdm import tqdm
+
+
+def _atomic_write_text(path: Path, text: str, retries: int = 5) -> None:
+    """Write via temp file + replace; retry on flaky Windows OSError 22."""
+    path = Path(path).resolve()
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_name(path.name + ".tmp")
+    last_err: Optional[Exception] = None
+    for i in range(retries):
+        try:
+            with open(tmp, "w", encoding="utf-8", newline="\n") as f:
+                f.write(text)
+                f.flush()
+                os.fsync(f.fileno())
+            os.replace(tmp, path)
+            return
+        except OSError as e:
+            last_err = e
+            time.sleep(0.5 * (i + 1))
+            try:
+                if tmp.exists():
+                    tmp.unlink()
+            except OSError:
+                pass
+    raise OSError(f"Failed to write {path}: {last_err}") from last_err
 
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT) not in sys.path:
@@ -114,8 +140,15 @@ def evaluate(cfg: Dict[str, Any]) -> Dict[str, Any]:
         "run_name",
         f"eval_{cfg['model']}_{cfg.get('method','zeroshot')}_{cfg.get('quant','fp')}_{cfg['dataset']}",
     )
-    out_dir = Path(cfg.get("output_dir", "results")) / run_name
+    out_dir = (ROOT / cfg.get("output_dir", "results") / run_name).resolve()
     out_dir.mkdir(parents=True, exist_ok=True)
+    partial_path = out_dir / "predictions.partial.jsonl"
+    # Fresh partial log for this run (avoids mixing with a previous crashed attempt)
+    if partial_path.exists():
+        try:
+            partial_path.unlink()
+        except OSError:
+            pass
 
     model, processor, spec = load_model_and_processor(
         cfg["model"],
@@ -176,6 +209,23 @@ def evaluate(cfg: Dict[str, Any]) -> Dict[str, Any]:
             golds.append(s.answer)
             types.append(s.answer_type)
             rss.tick()
+            # Incremental save so a late Windows write error cannot wipe a full run
+            try:
+                with open(partial_path, "a", encoding="utf-8", newline="\n") as pf:
+                    pf.write(
+                        json.dumps(
+                            {
+                                "sample_id": s.sample_id,
+                                "question": s.question,
+                                "gold": s.answer,
+                                "pred": text,
+                                "answer_type": s.answer_type,
+                            }
+                        )
+                        + "\n"
+                    )
+            except OSError as e:
+                print(f"[eval] partial save warning: {e}")
 
     metrics = score_predictions(preds, golds, types)
     scores = per_sample_scores(preds, golds, types)
@@ -197,9 +247,13 @@ def evaluate(cfg: Dict[str, Any]) -> Dict[str, Any]:
         }
         for s, p, g, t in zip(samples, preds, golds, types)
     ]
-    with open(out_dir / "predictions.jsonl", "w", encoding="utf-8") as f:
-        for row in pred_rows:
-            f.write(json.dumps(row) + "\n")
+    pred_text = "".join(json.dumps(row) + "\n" for row in pred_rows)
+    _atomic_write_text(out_dir / "predictions.jsonl", pred_text)
+    if partial_path.exists():
+        try:
+            partial_path.unlink()
+        except OSError:
+            pass
 
     result = {
         "run_name": run_name,
@@ -227,11 +281,10 @@ def evaluate(cfg: Dict[str, Any]) -> Dict[str, Any]:
         "spec": {"hf_id": spec.hf_id, "approx_params_b": spec.approx_params_b},
         "output_dir": str(out_dir),
     }
-    with open(out_dir / "eval_result.json", "w", encoding="utf-8") as f:
-        json.dump(result, f, indent=2)
-    results_dir = Path(cfg.get("results_dir", "results"))
+    _atomic_write_text(out_dir / "eval_result.json", json.dumps(result, indent=2))
+    results_dir = (ROOT / cfg.get("results_dir", "results")).resolve()
     results_dir.mkdir(parents=True, exist_ok=True)
-    with open(results_dir / "eval_runs.jsonl", "a", encoding="utf-8") as f:
+    with open(results_dir / "eval_runs.jsonl", "a", encoding="utf-8", newline="\n") as f:
         f.write(json.dumps(result) + "\n")
     n_empty = sum(1 for p in preds if not (p or "").strip())
     result["n_empty_preds"] = n_empty
@@ -239,8 +292,7 @@ def evaluate(cfg: Dict[str, Any]) -> Dict[str, Any]:
     mean_e2e = float((result.get("latency") or {}).get("mean_ttft_s") or 0.0)
     if len(preds) > 0 and n_empty / len(preds) > 0.8 and mean_e2e < 0.05:
         result["status"] = "failed_generations"
-        with open(out_dir / "eval_result.json", "w", encoding="utf-8") as f:
-            json.dump(result, f, indent=2)
+        _atomic_write_text(out_dir / "eval_result.json", json.dumps(result, indent=2))
         print(json.dumps({k: result[k] for k in ("run_name", "metrics", "latency", "peak_rss_gb")}, indent=2))
         raise RuntimeError(
             f"Too many empty predictions ({n_empty}/{len(preds)}) with near-zero latency."

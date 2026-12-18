@@ -26,6 +26,15 @@ def load_jsonl(path: Path) -> List[Dict[str, Any]]:
     return rows
 
 
+def _dedupe_latest(rows: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """Keep the last log line per run_name (retrains overwrite earlier failed runs)."""
+    latest: Dict[str, Dict[str, Any]] = {}
+    for r in rows:
+        key = r.get("run_name") or id(r)
+        latest[str(key)] = r
+    return list(latest.values())
+
+
 def eval_df() -> pd.DataFrame:
     rows = load_jsonl(RESULTS / "eval_runs.jsonl")
     # Fall back to smoke pipeline output only if no real runs exist yet
@@ -33,6 +42,7 @@ def eval_df() -> pd.DataFrame:
         rows = load_jsonl(RESULTS / "eval_runs_smoke.jsonl")
         if rows:
             print("[make_tables] Using smoke results (no real eval_runs.jsonl yet).")
+    rows = _dedupe_latest(rows)
 
     flat = []
     for r in rows:
@@ -68,6 +78,7 @@ def train_df() -> pd.DataFrame:
         rows = load_jsonl(RESULTS / "train_runs_smoke.jsonl")
         if rows:
             print("[make_tables] Using smoke train results (no real train_runs.jsonl yet).")
+    rows = _dedupe_latest(rows)
 
     flat = []
     for r in rows:
@@ -130,6 +141,11 @@ def main():
     tdf = train_df()
     edf.to_csv(RESULTS / "eval_summary.csv", index=False)
     tdf.to_csv(RESULTS / "train_summary.csv", index=False)
+
+    # Normalize LoRA-r16 method name from run_name when missing
+    if not edf.empty and "run_name" in edf.columns:
+        mask = edf["run_name"].astype(str).str.contains("lora_r16", na=False)
+        edf.loc[mask, "method"] = "lora_r16"
 
     # Main accuracy table: model x method x quant on vqa_rad
     if not edf.empty:

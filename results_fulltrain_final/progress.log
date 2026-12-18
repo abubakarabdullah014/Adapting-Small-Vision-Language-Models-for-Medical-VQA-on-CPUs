@@ -1,0 +1,215 @@
+2026-12-16 17:34:07 WARNING: the charger is NOT plugged in
+2026-12-16 17:34:07 start; free memory 6.9 GB
+2026-12-16 17:35:54 zero-shot: tested 50/451
+2026-12-16 17:37:42 zero-shot: tested 100/451
+2026-12-16 17:39:36 zero-shot: tested 150/451
+2026-12-16 17:41:42 zero-shot: tested 200/451
+2026-12-16 17:43:40 zero-shot: tested 250/451
+2026-12-16 17:46:49 zero-shot: tested 300/451
+2026-12-16 17:50:54 zero-shot: tested 350/451
+2026-12-16 17:55:09 zero-shot: tested 400/451
+2026-12-16 17:59:42 zero-shot: tested 450/451
+2026-12-16 17:59:50 zero-shot: DONE overall 0.4338, short 0.4744, long F1 0.1743
+2026-12-16 18:11:22 seed 0: 100/5379 questions, loss 1.138, 10.0 h left for this seed
+2026-12-16 18:19:23 seed 0: 200/5379 questions, loss 0.644, 8.4 h left for this seed
+2026-12-16 18:27:16 seed 0: 300/5379 questions, loss 0.407, 7.7 h left for this seed
+2026-12-16 18:41:33 seed 0: 400/5379 questions, loss 0.499, 8.6 h left for this seed
+2026-12-16 18:48:51 seed 0: 500/5379 questions, loss 0.490, 7.9 h left for this seed
+2026-12-16 18:56:39 seed 0: 600/5379 questions, loss 0.621, 7.5 h left for this seed
+2026-12-16 19:03:20 seed 0: 700/5379 questions, loss 0.541, 7.1 h left for this seed
+2026-12-16 19:08:52 seed 0: 800/5379 questions, loss 0.464, 6.6 h left for this seed
+2026-12-16 19:16:00 seed 0: 900/5379 questions, loss 0.344, 6.3 h left for this seed
+2026-12-16 19:21:17 seed 0: 1000/5379 questions, loss 0.425, 5.9 h left for this seed
+2026-12-16 19:27:17 seed 0: 1100/5379 questions, loss 0.459, 5.7 h left for this seed
+2026-12-16 19:32:21 seed 0: 1200/5379 questions, loss 0.529, 5.4 h left for this seed
+2026-12-16 19:37:33 seed 0: 1300/5379 questions, loss 0.422, 5.1 h left for this seed
+2026-12-16 19:42:53 seed 0: 1400/5379 questions, loss 0.445, 4.9 h left for this seed
+2026-12-16 19:48:35 seed 0: 1500/5379 questions, loss 0.508, 4.7 h left for this seed
+2026-12-16 19:54:58 seed 0: 1600/5379 questions, loss 0.335, 4.5 h left for this seed
+2026-12-16 20:02:19 seed 0: 1700/5379 questions, loss 0.355, 4.4 h left for this seed
+2026-12-16 20:09:33 seed 0: 1800/5379 questions, loss 0.259, 4.3 h left for this seed
+2026-12-16 20:16:41 seed 0: 1900/5379 questions, loss 0.181, 4.2 h left for this seed
+2026-12-16 20:23:45 seed 0: 2000/5379 questions, loss 0.222, 4.0 h left for this seed
+2026-12-16 20:30:57 seed 0: 2100/5379 questions, loss 0.176, 3.9 h left for this seed
+2026-12-16 20:38:02 seed 0: 2200/5379 questions, loss 0.244, 3.8 h left for this seed
+2026-12-16 20:45:59 seed 0: 2300/5379 questions, loss 0.221, 3.7 h left for this seed
+2026-12-16 20:54:25 seed 0: 2400/5379 questions, loss 0.118, 3.6 h left for this seed
+2026-12-16 21:01:21 seed 0: 2500/5379 questions, loss 0.206, 3.5 h left for this seed
+2026-12-16 21:09:47 start; free memory 6.5 GB
+2026-12-16 21:09:50 seed 0: resumed at 2500/5379
+2026-12-16 21:17:12 seed 0: 2600/5379 questions, loss 0.222, 3.4 h left for this seed
+2026-12-16 21:24:05 seed 0: 2700/5379 questions, loss 0.147, 3.2 h left for this seed
+2026-12-16 21:31:01 seed 0: 2800/5379 questions, loss 0.296, 3.0 h left for this seed
+2026-12-16 21:38:02 seed 0: 2900/5379 questions, loss 0.175, 2.9 h left for this seed
+2026-12-16 21:45:02 seed 0: 3000/5379 questions, loss 0.179, 2.8 h left for this seed
+2026-12-16 21:52:15 seed 0: 3100/5379 questions, loss 0.156, 2.7 h left for this seed
+2026-12-16 21:59:30 seed 0: 3200/5379 questions, loss 0.097, 2.6 h left for this seed
+2026-12-16 22:06:28 seed 0: 3300/5379 questions, loss 0.355, 2.5 h left for this seed
+2026-12-16 22:12:30 seed 0: 3400/5379 questions, loss 0.128, 2.3 h left for this seed
+2026-12-16 22:18:27 seed 0: 3500/5379 questions, loss 0.218, 2.1 h left for this seed
+2026-12-16 22:24:23 seed 0: 3600/5379 questions, loss 0.198, 2.0 h left for this seed
+2026-12-16 22:30:26 seed 0: 3700/5379 questions, loss 0.054, 1.9 h left for this seed
+2026-12-16 22:36:19 seed 0: 3800/5379 questions, loss 0.079, 1.8 h left for this seed
+2026-12-16 22:42:19 seed 0: 3900/5379 questions, loss 0.122, 1.6 h left for this seed
+2026-12-16 22:48:42 seed 0: 4000/5379 questions, loss 0.050, 1.5 h left for this seed
+2026-12-16 22:54:59 seed 0: 4100/5379 questions, loss 0.153, 1.4 h left for this seed
+2026-12-16 23:01:35 seed 0: 4200/5379 questions, loss 0.044, 1.3 h left for this seed
+2026-12-16 23:08:24 seed 0: 4300/5379 questions, loss 0.049, 1.2 h left for this seed
+2026-12-16 23:14:28 seed 0: 4400/5379 questions, loss 0.086, 1.1 h left for this seed
+2026-12-16 23:19:50 seed 0: 4500/5379 questions, loss 0.119, 1.0 h left for this seed
+2026-12-16 23:24:59 seed 0: 4600/5379 questions, loss 0.091, 0.8 h left for this seed
+2026-12-16 23:29:53 seed 0: 4700/5379 questions, loss 0.095, 0.7 h left for this seed
+2026-12-16 23:34:44 seed 0: 4800/5379 questions, loss 0.110, 0.6 h left for this seed
+2026-12-16 23:39:19 seed 0: 4900/5379 questions, loss 0.067, 0.5 h left for this seed
+2026-12-16 23:43:53 seed 0: 5000/5379 questions, loss 0.086, 0.4 h left for this seed
+2026-12-16 23:48:49 seed 0: 5100/5379 questions, loss 0.096, 0.3 h left for this seed
+2026-12-16 23:53:47 seed 0: 5200/5379 questions, loss 0.049, 0.2 h left for this seed
+2026-12-17 00:01:57 seed 0: 5300/5379 questions, loss 0.167, 0.1 h left for this seed
+2026-12-17 00:08:29 seed 0: 5379/5379 questions, loss 0.162, 0.0 h left for this seed
+2026-12-17 00:10:43 seed 0: tested 50/451
+2026-12-17 00:12:45 seed 0: tested 100/451
+2026-12-17 00:14:54 seed 0: tested 150/451
+2026-12-17 00:17:03 seed 0: tested 200/451
+2026-12-17 00:19:09 seed 0: tested 250/451
+2026-12-17 00:21:17 seed 0: tested 300/451
+2026-12-17 00:23:22 seed 0: tested 350/451
+2026-12-17 00:25:27 seed 0: tested 400/451
+2026-12-17 00:27:30 seed 0: tested 450/451
+2026-12-17 00:27:33 seed 0: DONE overall 0.4825, short 0.5385, long F1 0.1244
+2026-12-17 00:34:42 seed 1: 100/5379 questions, loss 1.001, 6.2 h left for this seed
+2026-12-17 00:42:10 seed 1: 200/5379 questions, loss 0.606, 6.3 h left for this seed
+2026-12-17 00:50:07 seed 1: 300/5379 questions, loss 0.470, 6.4 h left for this seed
+2026-12-17 00:58:01 seed 1: 400/5379 questions, loss 0.499, 6.3 h left for this seed
+2026-12-17 01:05:13 seed 1: 500/5379 questions, loss 0.432, 6.1 h left for this seed
+2026-12-17 01:12:09 seed 1: 600/5379 questions, loss 0.417, 5.9 h left for this seed
+2026-12-17 01:19:03 seed 1: 700/5379 questions, loss 0.418, 5.7 h left for this seed
+2026-12-17 01:26:01 seed 1: 800/5379 questions, loss 0.567, 5.6 h left for this seed
+2026-12-17 01:32:56 seed 1: 900/5379 questions, loss 0.482, 5.4 h left for this seed
+2026-12-17 01:40:05 seed 1: 1000/5379 questions, loss 0.491, 5.3 h left for this seed
+2026-12-17 01:47:00 seed 1: 1100/5379 questions, loss 0.401, 5.1 h left for this seed
+2026-12-17 01:54:04 seed 1: 1200/5379 questions, loss 0.350, 5.0 h left for this seed
+2026-12-17 02:00:56 seed 1: 1300/5379 questions, loss 0.442, 4.9 h left for this seed
+2026-12-17 02:08:54 seed 1: 1400/5379 questions, loss 0.480, 4.8 h left for this seed
+2026-12-17 02:19:01 seed 1: 1500/5379 questions, loss 0.464, 4.8 h left for this seed
+2026-12-17 02:29:02 seed 1: 1600/5379 questions, loss 0.412, 4.8 h left for this seed
+2026-12-17 02:36:19 seed 1: 1700/5379 questions, loss 0.371, 4.6 h left for this seed
+2026-12-17 02:43:17 seed 1: 1800/5379 questions, loss 0.437, 4.5 h left for this seed
+2026-12-17 17:22:46 WARNING: the charger is NOT plugged in
+2026-12-17 17:22:47 start; free memory 7.6 GB
+2026-12-17 17:22:52 seed 1: resumed at 1900/5379
+2026-12-17 17:26:52 WARNING: the charger is NOT plugged in
+2026-12-17 17:26:52 start; free memory 9.1 GB
+2026-12-17 17:26:56 seed 1: resumed at 1900/5379
+2026-12-17 17:34:30 seed 1: 2000/5379 questions, loss 0.333, 4.3 h left for this seed
+2026-12-17 17:41:52 seed 1: 2100/5379 questions, loss 0.283, 4.1 h left for this seed
+2026-12-17 17:49:19 seed 1: 2200/5379 questions, loss 0.228, 4.0 h left for this seed
+2026-12-17 17:56:50 seed 1: 2300/5379 questions, loss 0.176, 3.8 h left for this seed
+2026-12-17 18:04:10 seed 1: 2400/5379 questions, loss 0.176, 3.7 h left for this seed
+2026-12-17 18:11:16 seed 1: 2500/5379 questions, loss 0.177, 3.5 h left for this seed
+2026-12-17 18:18:51 seed 1: 2600/5379 questions, loss 0.292, 3.4 h left for this seed
+2026-12-17 18:31:07 seed 1: 2700/5379 questions, loss 0.171, 3.6 h left for this seed
+2026-12-17 18:39:50 seed 1: 2800/5379 questions, loss 0.160, 3.5 h left for this seed
+2026-12-17 18:48:59 seed 1: 2900/5379 questions, loss 0.224, 3.4 h left for this seed
+2026-12-17 18:56:06 seed 1: 3000/5379 questions, loss 0.217, 3.2 h left for this seed
+2026-12-17 19:03:34 seed 1: 3100/5379 questions, loss 0.132, 3.1 h left for this seed
+2026-12-17 19:11:26 seed 1: 3200/5379 questions, loss 0.206, 2.9 h left for this seed
+2026-12-17 19:18:25 seed 1: 3300/5379 questions, loss 0.186, 2.8 h left for this seed
+2026-12-17 19:25:23 seed 1: 3400/5379 questions, loss 0.139, 2.6 h left for this seed
+2026-12-17 19:32:30 seed 1: 3500/5379 questions, loss 0.191, 2.5 h left for this seed
+2026-12-17 19:39:02 seed 1: 3600/5379 questions, loss 0.069, 2.3 h left for this seed
+2026-12-17 19:43:17 seed 1: 3700/5379 questions, loss 0.100, 2.1 h left for this seed
+2026-12-17 19:47:23 seed 1: 3800/5379 questions, loss 0.075, 1.9 h left for this seed
+2026-12-17 19:51:31 seed 1: 3900/5379 questions, loss 0.141, 1.8 h left for this seed
+2026-12-17 19:55:40 seed 1: 4000/5379 questions, loss 0.092, 1.6 h left for this seed
+2026-12-17 20:00:13 seed 1: 4100/5379 questions, loss 0.129, 1.5 h left for this seed
+2026-12-17 20:06:01 seed 1: 4200/5379 questions, loss 0.093, 1.4 h left for this seed
+2026-12-17 20:12:25 seed 1: 4300/5379 questions, loss 0.106, 1.2 h left for this seed
+2026-12-17 20:18:56 seed 1: 4400/5379 questions, loss 0.091, 1.1 h left for this seed
+2026-12-17 20:25:50 seed 1: 4500/5379 questions, loss 0.113, 1.0 h left for this seed
+2026-12-17 20:33:06 seed 1: 4600/5379 questions, loss 0.049, 0.9 h left for this seed
+2026-12-17 20:43:59 seed 1: 4700/5379 questions, loss 0.106, 0.8 h left for this seed
+2026-12-17 20:53:13 seed 1: 4800/5379 questions, loss 0.084, 0.7 h left for this seed
+2026-12-17 21:02:14 seed 1: 4900/5379 questions, loss 0.068, 0.6 h left for this seed
+2026-12-17 21:11:16 seed 1: 5000/5379 questions, loss 0.142, 0.5 h left for this seed
+2026-12-17 21:18:27 seed 1: 5100/5379 questions, loss 0.094, 0.3 h left for this seed
+2026-12-17 21:25:00 seed 1: 5200/5379 questions, loss 0.057, 0.2 h left for this seed
+2026-12-17 21:32:01 seed 1: 5300/5379 questions, loss 0.189, 0.1 h left for this seed
+2026-12-17 21:37:36 seed 1: 5379/5379 questions, loss 0.053, 0.0 h left for this seed
+2026-12-17 21:39:35 seed 1: tested 50/451
+2026-12-17 21:41:34 seed 1: tested 100/451
+2026-12-17 21:43:45 seed 1: tested 150/451
+2026-12-17 21:45:45 seed 1: tested 200/451
+2026-12-17 21:47:43 seed 1: tested 250/451
+2026-12-17 21:49:38 seed 1: tested 300/451
+2026-12-17 21:51:41 seed 1: tested 350/451
+2026-12-17 21:53:43 seed 1: tested 400/451
+2026-12-17 21:55:42 seed 1: tested 450/451
+2026-12-17 21:55:45 seed 1: DONE overall 0.4883, short 0.5385, long F1 0.1673
+2026-12-17 22:02:56 seed 2: 100/5379 questions, loss 1.133, 6.3 h left for this seed
+2026-12-17 22:10:16 seed 2: 200/5379 questions, loss 0.518, 6.2 h left for this seed
+2026-12-17 22:17:22 seed 2: 300/5379 questions, loss 0.388, 6.1 h left for this seed
+2026-12-17 22:24:30 seed 2: 400/5379 questions, loss 0.590, 6.0 h left for this seed
+2026-12-17 22:31:20 seed 2: 500/5379 questions, loss 0.537, 5.8 h left for this seed
+2026-12-17 22:37:30 seed 2: 600/5379 questions, loss 0.373, 5.5 h left for this seed
+2026-12-17 22:43:37 seed 2: 700/5379 questions, loss 0.507, 5.3 h left for this seed
+2026-12-17 22:49:43 seed 2: 800/5379 questions, loss 0.387, 5.1 h left for this seed
+2026-12-17 22:55:50 seed 2: 900/5379 questions, loss 0.491, 5.0 h left for this seed
+2026-12-17 23:01:58 seed 2: 1000/5379 questions, loss 0.448, 4.8 h left for this seed
+2026-12-17 23:08:05 seed 2: 1100/5379 questions, loss 0.426, 4.7 h left for this seed
+2026-12-17 23:16:10 seed 2: 1200/5379 questions, loss 0.394, 4.7 h left for this seed
+2026-12-17 23:23:49 seed 2: 1300/5379 questions, loss 0.478, 4.6 h left for this seed
+2026-12-17 23:30:18 seed 2: 1400/5379 questions, loss 0.488, 4.5 h left for this seed
+2026-12-17 23:36:59 seed 2: 1500/5379 questions, loss 0.450, 4.4 h left for this seed
+2026-12-17 23:43:37 seed 2: 1600/5379 questions, loss 0.387, 4.2 h left for this seed
+2026-12-17 23:50:15 seed 2: 1700/5379 questions, loss 0.396, 4.1 h left for this seed
+2026-12-17 23:56:51 seed 2: 1800/5379 questions, loss 0.380, 4.0 h left for this seed
+2026-12-18 00:03:28 seed 2: 1900/5379 questions, loss 0.193, 3.9 h left for this seed
+2026-12-18 00:10:04 seed 2: 2000/5379 questions, loss 0.235, 3.8 h left for this seed
+2026-12-18 00:16:38 seed 2: 2100/5379 questions, loss 0.188, 3.7 h left for this seed
+2026-12-18 00:23:09 seed 2: 2200/5379 questions, loss 0.091, 3.5 h left for this seed
+2026-12-18 00:30:02 seed 2: 2300/5379 questions, loss 0.229, 3.4 h left for this seed
+2026-12-18 00:36:43 seed 2: 2400/5379 questions, loss 0.263, 3.3 h left for this seed
+2026-12-18 00:43:27 seed 2: 2500/5379 questions, loss 0.242, 3.2 h left for this seed
+2026-12-18 00:50:14 seed 2: 2600/5379 questions, loss 0.196, 3.1 h left for this seed
+2026-12-18 00:57:01 seed 2: 2700/5379 questions, loss 0.179, 3.0 h left for this seed
+2026-12-18 01:03:43 seed 2: 2800/5379 questions, loss 0.315, 2.9 h left for this seed
+2026-12-18 01:10:24 seed 2: 2900/5379 questions, loss 0.215, 2.8 h left for this seed
+2026-12-18 01:17:21 seed 2: 3000/5379 questions, loss 0.198, 2.7 h left for this seed
+2026-12-18 01:22:12 seed 2: 3100/5379 questions, loss 0.196, 2.5 h left for this seed
+2026-12-18 01:27:58 seed 2: 3200/5379 questions, loss 0.316, 2.4 h left for this seed
+2026-12-18 01:34:22 seed 2: 3300/5379 questions, loss 0.111, 2.3 h left for this seed
+2026-12-18 01:40:34 seed 2: 3400/5379 questions, loss 0.173, 2.2 h left for this seed
+2026-12-18 01:46:41 seed 2: 3500/5379 questions, loss 0.148, 2.1 h left for this seed
+2026-12-18 01:52:46 seed 2: 3600/5379 questions, loss 0.176, 2.0 h left for this seed
+2026-12-18 01:58:47 seed 2: 3700/5379 questions, loss 0.097, 1.8 h left for this seed
+2026-12-18 02:04:53 seed 2: 3800/5379 questions, loss 0.090, 1.7 h left for this seed
+2026-12-18 02:10:19 seed 2: 3900/5379 questions, loss 0.055, 1.6 h left for this seed
+2026-12-18 02:15:52 seed 2: 4000/5379 questions, loss 0.099, 1.5 h left for this seed
+2026-12-18 02:21:27 seed 2: 4100/5379 questions, loss 0.077, 1.4 h left for this seed
+2026-12-18 02:27:07 seed 2: 4200/5379 questions, loss 0.124, 1.3 h left for this seed
+2026-12-18 02:32:38 seed 2: 4300/5379 questions, loss 0.139, 1.2 h left for this seed
+2026-12-18 18:12:40 WARNING: the charger is NOT plugged in
+2026-12-18 18:12:40 start; free memory 5.4 GB
+2026-12-18 18:12:48 seed 2: resumed at 4300/5379
+2026-12-18 18:28:14 seed 2: 4400/5379 questions, loss 0.076, 2.5 h left for this seed
+2026-12-18 18:41:37 seed 2: 4500/5379 questions, loss 0.092, 2.1 h left for this seed
+2026-12-18 18:53:15 seed 2: 4600/5379 questions, loss 0.113, 1.8 h left for this seed
+2026-12-18 19:04:41 seed 2: 4700/5379 questions, loss 0.199, 1.5 h left for this seed
+2026-12-18 19:15:48 seed 2: 4800/5379 questions, loss 0.095, 1.2 h left for this seed
+2026-12-18 19:24:57 seed 2: 4900/5379 questions, loss 0.106, 1.0 h left for this seed
+2026-12-18 19:29:34 seed 2: 5000/5379 questions, loss 0.102, 0.7 h left for this seed
+2026-12-18 19:34:20 seed 2: 5100/5379 questions, loss 0.132, 0.5 h left for this seed
+2026-12-18 19:39:03 seed 2: 5200/5379 questions, loss 0.072, 0.3 h left for this seed
+2026-12-18 19:43:58 seed 2: 5300/5379 questions, loss 0.104, 0.1 h left for this seed
+2026-12-18 19:47:52 seed 2: 5379/5379 questions, loss 0.069, 0.0 h left for this seed
+2026-12-18 19:49:02 seed 2: tested 50/451
+2026-12-18 19:50:32 seed 2: tested 100/451
+2026-12-18 19:52:01 seed 2: tested 150/451
+2026-12-18 19:53:58 seed 2: tested 200/451
+2026-12-18 19:55:22 seed 2: tested 250/451
+2026-12-18 19:57:18 seed 2: tested 300/451
+2026-12-18 19:59:15 seed 2: tested 350/451
+2026-12-18 20:00:38 seed 2: tested 400/451
+2026-12-18 20:02:15 seed 2: tested 450/451
+2026-12-18 20:02:17 seed 2: DONE overall 0.4728, short 0.5231, long F1 0.1514
+2026-12-18 20:02:17 ALL FINISHED

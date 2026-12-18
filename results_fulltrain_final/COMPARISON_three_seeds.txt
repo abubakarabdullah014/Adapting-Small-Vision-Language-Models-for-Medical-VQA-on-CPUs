@@ -1,0 +1,23 @@
+seed 0 eval_result {'name': 'seed 0', 'metrics': {'closed_acc': 0.5384615384615384, 'n_closed': 390, 'open_f1': 0.12439500390320062, 'open_recall': 0.11272443403590944, 'n_open': 61, 'overall': 0.4824569739203885, 'n_total': 451}} recomputed 0.4825
+seed 1 eval_result {'name': 'seed 1', 'metrics': {'closed_acc': 0.5384615384615384, 'n_closed': 390, 'open_f1': 0.1672954228884798, 'open_recall': 0.15971896955503512, 'n_open': 61, 'overall': 0.48825946961462807, 'n_total': 451}} recomputed 0.4883
+seed 2 eval_result {'name': 'seed 2', 'metrics': {'closed_acc': 0.5230769230769231, 'n_closed': 390, 'open_f1': 0.1514301995015592, 'open_recall': 0.14933645589383293, 'n_open': 61, 'overall': 0.4728098495999892, 'n_total': 451}} recomputed 0.4728
+
+== each seed vs original ==
+all                n=451 orig 0.4338 | mean of seeds 0.4812 sd 0.0078 | s0 0.4825 (+0.0487 [+0.0067,+0.0892] p=0.023) | s1 0.4883 (+0.0545 [+0.0119,+0.0956] p=0.013) | s2 0.4728 (+0.0390 [-0.0018,+0.0790] p=0.060)
+short              n=390 orig 0.4744 | mean of seeds 0.5333 sd 0.0089 | s0 0.5385 (+0.0641 [+0.0179,+0.1103] p=0.009) | s1 0.5385 (+0.0641 [+0.0154,+0.1128] p=0.012) | s2 0.5231 (+0.0487 [+0.0026,+0.0949] p=0.047)
+long               n= 61 orig 0.1743 | mean of seeds 0.1477 sd 0.0217 | s0 0.1244 (-0.0499 [-0.0995,-0.0036] p=0.048) | s1 0.1673 (-0.0070 [-0.0518,+0.0365] p=0.754) | s2 0.1514 (-0.0229 [-0.0681,+0.0231] p=0.347)
+yes/no             n=251 orig 0.6056 | mean of seeds 0.6733 sd 0.0174 | s0 0.6853 (+0.0797 [+0.0159,+0.1434] p=0.018) | s1 0.6813 (+0.0757 [+0.0120,+0.1394] p=0.028) | s2 0.6534 (+0.0478 [-0.0080,+0.1076] p=0.137)
+short, not yes/no  n=139 orig 0.2374 | mean of seeds 0.2806 sd 0.0072 | s0 0.2734 (+0.0360 [-0.0288,+0.1007] p=0.385) | s1 0.2806 (+0.0432 [-0.0216,+0.1151] p=0.305) | s2 0.2878 (+0.0504 [-0.0288,+0.1295] p=0.260)
+
+== seed-averaged per-question score vs original ==
+all                0.4338 -> 0.4812 diff +0.0474 CI [+0.0109,+0.0833] p=0.0097
+short              0.4744 -> 0.5333 diff +0.0590 CI [+0.0171,+0.1009] p=0.0059
+long               0.1743 -> 0.1477 diff -0.0266 CI [-0.0641,+0.0103] p=0.1726
+yes/no             0.6056 -> 0.6733 diff +0.0677 CI [+0.0120,+0.1222] p=0.0162
+short, not yes/no  0.2374 -> 0.2806 diff +0.0432 CI [-0.0192,+0.1055] p=0.2043
+
+says yes on yes/no: orig 0.641 seeds [np.float64(0.462), np.float64(0.43), np.float64(0.602)] reference 0.47
+seed agreement on exact answer (short): [np.float64(0.751), np.float64(0.733), np.float64(0.7)]
+seed 0 {'seed': 0, 'examples': 5379, 'updates': 1345, 'wall_clock_s': 21596.525, 'peak_rss_gb': 3.199, 'lr': 0.0, 'epochs': 3, 'n_train': 1793, 'torch': '2.12.1+cpu'}
+seed 1 {'seed': 1, 'examples': 5379, 'updates': 1345, 'wall_clock_s': 23552.436, 'peak_rss_gb': 3.166, 'lr': 0.0, 'epochs': 3, 'n_train': 1793, 'torch': '2.12.1+cpu'}
+seed 2 {'seed': 2, 'examples': 5379, 'updates': 1345, 'wall_clock_s': 22313.783, 'peak_rss_gb': 2.891, 'lr': 0.0, 'epochs': 3, 'n_train': 1793, 'torch': '2.12.1+cpu'}

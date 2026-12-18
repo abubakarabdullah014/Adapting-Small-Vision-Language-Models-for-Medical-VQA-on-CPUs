@@ -5,8 +5,14 @@ from __future__ import annotations
 import re
 from typing import Dict, Iterable, List, Optional, Sequence, Tuple
 
+import math
+
 import numpy as np
-from scipy import stats
+
+try:
+    from scipy import stats as _scipy_stats
+except ImportError:  # lightweight fallback for analysis-only machines
+    _scipy_stats = None
 
 
 def normalize_text(s: str) -> str:
@@ -148,5 +154,9 @@ def mcnemar_closed(
         return {"b": b, "c": c, "statistic": 0.0, "pvalue": 1.0}
     # Continuity-corrected McNemar
     stat = (abs(b - c) - 1) ** 2 / (b + c)
-    p = float(1 - stats.chi2.cdf(stat, df=1))
+    if _scipy_stats is not None:
+        p = float(1 - _scipy_stats.chi2.cdf(stat, df=1))
+    else:
+        # Wilson–Hilferty / incomplete-gamma free chi2(df=1) survival via erfc
+        p = float(math.erfc(math.sqrt(stat / 2.0)))
     return {"b": b, "c": c, "statistic": float(stat), "pvalue": p}

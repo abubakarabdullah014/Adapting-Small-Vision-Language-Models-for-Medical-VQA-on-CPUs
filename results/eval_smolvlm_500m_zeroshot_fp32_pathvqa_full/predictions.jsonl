@@ -1,0 +1,300 @@
+{"sample_id": "pathvqa_test_0", "question": "what are positively charged, thus allowing the compaction of the negatively charged dna?", "gold": "the histone subunits", "pred": "DNA.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_1", "question": "how are the histone subunits charged?", "gold": "positively charged", "pred": "They are charged with amino acids.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_2", "question": "what is showing increased eosinophilia of cytoplasm, and swelling of occasional cells?", "gold": "early (reversible) ischemic injury", "pred": "Eosinophilia.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_3", "question": "does mycobacterium avium infection in a duodenal biopsy from a patient with aids show massive intracellular macrophage infection with acid-fast organisms filamentous and pink in this acid-fast stain preparation?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_4", "question": "what shows branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?", "gold": "microscopy", "pred": "Section A.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_5", "question": "does microscopy show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_6", "question": "does pbf show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground-glass nuclei?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_7", "question": "what is involvedd in pathogenesis of two main types of diabetes mellitus?", "gold": "chematic mechanisms", "pred": "Islets of Langerhans.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_8", "question": "what is chematic mechanisms involved in?", "gold": "pathogenesis of two main types of diabetes mellitus", "pred": "Cardiovascular system.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_9", "question": "is chematic mechanisms involved in pathogenesis of two main types of diabetes mellitus?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_10", "question": "are numbers in the illustrations involved in pathogenesis of two main types of diabetes mellitus?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_11", "question": "what shows trabeculae with osteoclastic activity at the margins?", "gold": "trabecular bone forming the marrow space", "pred": "X-ray.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_12", "question": "what does the trabecular bone forming the marrow space show at the margins?", "gold": "trabeculae with osteoclastic activity", "pred": "Red.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_13", "question": "where does the trabecular bone forming the marrow space show?", "gold": "at the margins", "pred": "Eye", "answer_type": "open"}
+{"sample_id": "pathvqa_test_14", "question": "are there inadequate t cells to mount a granulomatous response?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_15", "question": "how does the trabecular bone forming the marrow space show trabeculae?", "gold": "with osteoclastic activity", "pred": "By having a network of tiny, parallel lines.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_16", "question": "does the trabecular bone forming the marrow space show trabeculae with osteoclastic activity at the margins?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_17", "question": "does the upper dermis show trabeculae with osteoclastic activity at the margins?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_18", "question": "what shows concentric lamellae along with osteocytic lacunae surrounding central blood vessels, while the trabecular bone forming the marrow space shows trabeculae with osteoclastic activity at the margins?", "gold": "cortical bone forming the outer shell", "pred": "X-ray.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_19", "question": "what does the cortical bone forming the outer shell show?", "gold": "concentric lamellae along with osteocytic lacunae surrounding central blood vessels", "pred": "Compact.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_20", "question": "does the cortical bone forming the outer shell show concentric lamellae along with osteocytic lacunae surrounding central blood vessels, while the trabecular bone forming the marrow space shows trabeculae with osteoclastic activity at the margins?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_21", "question": "does inbox show concentric lamellae along with osteocytic lacunae surrounding central blood vessels, while the trabecular bone forming the marrow space shows trabeculae with osteoclastic activity at the margins?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_22", "question": "what begins as a focus of microabscess in a vascular loop in the marrow which expands to stimulate?", "gold": "process", "pred": "Red blood cell production.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_23", "question": "what does process begin as?", "gold": "a focus of microabscess in a vascular loop in the marrow which expands to stimulate", "pred": "Blood.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_24", "question": "does process begin as a focus of microabscess in a vascular loop in the marrow which expands to stimulate?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_25", "question": "what is aids?", "gold": "acquired immunodeficiency syndrome", "pred": "aids is a virus that can cause a disease called aids.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_26", "question": "does photomicrograph on right under higher magnification begin as a focus of microabscess in a vascular loop in the marrow which expands to stimulate?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_27", "question": "what is there of reactive woven bone formation by the periosteum?", "gold": "beginning", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_28", "question": "is there beginning of reactive woven bone formation by the periosteum?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_29", "question": "is the cyst wall beginning of reactive woven bone formation by the periosteum?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_30", "question": "what expands further causing necrosis of the cortex called sequestrum?", "gold": "abscess", "pred": "Hand.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_31", "question": "what does the abscess expand?", "gold": "further causing necrosis of the cortex called sequestrum", "pred": "Blood.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_32", "question": "does the abscess expand further causing necrosis of the cortex called sequestrum?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_33", "question": "do the alveolar walls expand further causing necrosis of the cortex called sequestrum?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_34", "question": "what is called involucrum?", "gold": "formation of viable new reactive bone surrounding the sequestrum", "pred": "The involucrum is the area of the cornea that is visible when the cornea is cut.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_35", "question": "what is the formation of viable new reactive bone surrounding the sequestrum called?", "gold": "involucrum", "pred": "Callus.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_36", "question": "what is composed of fibrous plaques?", "gold": "aorta with mild atherosclerosis", "pred": "Atherosclerosis.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_37", "question": "is the formation of viable new reactive bone surrounding the sequestrum called involucrum?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_38", "question": "is an asbestos body called involucrum?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_39", "question": "what produces a draining sinus?", "gold": "extension of infection into the joint space", "pred": "Sinusitis", "answer_type": "open"}
+{"sample_id": "pathvqa_test_40", "question": "what does the extension of infection into the joint space, epiphysis and the skin produce?", "gold": "a draining sinus", "pred": "Redness.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_41", "question": "does the extension of infection into the joint space, epiphysis and the skin produce a draining sinus?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_42", "question": "does part of the endocervical mucosa produce a draining sinus?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_43", "question": "what is expanded externally due to a gelatinous tumour?", "gold": "bone", "pred": "Heart.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_44", "question": "why is the bone expanded?", "gold": "due to a gelatinous tumour", "pred": "It is to accommodate the growth of the child.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_45", "question": "is the bone expanded externally due to a gelatinous tumour?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_46", "question": "is the basal layer expanded externally due to a gelatinous tumour?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_47", "question": "what is aorta with mild atherosclerosis composed of?", "gold": "fibrous plaques", "pred": "Elastic and muscular wall.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_48", "question": "what shows lobulated mass with bluish cartilaginous hue infiltrating the soft tissues?", "gold": "sectioned surface", "pred": "Heart.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_49", "question": "how does sectioned surface show lobulated mass?", "gold": "with bluish cartilaginous hue infiltrating the soft tissues", "pred": "It shows the lobulated mass due to the cross-section of the tissue.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_50", "question": "does sectioned surface show lobulated mass with bluish cartilaginous hue infiltrating the soft tissues?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_51", "question": "does the amputated head of the long bone show lobulated mass with bluish cartilaginous hue infiltrating the soft tissues?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_52", "question": "what is expanded in the region of epiphysis?", "gold": "end of the long bone", "pred": "Bone.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_53", "question": "what is the end of the long bone expanded in?", "gold": "region of epiphysis", "pred": "Cartilage", "answer_type": "open"}
+{"sample_id": "pathvqa_test_54", "question": "where is the end of the long bone expanded?", "gold": "in region of epiphysis", "pred": "Metaphysis", "answer_type": "open"}
+{"sample_id": "pathvqa_test_55", "question": "is the end of the long bone expanded in the region of epiphysis?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_56", "question": "is section from margin of amoebic ulcer expanded in the region of epiphysis?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_57", "question": "what shows circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "sectioned surface", "pred": "Skin.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_58", "question": "is the aorta with mild atherosclerosis composed of fibrous plaques?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_59", "question": "does sectioned surface show circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_60", "question": "does the sectioned surface of rectal wall show circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_61", "question": "what is expanded in the region of epiphysis?", "gold": "end of the long bone", "pred": "Bone.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_62", "question": "what is the end of the long bone expanded in?", "gold": "region of epiphysis", "pred": "Cartilage.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_63", "question": "is the end of the long bone expanded in the region of epiphysis?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_64", "question": "is viral dna expanded in the region of epiphysis?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_65", "question": "what shows circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "sectioned surface", "pred": "Brain.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_66", "question": "does sectioned surface show circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_67", "question": "does iron on absorption from upper small intestine show circumscribed, dark tan, haemorrhagic and necrotic tumour?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_68", "question": "are characteristic microscopic features irregular lobules of uniform small tumour cells with indistinct cytoplasmic outlines which are separated by fibrous tissue septa having rich vascularity?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_69", "question": "what shows scattered inflammatory cells, calcification arrowheads, and neovascularization?", "gold": "high-power view of the junction of the fibrous cap and core", "pred": "Ultrasound.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_70", "question": "what are also included?", "gold": "areas of necrosis and inflammatory infiltrate", "pred": "Blood vessels.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_71", "question": "are areas of necrosis and inflammatory infiltrate also included?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_72", "question": "are the lipofuscin pigment granules also included?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_73", "question": "what shows pas positive tumour cells in perivascular location?", "gold": "inbox in the right photomicrograph", "pred": "Perivascular lymph nodes.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_74", "question": "what does inbox in the right photomicrograph show?", "gold": "pas positive tumour cells in perivascular location", "pred": "Cystic lesions.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_75", "question": "does inbox in the right photomicrograph show pas positive tumour cells in perivascular location?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_76", "question": "does the cytoplasm show pas positive tumour cells in perivascular location?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_77", "question": "what shows a well-differentiated tumour composed of spindle-shaped cells forming interlacing fascicles producing a typical herring-bone pattern?", "gold": "microscopy", "pred": "Breast.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_78", "question": "what does microscopy show?", "gold": "microscopy", "pred": "Cells and tissues.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_79", "question": "does microscopy show a well-differentiated tumour composed of spindle-shaped cells forming interlacing fascicles producing a typical herring-bone pattern?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_80", "question": "what did high-power view of the junction of the fibrous cap and core show?", "gold": "scattered inflammatory cells", "pred": "Cystic lesions.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_81", "question": "does the necrotic tissue show a well-differentiated tumour composed of spindle-shaped cells forming interlacing fascicles producing a typical herring-bone pattern?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_82", "question": "what are also seen?", "gold": "a few mitotic figures", "pred": "Blood vessels.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_83", "question": "are a few mitotic figures also seen?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_84", "question": "what shows admixture of spindle-shaped pleomorphic cells forming storiform pattern and histiocyte-like round to oval cells?", "gold": "tumour", "pred": "Section A", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_85", "question": "what does the tumour show?", "gold": "admixture of spindle-shaped pleomorphic cells forming storiform pattern and histiocyte-like round to oval cells", "pred": "Cellular and fibrous tissue.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_86", "question": "does the tumour show admixture of spindle-shaped pleomorphic cells forming storiform pattern and histiocyte-like round to oval cells?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_87", "question": "does ziehl-neelsen show admixture of spindle-shaped pleomorphic cells forming storiform pattern and histiocyte-like round to oval cells?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_88", "question": "is the nuclei of affected tubules soft, lobulated, yellowish and greasy?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_89", "question": "what have features of both syncytial and fibroblastic type and form whorled appearance?", "gold": "cells", "pred": "Choroid plexus.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_90", "question": "what do the cells have?", "gold": "features of both syncytial and fibroblastic type and form whorled appearance", "pred": "Cytoplasm.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_91", "question": "did the high-power view of the junction of the fibrous cap and core show scattered inflammatory cells, calcification arrowheads, and neovascularization?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_92", "question": "do the cells have features of both syncytial and fibroblastic type and form whorled appearance?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_93", "question": "do the tips of dermal papillae have features of both syncytial and fibroblastic type and form whorled appearance?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_94", "question": "what contain psammoma bodies?", "gold": "some of the whorls", "pred": "Squamous cells.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_95", "question": "what do some of the whorls contain?", "gold": "psammoma bodies", "pred": "Cystic cells.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_96", "question": "do some of the whorls contain psammoma bodies?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_97", "question": "do a gaucher cell in bone marrow contain psammoma bodies?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_98", "question": "what shows a separate encapsulated gelatinous mass?", "gold": "lower part of the image", "pred": "Mushroom.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_99", "question": "what does lower part of the image show?", "gold": "a separate encapsulated gelatinous mass", "pred": "Fat.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_100", "question": "does lower part of the image show a separate encapsulated gelatinous mass?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_101", "question": "does hurthle show a separate encapsulated gelatinous mass?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_102", "question": "did the cause of reversible injury show scattered inflammatory cells, calcification arrowheads, and neovascularization?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_103", "question": "what is multilobulated with increased fat while lower part of the image shows a separate encapsulated gelatinous mass?", "gold": "main mass", "pred": "Brain.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_104", "question": "what is the main mass multilobulated with?", "gold": "increased fat while lower part of the image shows a separate encapsulated gelatinous mass", "pred": "Fat.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_105", "question": "is the main mass multilobulated with increased fat while lower part of the image shows a separate encapsulated gelatinous mass?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_106", "question": "is pidural haematoma multilobulated with increased fat while lower part of the image shows a separate encapsulated gelatinous mass?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_107", "question": "what shows circumscribed?", "gold": "cut surface of both the masses", "pred": "Calf.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_108", "question": "does the masses show circumscribed?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_109", "question": "do collections of histiocytes show circumscribed?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_110", "question": "does this image show opened abdomen in situ excellent example inflamed gut and yellow-green pus?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_111", "question": "what is present?", "gold": "peritoneum", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_112", "question": "is peritoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_113", "question": "what does ischemic injury show?", "gold": "surface blebs", "pred": "Ischemia.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_114", "question": "is part of the vessel uninvolved?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_115", "question": "is subdiaphragmatic abscess present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_116", "question": "what is present?", "gold": "acute peritonitis", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_117", "question": "is acute peritonitis present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_118", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Abdomen.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_119", "question": "what is present?", "gold": "peritoneum", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_120", "question": "what is present?", "gold": "acute peritonitis", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_121", "question": "does this image show opened abdomen with large lesions typical?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_122", "question": "does omphalocele show opened abdomen with large lesions typical?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_123", "question": "what is present?", "gold": "peritoneum", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_124", "question": "is peritoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_125", "question": "is mycobacterium avium infection in a duodenal biopsy from a patient with aids uninvolved?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_126", "question": "is omphalocele present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_127", "question": "what is present?", "gold": "carcinomatosis", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_128", "question": "is carcinomatosis present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_129", "question": "is peritoneum present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_130", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Stomach.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_131", "question": "what is present?", "gold": "peritoneum", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_132", "question": "what is present?", "gold": "carcinomatosis", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_133", "question": "does this image show opened peritoneal cavity showing cecum and appendix on left side?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_134", "question": "does omphalocele show opened peritoneal cavity showing cecum and appendix on left side?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_135", "question": "what is present?", "gold": "abdomen", "pred": "Urinalysis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_136", "question": "what demonstrate sheets of plump, proliferating spindle cells and slitlike vascular spaces?", "gold": "histologic view of the nodular stage", "pred": "Dendritic cells.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_137", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_138", "question": "is tuberculous peritonitis present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_139", "question": "what is present?", "gold": "situs inversus", "pred": "Urinalysis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_140", "question": "is situs inversus present?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_141", "question": "is carcinomatosis present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_142", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Stomach.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_143", "question": "what is present?", "gold": "abdomen", "pred": "Urinalysis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_144", "question": "what is present?", "gold": "situs inversus", "pred": "Urinalysis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_145", "question": "what illustrates pus from the peritoneal cavity?", "gold": "case of peritonitis slide", "pred": "Bandages.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_146", "question": "what does case of peritonitis slide illustrate?", "gold": "pus from the peritoneal cavity", "pred": "Peritonitis.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_147", "question": "did histologic view of the nodular stage demonstrate sheets of plump, proliferating spindle cells and slitlike vascular spaces?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_148", "question": "does case of peritonitis slide illustrate pus from the peritoneal cavity?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_149", "question": "does acute peritonitis illustrate pus from the peritoneal cavity?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_150", "question": "what does this image show?", "gold": "case of peritonitis slide illustrates pus from the peritoneal cavity", "pred": "A medical image of a small black object.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_151", "question": "does this image show case of peritonitis slide illustrates pus from the peritoneal cavity?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_152", "question": "does case of peritonitis slide show case of peritonitis slide illustrates pus from the peritoneal cavity?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_153", "question": "what is present?", "gold": "abdomen", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_154", "question": "is abdomen present?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_155", "question": "is tuberculous peritonitis present?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_156", "question": "what is present?", "gold": "pus in test tube", "pred": "Blood.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_157", "question": "is pus in test tube present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_158", "question": "did periodic acid-schiff demonstrate sheets of plump, proliferating spindle cells and slitlike vascular spaces?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_159", "question": "is subdiaphragmatic abscess present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_160", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Eye.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_161", "question": "what illustrates pus from the peritoneal cavity?", "gold": "case of peritonitis slide", "pred": "Bandages.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_162", "question": "what is present?", "gold": "abdomen", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_163", "question": "what is present?", "gold": "pus in test tube", "pred": "Blood.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_164", "question": "what psoas natural color large ovoid typical sarcoma?", "gold": "opened muscle", "pred": "Red.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_165", "question": "does opened muscle psoa natural color large ovoid typical sarcoma?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_166", "question": "does carcinomatosis psoa natural color large ovoid typical sarcoma?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_167", "question": "what does this image show?", "gold": "opened muscle probably psoas natural color large ovoid typical sarcoma", "pred": "Human tongue.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_168", "question": "does this image show opened muscle probably psoas natural color large ovoid typical sarcoma?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_169", "question": "what is concentric thickening of the left ventricular wall causing?", "gold": "reduction in lumen size", "pred": "Heart attack.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_170", "question": "does acute lymphocytic leukemia show opened muscle probably psoas natural color large ovoid typical sarcoma?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_171", "question": "what is present?", "gold": "abdomen", "pred": "1021", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_172", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_173", "question": "is tuberculous peritonitis present?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_174", "question": "what is present?", "gold": "peritoneum", "pred": "1021", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_175", "question": "is peritoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_176", "question": "is an opened peritoneal cavity cause by fibrous band strangulation present?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_177", "question": "what is present?", "gold": "retroperitoneal leiomyosarcoma", "pred": "1021", "answer_type": "open"}
+{"sample_id": "pathvqa_test_178", "question": "is retroperitoneal leiomyosarcoma present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_179", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Neck.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_180", "question": "what is causing reduction in lumen size?", "gold": "concentric thickening of the left ventricular wall", "pred": "Tumor.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_181", "question": "what psoas natural color large ovoid typical sarcoma?", "gold": "opened muscle", "pred": "Red.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_182", "question": "what is present?", "gold": "abdomen", "pred": "1021", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_183", "question": "what is present?", "gold": "peritoneum", "pred": "1021", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_184", "question": "what is present?", "gold": "retroperitoneal leiomyosarcoma", "pred": "1021", "answer_type": "open"}
+{"sample_id": "pathvqa_test_185", "question": "how does opened muscle psoa color large ovoid typical sarcoma?", "gold": "natural", "pred": "1021.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_186", "question": "how does opened muscle psoa natural color ovoid typical sarcoma?", "gold": "large", "pred": "1021.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_187", "question": "how does opened muscle psoa natural color large ovoid sarcoma?", "gold": "typical", "pred": "Red.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_188", "question": "what shows cut surface with fish flesh appearance and extensive necrosis very good for illustrating appearance of a sarcoma?", "gold": "this section showing liver tumor mass in hilar area tumor", "pred": "Mohs skin biopsy.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_189", "question": "what does this section showing liver with tumor mass in hilar area tumor show?", "gold": "cut surface fish flesh appearance and extensive necrosis very good for illustrating appearance of a sarcoma", "pred": "Mature lobule.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_190", "question": "what is present?", "gold": "abdomen", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_191", "question": "is there marked concentric thickening of the left ventricular wall causing reduction in lumen size?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_192", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_193", "question": "is tuberculous peritonitis present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_194", "question": "what is present?", "gold": "retroperitoneum", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_195", "question": "is retroperitoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_196", "question": "is metastatic carcinoma present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_197", "question": "what is present?", "gold": "leiomyosarcoma", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_198", "question": "is leiomyosarcoma present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_199", "question": "is acute peritonitis present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_200", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Mouth.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_201", "question": "what shows cut surface with fish flesh appearance and extensive necrosis very good for illustrating appearance of a sarcoma?", "gold": "this section showing liver tumor mass in hilar area tumor", "pred": "Mohs skin biopsy.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_202", "question": "is low-power view of a cross section of a skin blister showing the epidermis marked concentric thickening of the left ventricular wall causing reduction in lumen size?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_203", "question": "what is present?", "gold": "abdomen", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_204", "question": "what is present?", "gold": "retroperitoneum", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_205", "question": "what is present?", "gold": "leiomyosarcoma", "pred": "Sinusitis.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_206", "question": "what cut surface natural color yellow and white typical gross sarcoma?", "gold": "nodular tumor", "pred": "Peritoneum.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_207", "question": "what is nodular tumor cut?", "gold": "surface natural color yellow and white typical gross sarcoma", "pred": "Nodular tumor cut.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_208", "question": "is nodular tumor cut surface natural color yellow and white typical gross sarcoma?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_209", "question": "what does this image show?", "gold": "nodular tumor cut surface natural color yellow and white typical gross sarcoma", "pred": "A human liver.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_210", "question": "does this image show nodular tumor cut surface natural color yellow and white typical gross sarcoma?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_211", "question": "what is present?", "gold": "abdomen", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_212", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_213", "question": "what are shown on the right in this four-chamber view of the heart?", "gold": "the left ventricle and left atrium", "pred": "Blood.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_214", "question": "what is present?", "gold": "peritoneum", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_215", "question": "is peritoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_216", "question": "what is present?", "gold": "retroperitoneal liposarcoma", "pred": "Human organs.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_217", "question": "is retroperitoneal liposarcoma present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_218", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Abdomen.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_219", "question": "what cut surface natural color yellow and white typical gross sarcoma?", "gold": "nodular tumor", "pred": "Peritoneum.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_220", "question": "what is present?", "gold": "abdomen", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_221", "question": "what is present?", "gold": "peritoneum", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_222", "question": "what is present?", "gold": "retroperitoneal liposarcoma", "pred": "Human organs.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_223", "question": "how is nodular tumor cut surface color yellow and white typical gross sarcoma?", "gold": "natural", "pred": "Gross.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_224", "question": "does early ischemic injury show surface blebs, increase eosinophilia of cytoplasm, and swelling of occasional cells?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_225", "question": "where is the atrium shown?", "gold": "on the right in this four-chamber view of the heart", "pred": "Heart.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_226", "question": "how is nodular tumor cut surface natural color and white typical gross sarcoma?", "gold": "yellow", "pred": "Typical gross sarcoma is white typical gross sarcoma.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_227", "question": "how is nodular tumor cut surface natural color yellow and typical gross sarcoma?", "gold": "white", "pred": "Gross.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_228", "question": "how is nodular tumor cut surface natural color yellow and white gross sarcoma?", "gold": "typical", "pred": "Gross.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_229", "question": "how is nodular tumor cut surface natural color yellow and white typical sarcoma?", "gold": "gross", "pred": "Sarcoma.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_230", "question": "does this image show excellent?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_231", "question": "does abdomen show excellent?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_232", "question": "what is present?", "gold": "abdomen", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_233", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_234", "question": "is slices of liver and spleen typical tuberculous exudate is present on capsule of liver and spleen present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_235", "question": "what is present?", "gold": "peritoneum", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_236", "question": "is the atrium shown on the right in this four-chamber view of the heart?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_237", "question": "is peritoneum present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_238", "question": "is this section showing liver with tumor mass in hilar area tumor present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_239", "question": "what is present?", "gold": "metastatic carcinoma", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_240", "question": "is metastatic carcinoma present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_241", "question": "is subdiaphragmatic abscess present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_242", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Liver.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_243", "question": "what is present?", "gold": "abdomen", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_244", "question": "what is present?", "gold": "peritoneum", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_245", "question": "what is present?", "gold": "metastatic carcinoma", "pred": "Human body.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_246", "question": "what does this image show?", "gold": "in situ of abdomen excellent fibrinopurulent peritonitis", "pred": "Human organs.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_247", "question": "are the extensive subcutaneous fibrosis shown on the right in this four-chamber view of the heart?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_248", "question": "does this image show in situ of abdomen excellent fibrinopurulent peritonitis?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_249", "question": "does carcinomatosis show in situ of abdomen excellent fibrinopurulent peritonitis?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_250", "question": "what is present?", "gold": "acute peritonitis", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_251", "question": "is acute peritonitis present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_252", "question": "is opened abdominal cavity with massive tumor in omentum none apparent in liver nor over peritoneal surfaces gut present?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_253", "question": "where is this area in the body?", "gold": "abdomen", "pred": "Abdomen.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_254", "question": "what is present?", "gold": "acute peritonitis", "pred": "Human organs.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_255", "question": "what does this image show?", "gold": "malignant cells mixed mesodermal tumor of uterus", "pred": "A blood sample.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_256", "question": "does this image show malignant cells mixed mesodermal tumor of uterus?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_257", "question": "does situs inversus show malignant cells mixed mesodermal tumor of uterus?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_258", "question": "are the left ventricle and left atrium shown on the right in this four-chamber view of the heart?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_259", "question": "what is present?", "gold": "abdomen", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_260", "question": "is abdomen present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_261", "question": "is slices of liver and spleen typical tuberculous exudate is present on capsule of liver and spleen present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_262", "question": "what is present?", "gold": "peritoneal fluid", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_263", "question": "is peritoneal fluid present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_264", "question": "what is present?", "gold": "carcinoma", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_265", "question": "is carcinoma present?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_266", "question": "is leiomyosarcoma present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_267", "question": "what is present?", "gold": "abdomen", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_268", "question": "what is present?", "gold": "peritoneal fluid", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_269", "question": "are this degree of external dysmorphogenesis left atrium shown on the right in this four-chamber view of the heart?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_270", "question": "what is present?", "gold": "carcinoma", "pred": "Blood.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_271", "question": "why does this image show gram negative septicemia?", "gold": "due to scalp electrode in a neonate", "pred": "The image shows gram negative septicemia due to a bacterial infection, specifically a type of bacteria known as Escherichia coli (E", "answer_type": "open"}
+{"sample_id": "pathvqa_test_272", "question": "what does this image show?", "gold": "gram negative septicemia due to scalp electrode in a neonate", "pred": "Human fetus.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_273", "question": "does this image show gram negative septicemia due to scalp electrode in a neonate?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_274", "question": "does acid show gram negative septicemia due to scalp electrode in a neonate?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_275", "question": "why does this image show gram negative septicemia?", "gold": "due to scalp electrode in a neonate", "pred": "The image shows gram negative septicemia due to a bacterial infection, specifically a type of bacteria known as Escherichia coli (E", "answer_type": "open"}
+{"sample_id": "pathvqa_test_276", "question": "what does this image show?", "gold": "gram negative septicemia due to scalp electrode in a neonate", "pred": "Skin condition.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_277", "question": "does this image show gram negative septicemia due to scalp electrode in a neonate?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_278", "question": "does acute lymphocytic leukemia show gram negative septicemia due to scalp electrode in a neonate?", "gold": "no", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_279", "question": "what does this image show?", "gold": "hand", "pred": "Person with a bloody nose.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_280", "question": "what is presented incidentally in the right ventricle?", "gold": "a pacemaker", "pred": "Heart valves.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_281", "question": "does this image show hand, gunshot entrance wound, intermediate range, powder burns freckling?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_282", "question": "does mesothelioma show hand, gunshot entrance wound, intermediate range, powder burns freckling?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_283", "question": "what removed shows size of organs quite well and renal facies?", "gold": "opened dysmorphic body with all except kidneys", "pred": "Human.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_284", "question": "what is opened dysmorphic body with all organs except kidneys removed?", "gold": "shows size of quite well and renal facies", "pred": "Human.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_285", "question": "is opened dysmorphic body with all organs except kidneys removed shows size of organs quite well and renal facies?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_286", "question": "does this image show opened dysmorphic body with all organs except kidneys removed shows size of organs quite well and renal facies?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_287", "question": "what is present of kidneys?", "gold": "polycystic disease", "pred": "Two", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_288", "question": "is polycystic disease of kidneys present?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_289", "question": "is retroperitoneal leiomyosarcoma of kidneys present?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_290", "question": "what removed shows size of organs quite well and renal facies?", "gold": "opened dysmorphic body with all except kidneys", "pred": "Human.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_291", "question": "where is the pacemaker?", "gold": "in the right ventricle", "pred": "Left ventricle.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_292", "question": "what appear too short has six digits?", "gold": "a barely seen vascular mass extruding from occipital region of skull arms and legs", "pred": "Number.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_293", "question": "how many digits do a barely seen vascular mass extruding from occipital region of skull arms and legs appear too short has?", "gold": "six", "pred": "2.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_294", "question": "what do a barely seen vascular mass extruding from occipital region of skull arms and legs appear?", "gold": "too short has six digits", "pred": "Epidural space.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_295", "question": "do a barely seen vascular mass extruding from occipital region of skull arms and legs appear too short has six digits?", "gold": "yes", "pred": "No.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_296", "question": "what does this image show?", "gold": "lateral view of body with renal facies no neck", "pred": "A newborn baby.", "answer_type": "open"}
+{"sample_id": "pathvqa_test_297", "question": "does this image show lateral view of body with renal facies no neck?", "gold": "yes", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_298", "question": "does peritoneum show lateral view of body with renal facies no neck?", "gold": "no", "pred": "Yes.", "answer_type": "closed"}
+{"sample_id": "pathvqa_test_299", "question": "what is present of kidneys?", "gold": "polycystic disease", "pred": "No.", "answer_type": "closed"}

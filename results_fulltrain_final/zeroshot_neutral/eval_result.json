@@ -1,0 +1,12 @@
+{
+ "name": "zero-shot",
+ "metrics": {
+  "closed_acc": 0.47435897435897434,
+  "n_closed": 390,
+  "open_f1": 0.17433231613559483,
+  "open_recall": 0.15628415300546444,
+  "n_open": 61,
+  "overall": 0.43377887202720905,
+  "n_total": 451
+ }
+}

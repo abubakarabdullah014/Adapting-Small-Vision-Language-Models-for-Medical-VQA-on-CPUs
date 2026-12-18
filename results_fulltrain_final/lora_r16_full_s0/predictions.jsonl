@@ -1,0 +1,451 @@
+{"sample_id": "vqarad_test_0", "question": "is there evidence of an aortic aneurysm?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4476251999985834, "n_tokens": 2}
+{"sample_id": "vqarad_test_1", "question": "is there airspace consolidation on the left side?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3493710000002466, "n_tokens": 2}
+{"sample_id": "vqarad_test_2", "question": "is there any intraparenchymal abnormalities in the lung fields?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.427282100001321, "n_tokens": 2}
+{"sample_id": "vqarad_test_3", "question": "which side of the heart border is obscured?", "gold": "right", "pred": "right", "answer_type": "closed", "latency_s": 3.1021741000004113, "n_tokens": 2}
+{"sample_id": "vqarad_test_4", "question": "where are the kidney?", "gold": "not seen here", "pred": "lateral side", "answer_type": "open", "latency_s": 2.7679530999994313, "n_tokens": 3}
+{"sample_id": "vqarad_test_5", "question": "are the kidneys present in this image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.6874635000021954, "n_tokens": 2}
+{"sample_id": "vqarad_test_6", "question": "is the colon more prominent on the patient's right or left side?", "gold": "left", "pred": "left side", "answer_type": "closed", "latency_s": 2.803177500001766, "n_tokens": 3}
+{"sample_id": "vqarad_test_7", "question": "where is the colon most prominent from this view?", "gold": "left", "pred": "right colon", "answer_type": "closed", "latency_s": 2.5687398000009125, "n_tokens": 3}
+{"sample_id": "vqarad_test_8", "question": "is the heart size in this image smaller or larger than if the image was taken ap?", "gold": "smaller", "pred": "smaller", "answer_type": "closed", "latency_s": 2.4075495000033698, "n_tokens": 2}
+{"sample_id": "vqarad_test_9", "question": "is the liver visible in the image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.5525057000013476, "n_tokens": 2}
+{"sample_id": "vqarad_test_10", "question": "is this an axial image?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4414789999973436, "n_tokens": 2}
+{"sample_id": "vqarad_test_11", "question": "what structures are visible in this image?", "gold": "skull cartilage and medulla", "pred": "fetus", "answer_type": "open", "latency_s": 2.4195882999993046, "n_tokens": 2}
+{"sample_id": "vqarad_test_12", "question": "what is this lucency amid densities in the right lung?", "gold": "the right bronchus", "pred": "none", "answer_type": "open", "latency_s": 2.4065806999969936, "n_tokens": 2}
+{"sample_id": "vqarad_test_13", "question": "is there evidence of any abnormalities of the lung parenchyma?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.7603606000011496, "n_tokens": 2}
+{"sample_id": "vqarad_test_14", "question": "are the temporal bones fractured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.449420099997951, "n_tokens": 2}
+{"sample_id": "vqarad_test_15", "question": "is there consolidation in the lungs?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.7244704000004276, "n_tokens": 2}
+{"sample_id": "vqarad_test_16", "question": "what type of image is this?", "gold": "plain film x-ray", "pred": "chest x-ray", "answer_type": "open", "latency_s": 2.6621457999972336, "n_tokens": 5}
+{"sample_id": "vqarad_test_17", "question": "what are these opacities anterior to the right kidney?", "gold": "the small intestines", "pred": "aorta and aorta arch", "answer_type": "open", "latency_s": 2.7885824000004504, "n_tokens": 5}
+{"sample_id": "vqarad_test_18", "question": "are the brain gyri atrophied?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4160853999965184, "n_tokens": 2}
+{"sample_id": "vqarad_test_19", "question": "is the anatomy of the brain gyri affected?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4254914999983157, "n_tokens": 2}
+{"sample_id": "vqarad_test_20", "question": "what is the medium density close to the anterior abdominal wall?", "gold": "the diaphragm", "pred": "peritoneum", "answer_type": "closed", "latency_s": 2.595279799999844, "n_tokens": 4}
+{"sample_id": "vqarad_test_21", "question": "is this an ap image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4210444999989704, "n_tokens": 2}
+{"sample_id": "vqarad_test_22", "question": "what is the plane of this image?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.454115100001218, "n_tokens": 2}
+{"sample_id": "vqarad_test_23", "question": "is this a ct image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.366794800000207, "n_tokens": 2}
+{"sample_id": "vqarad_test_24", "question": "is there evidence of small bowel obstruction on this image?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4209171000002243, "n_tokens": 2}
+{"sample_id": "vqarad_test_25", "question": "what type of image is this?", "gold": "ct with contrast", "pred": "ct - mri - ct", "answer_type": "open", "latency_s": 2.881892400000652, "n_tokens": 7}
+{"sample_id": "vqarad_test_26", "question": "is there leakage of blood?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.400136100000964, "n_tokens": 2}
+{"sample_id": "vqarad_test_27", "question": "is there herniation?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6479227999989234, "n_tokens": 2}
+{"sample_id": "vqarad_test_28", "question": "what bright white structures form an x?", "gold": "lateral ventricles", "pred": "infarct", "answer_type": "closed", "latency_s": 2.5175303000032727, "n_tokens": 3}
+{"sample_id": "vqarad_test_29", "question": "what are the bright white structures, almost forming an x\"?\"", "gold": "lateral ventricles", "pred": "infarcted areas", "answer_type": "closed", "latency_s": 2.8844255000003614, "n_tokens": 5}
+{"sample_id": "vqarad_test_30", "question": "can you see the esophagus in this image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4235695999996096, "n_tokens": 2}
+{"sample_id": "vqarad_test_31", "question": "is the esophagus visible?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.3953337999992073, "n_tokens": 2}
+{"sample_id": "vqarad_test_32", "question": "is this supratentorial or infratentorial?", "gold": "supratentorial", "pred": "infratentorial", "answer_type": "closed", "latency_s": 2.737135600000329, "n_tokens": 5}
+{"sample_id": "vqarad_test_33", "question": "is this modality safe for pregnant women?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.726681099997222, "n_tokens": 2}
+{"sample_id": "vqarad_test_34", "question": "can fluids be highlighted with this modality?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.441126699999586, "n_tokens": 2}
+{"sample_id": "vqarad_test_35", "question": "is there small bowel thickening present?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6699275999999372, "n_tokens": 2}
+{"sample_id": "vqarad_test_36", "question": "are the kidneys normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4618993000003684, "n_tokens": 2}
+{"sample_id": "vqarad_test_37", "question": "do the kidneys appear to be normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.7487505999997666, "n_tokens": 2}
+{"sample_id": "vqarad_test_38", "question": "are the lateral ventricles visible?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.589594399996713, "n_tokens": 2}
+{"sample_id": "vqarad_test_39", "question": "can the lateral ventricles be seen?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4480376000028627, "n_tokens": 2}
+{"sample_id": "vqarad_test_40", "question": "what hypoattenuated tissue is between the abdominal wall and skin?", "gold": "fat", "pred": "peritoneum", "answer_type": "closed", "latency_s": 2.8186703999999736, "n_tokens": 4}
+{"sample_id": "vqarad_test_41", "question": "what is the dark structure underneath the skin?", "gold": "fat", "pred": "psoas muscles", "answer_type": "closed", "latency_s": 3.1041171999968356, "n_tokens": 5}
+{"sample_id": "vqarad_test_42", "question": "does this mass likely represent a neoplastic process?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.653778899999452, "n_tokens": 2}
+{"sample_id": "vqarad_test_43", "question": "is this a neoplastic process?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.444177099998342, "n_tokens": 2}
+{"sample_id": "vqarad_test_44", "question": "is the vertebrae fractured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6625929000001634, "n_tokens": 2}
+{"sample_id": "vqarad_test_45", "question": "is there a verterbral fracture?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.441166600001452, "n_tokens": 2}
+{"sample_id": "vqarad_test_46", "question": "was the patient positioned appropriately \twithout tilting?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4624325999975554, "n_tokens": 2}
+{"sample_id": "vqarad_test_47", "question": "can you evaluate a mediastinum in the shown image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.6904951999968034, "n_tokens": 2}
+{"sample_id": "vqarad_test_48", "question": "is the mediastinum visualized?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4177840999982436, "n_tokens": 2}
+{"sample_id": "vqarad_test_49", "question": "where is the tip of the line?", "gold": "mid left subclavian vein", "pred": "right lung base", "answer_type": "open", "latency_s": 2.585150999999314, "n_tokens": 4}
+{"sample_id": "vqarad_test_50", "question": "where is the tip of the port-a-cath catheter located?", "gold": "mid left subclavian vein", "pred": "right superior cavoatrial junction", "answer_type": "open", "latency_s": 3.3424191000012797, "n_tokens": 7}
+{"sample_id": "vqarad_test_51", "question": "do you see hylar lymphadenopathy in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.653482999998232, "n_tokens": 2}
+{"sample_id": "vqarad_test_52", "question": "is there hylar lymphadenopathy?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4988508999995247, "n_tokens": 2}
+{"sample_id": "vqarad_test_53", "question": "is there a widened mediastinum?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.591730000000098, "n_tokens": 2}
+{"sample_id": "vqarad_test_54", "question": "is the mediastinum wider than normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.7207603999995627, "n_tokens": 2}
+{"sample_id": "vqarad_test_55", "question": "is the heart enlarged?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3816322999991826, "n_tokens": 2}
+{"sample_id": "vqarad_test_56", "question": "is there cardiomegaly?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4291439999979048, "n_tokens": 2}
+{"sample_id": "vqarad_test_57", "question": "is the small bowel appropriately identified with gi contrast?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.442781900001137, "n_tokens": 2}
+{"sample_id": "vqarad_test_58", "question": "is there fluid in the lung?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4826747000006435, "n_tokens": 2}
+{"sample_id": "vqarad_test_59", "question": "is this a pleural effusion", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.422687999998743, "n_tokens": 2}
+{"sample_id": "vqarad_test_60", "question": "is mass effect present?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.438729700003023, "n_tokens": 2}
+{"sample_id": "vqarad_test_61", "question": "is there mass effect?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.3789176999998745, "n_tokens": 2}
+{"sample_id": "vqarad_test_62", "question": "how was this image taken", "gold": "t2-mri", "pred": "mri", "answer_type": "closed", "latency_s": 2.469816400000127, "n_tokens": 3}
+{"sample_id": "vqarad_test_63", "question": "is there a mass", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5690518000010343, "n_tokens": 2}
+{"sample_id": "vqarad_test_64", "question": "is a mass present in this xray?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.44570609999937, "n_tokens": 2}
+{"sample_id": "vqarad_test_65", "question": "describe the pathology", "gold": "cardiomegaly with pulmonary edema", "pred": "right paratracheal mass lesion", "answer_type": "open", "latency_s": 2.9414598000003025, "n_tokens": 8}
+{"sample_id": "vqarad_test_66", "question": "what is the pathology?", "gold": "cardiomegaly with pulmonary edema", "pred": "right sided pleural effusion", "answer_type": "open", "latency_s": 2.869908000000578, "n_tokens": 7}
+{"sample_id": "vqarad_test_67", "question": "what organ system is the pathology?", "gold": "pulmonary/lymphatic", "pred": "cardiopulmonary", "answer_type": "closed", "latency_s": 2.2010270999999193, "n_tokens": 4}
+{"sample_id": "vqarad_test_68", "question": "is there a small bowel obstruction?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.020611199997802, "n_tokens": 2}
+{"sample_id": "vqarad_test_69", "question": "is there brain edema", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.1126961000009032, "n_tokens": 2}
+{"sample_id": "vqarad_test_70", "question": "is the brain swollen?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.0403573000003234, "n_tokens": 2}
+{"sample_id": "vqarad_test_71", "question": "what is the location of the cavitary lesion", "gold": "right upper lobe", "pred": "right lung base", "answer_type": "open", "latency_s": 2.232800000001589, "n_tokens": 4}
+{"sample_id": "vqarad_test_72", "question": "where is the cavitary lesion located?", "gold": "right upper lobe", "pred": "right lung base", "answer_type": "open", "latency_s": 2.462669399999868, "n_tokens": 4}
+{"sample_id": "vqarad_test_73", "question": "are there increased vascular markings", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.452810299997509, "n_tokens": 2}
+{"sample_id": "vqarad_test_74", "question": "are the vascular markings increased?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.320713599998271, "n_tokens": 2}
+{"sample_id": "vqarad_test_75", "question": "what plane is this film", "gold": "coronal", "pred": "pa", "answer_type": "closed", "latency_s": 2.3640373999987787, "n_tokens": 2}
+{"sample_id": "vqarad_test_76", "question": "what is the location of the mass?", "gold": "head of the pancreas", "pred": "right kidney", "answer_type": "open", "latency_s": 2.787580500000331, "n_tokens": 3}
+{"sample_id": "vqarad_test_77", "question": "where is the mass located?", "gold": "head of the pancreas", "pred": "right kidney", "answer_type": "open", "latency_s": 2.460746400000062, "n_tokens": 3}
+{"sample_id": "vqarad_test_78", "question": "the mass is found in which part of the pancreas?", "gold": "the pancreatic head", "pred": "right lobe", "answer_type": "open", "latency_s": 2.487140900000668, "n_tokens": 3}
+{"sample_id": "vqarad_test_79", "question": "are there hyper attenuating material along the aortic walls?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4524711000012758, "n_tokens": 2}
+{"sample_id": "vqarad_test_80", "question": "what type of mri sequence is displayed in this image?", "gold": "t2 weighted mri", "pred": "t2", "answer_type": "open", "latency_s": 2.556379100002232, "n_tokens": 3}
+{"sample_id": "vqarad_test_81", "question": "from what structure is the large hypodense mass emanating from?", "gold": "the base of the cecum", "pred": "left kidney", "answer_type": "open", "latency_s": 2.5449600000029022, "n_tokens": 3}
+{"sample_id": "vqarad_test_82", "question": "what lobe of the brain is the lesion located in?", "gold": "right frontal lobe", "pred": "bilateral frontal lobes", "answer_type": "open", "latency_s": 2.5751170000003185, "n_tokens": 4}
+{"sample_id": "vqarad_test_83", "question": "is this an mri?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 1.915815800002747, "n_tokens": 2}
+{"sample_id": "vqarad_test_84", "question": "does this patient have a pneumothorax?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 1.9704165000002831, "n_tokens": 2}
+{"sample_id": "vqarad_test_85", "question": "in what plane was this image taken?", "gold": "axial plane", "pred": "axial", "answer_type": "closed", "latency_s": 2.0218210000020918, "n_tokens": 2}
+{"sample_id": "vqarad_test_86", "question": "is this an mri or a ct scan?", "gold": "mri", "pred": "ct", "answer_type": "closed", "latency_s": 1.971902699999191, "n_tokens": 2}
+{"sample_id": "vqarad_test_87", "question": "can the optic nerve be visualized in this mri image?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.0306123999980628, "n_tokens": 2}
+{"sample_id": "vqarad_test_88", "question": "in which two ventricles can calcifications be seen on this ct scan?", "gold": "the 3rd ventricle and the lateral ventricles", "pred": "right and left", "answer_type": "open", "latency_s": 2.3731054999989283, "n_tokens": 4}
+{"sample_id": "vqarad_test_89", "question": "what part of the body is being imaged here?", "gold": "abdomen", "pred": "the pancreas", "answer_type": "closed", "latency_s": 2.4976491000015812, "n_tokens": 3}
+{"sample_id": "vqarad_test_90", "question": "are there calcifications present on the abdominal aorta?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.1966904000000795, "n_tokens": 2}
+{"sample_id": "vqarad_test_91", "question": "does this patient have pneumomediastinum?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.2923793000009027, "n_tokens": 2}
+{"sample_id": "vqarad_test_92", "question": "what abnormality is seen on the left side of the frontal lobe?", "gold": "regression of left frontal mass", "pred": "ring enhancing lesion", "answer_type": "open", "latency_s": 2.6174829000010504, "n_tokens": 4}
+{"sample_id": "vqarad_test_93", "question": "is this a coronal view?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.5929237000018475, "n_tokens": 2}
+{"sample_id": "vqarad_test_94", "question": "are these normal kidney findings?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.497894500000257, "n_tokens": 2}
+{"sample_id": "vqarad_test_95", "question": "diaphragm is elevated on which side?", "gold": "right", "pred": "right", "answer_type": "closed", "latency_s": 2.430168800001411, "n_tokens": 2}
+{"sample_id": "vqarad_test_96", "question": "which side of the diaphragm is elevated?", "gold": "right", "pred": "right", "answer_type": "closed", "latency_s": 2.459536800000933, "n_tokens": 2}
+{"sample_id": "vqarad_test_97", "question": "where does the l renal vein connect to", "gold": "ivc", "pred": "left kidney", "answer_type": "closed", "latency_s": 2.457414200001949, "n_tokens": 3}
+{"sample_id": "vqarad_test_98", "question": "where does the l renal vein drain into?", "gold": "ivc", "pred": "left kidney", "answer_type": "closed", "latency_s": 2.50794870000027, "n_tokens": 3}
+{"sample_id": "vqarad_test_99", "question": "does the lesion appear to be wedge-shaped?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3687439000023005, "n_tokens": 2}
+{"sample_id": "vqarad_test_100", "question": "is the lesion wedge-shaped?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.411192600000504, "n_tokens": 2}
+{"sample_id": "vqarad_test_101", "question": "does this patient have evidence of pneumoperitoneum?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3903858000012406, "n_tokens": 2}
+{"sample_id": "vqarad_test_102", "question": "is the lesion on the left or right side of the brain?", "gold": "left", "pred": "right side", "answer_type": "closed", "latency_s": 3.060416099997383, "n_tokens": 3}
+{"sample_id": "vqarad_test_103", "question": "what side of the brain is a lesion on?", "gold": "left", "pred": "right", "answer_type": "closed", "latency_s": 2.504929099999572, "n_tokens": 2}
+{"sample_id": "vqarad_test_104", "question": "what plane is this?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.4010206000020844, "n_tokens": 2}
+{"sample_id": "vqarad_test_105", "question": "where is there evidence of a pleural effusion?", "gold": "right side", "pred": "right lung base", "answer_type": "closed", "latency_s": 2.6527991000002658, "n_tokens": 4}
+{"sample_id": "vqarad_test_106", "question": "where is the pleural effusion located?", "gold": "right side", "pred": "right lung", "answer_type": "closed", "latency_s": 2.573397700001806, "n_tokens": 3}
+{"sample_id": "vqarad_test_107", "question": "is there an acute infarction?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3761607999986154, "n_tokens": 2}
+{"sample_id": "vqarad_test_108", "question": "is this consistent with an acute infarction?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.409472300001653, "n_tokens": 2}
+{"sample_id": "vqarad_test_109", "question": "is this a ct?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.399416399999609, "n_tokens": 2}
+{"sample_id": "vqarad_test_110", "question": "where are the acute infarcts?", "gold": "r frontal lobe", "pred": "bilateral", "answer_type": "open", "latency_s": 2.3819728999988, "n_tokens": 2}
+{"sample_id": "vqarad_test_111", "question": "where do you see acute infarcts?", "gold": "r frontal lobe", "pred": "bilateral", "answer_type": "open", "latency_s": 2.3923806000020704, "n_tokens": 2}
+{"sample_id": "vqarad_test_112", "question": "is this an axial plane?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3508991000016977, "n_tokens": 2}
+{"sample_id": "vqarad_test_113", "question": "is there evidence of air in the peritoneal cavity?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.404695000001084, "n_tokens": 2}
+{"sample_id": "vqarad_test_114", "question": "is the trachea located normally?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6196290999978373, "n_tokens": 2}
+{"sample_id": "vqarad_test_115", "question": "is the trachea midline?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.421225800000684, "n_tokens": 2}
+{"sample_id": "vqarad_test_116", "question": "is this the axial plane?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3567413999990094, "n_tokens": 2}
+{"sample_id": "vqarad_test_117", "question": "how would you measure the length of the kidneys?", "gold": "coronal plane?", "pred": "with a ruler", "answer_type": "closed", "latency_s": 2.600845200002368, "n_tokens": 4}
+{"sample_id": "vqarad_test_118", "question": "is this a ct of the abdomen?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.479579200000444, "n_tokens": 2}
+{"sample_id": "vqarad_test_119", "question": "what type of imaging modality is used to acquire the above image?", "gold": "mri - t2 weighted", "pred": "t2 weighted", "answer_type": "open", "latency_s": 2.6354767000011634, "n_tokens": 4}
+{"sample_id": "vqarad_test_120", "question": "the image is taken in what plane?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.3544456000017817, "n_tokens": 2}
+{"sample_id": "vqarad_test_121", "question": "what plane is the above image acquired in?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.380801399998745, "n_tokens": 2}
+{"sample_id": "vqarad_test_122", "question": "what is the location of the lesion?", "gold": "right lower lateral lung field", "pred": "right side of the trachea", "answer_type": "open", "latency_s": 2.859026799997082, "n_tokens": 7}
+{"sample_id": "vqarad_test_123", "question": "where is the lesion located?", "gold": "right lower lateral lung field", "pred": "right side of the trachea", "answer_type": "open", "latency_s": 2.8538302999986627, "n_tokens": 7}
+{"sample_id": "vqarad_test_124", "question": "is the cardiac silhouette less than half the diameter of the diaphragm?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4067958000014187, "n_tokens": 2}
+{"sample_id": "vqarad_test_125", "question": "how large is the mass in the right upper quadrant?", "gold": "3.4 cm", "pred": "5 cm", "answer_type": "closed", "latency_s": 2.6351874000029056, "n_tokens": 4}
+{"sample_id": "vqarad_test_126", "question": "size of the mass in the right upper quadrant?", "gold": "3.4 cm", "pred": "5 cm", "answer_type": "closed", "latency_s": 3.3111769999995886, "n_tokens": 4}
+{"sample_id": "vqarad_test_127", "question": "is the patient a female or male?", "gold": "female", "pred": "female", "answer_type": "closed", "latency_s": 2.3718876000020828, "n_tokens": 2}
+{"sample_id": "vqarad_test_128", "question": "what is the biological sex of the patient?", "gold": "female", "pred": "female", "answer_type": "closed", "latency_s": 2.3585353000016767, "n_tokens": 2}
+{"sample_id": "vqarad_test_129", "question": "is the heart enlarged?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.5938131000002613, "n_tokens": 2}
+{"sample_id": "vqarad_test_130", "question": "is the heart abnormally large?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.90058019999924, "n_tokens": 2}
+{"sample_id": "vqarad_test_131", "question": "is this image showing the chest?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.7643086000025505, "n_tokens": 2}
+{"sample_id": "vqarad_test_132", "question": "what organ system is being imaged?", "gold": "brain", "pred": "cranial", "answer_type": "closed", "latency_s": 2.591117799998756, "n_tokens": 2}
+{"sample_id": "vqarad_test_133", "question": "the hemorrhage is adjacent to what structures?", "gold": "left thalamus and basal ganglia", "pred": "ventricles", "answer_type": "open", "latency_s": 2.4600742000002356, "n_tokens": 2}
+{"sample_id": "vqarad_test_134", "question": "what structures are located near the hemorrhage shown?", "gold": "left thalamus and basal ganglia", "pred": "sulci", "answer_type": "open", "latency_s": 2.524771200001851, "n_tokens": 3}
+{"sample_id": "vqarad_test_135", "question": "is the cardiac silhouette within normal size limits?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.445880799998122, "n_tokens": 2}
+{"sample_id": "vqarad_test_136", "question": "what major artery of the brain may be affected by the lesion seen in the above image?", "gold": "basilar artery", "pred": "the left mca", "answer_type": "closed", "latency_s": 2.734802099999797, "n_tokens": 5}
+{"sample_id": "vqarad_test_137", "question": "which major artery of the brain is affected by this lesion?", "gold": "basilar artery", "pred": "the left mca", "answer_type": "closed", "latency_s": 2.720455499998934, "n_tokens": 5}
+{"sample_id": "vqarad_test_138", "question": "evidence of hemorrhage in the kidneys?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6224187000007078, "n_tokens": 2}
+{"sample_id": "vqarad_test_139", "question": "is there any hemorrhage seen within the kidneys?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.416675500000565, "n_tokens": 2}
+{"sample_id": "vqarad_test_140", "question": "is this a t1 weighted mri?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.505259699999442, "n_tokens": 2}
+{"sample_id": "vqarad_test_141", "question": "where are the brain lesions located?", "gold": "right hemisphere", "pred": "right temporal lobe", "answer_type": "closed", "latency_s": 2.6026308000000427, "n_tokens": 4}
+{"sample_id": "vqarad_test_142", "question": "which hemisphere of the brain are the lesions located in?", "gold": "right hemisphere", "pred": "right hemisphere", "answer_type": "closed", "latency_s": 2.5326079000005848, "n_tokens": 3}
+{"sample_id": "vqarad_test_143", "question": "in which brain area is the lesion located?", "gold": "right cerebellopontine angle", "pred": "lateral ventricles", "answer_type": "open", "latency_s": 2.532679600000847, "n_tokens": 3}
+{"sample_id": "vqarad_test_144", "question": "where is the lesion located?", "gold": "right cerebellopontine angle", "pred": "posterior fossa", "answer_type": "open", "latency_s": 2.5450334000015573, "n_tokens": 4}
+{"sample_id": "vqarad_test_145", "question": "the tissue within the hyperattenuating ovoid mass adjacent to the ascending colon is similar in density to what tissue normally found?", "gold": "adipose tissue", "pred": "adjacent to the adjacent colon", "answer_type": "closed", "latency_s": 2.79627050000272, "n_tokens": 6}
+{"sample_id": "vqarad_test_146", "question": "is there narrowing of the cardiac contour?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.387334800001554, "n_tokens": 2}
+{"sample_id": "vqarad_test_147", "question": "the tissue in the hyperattenuating ovoid mass on the patient's right is similar density wise to what tissue that is normally found?", "gold": "adipose tissue", "pred": "white matter", "answer_type": "closed", "latency_s": 2.553043699997943, "n_tokens": 3}
+{"sample_id": "vqarad_test_148", "question": "the lesion seen in the image above is isointense to what object that is normally found in the brain?", "gold": "csf", "pred": "white matter", "answer_type": "closed", "latency_s": 2.567451599999913, "n_tokens": 3}
+{"sample_id": "vqarad_test_149", "question": "the lesion is isointense to what object normally found in the brain?", "gold": "csf", "pred": "white matter", "answer_type": "closed", "latency_s": 2.5836186000015005, "n_tokens": 3}
+{"sample_id": "vqarad_test_150", "question": "is the heart enlarged?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.7761869999994815, "n_tokens": 2}
+{"sample_id": "vqarad_test_151", "question": "is the heart abnormally large?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.408758699999453, "n_tokens": 2}
+{"sample_id": "vqarad_test_152", "question": "the condition in which a patient has enlarged ventricles as seen in this image?", "gold": "hydrocephalus", "pred": "diffuse cerebral edema", "answer_type": "closed", "latency_s": 3.044586200001504, "n_tokens": 4}
+{"sample_id": "vqarad_test_153", "question": "what is the condition in which the ventricles are enlarged as seen in this image?", "gold": "hydrocephalus", "pred": "ventriculomegaly", "answer_type": "closed", "latency_s": 3.000219499997911, "n_tokens": 6}
+{"sample_id": "vqarad_test_154", "question": "what organ system is visualized in the above image?", "gold": "brain", "pred": "brain", "answer_type": "closed", "latency_s": 2.5312265000029583, "n_tokens": 2}
+{"sample_id": "vqarad_test_155", "question": "how was this image taken?", "gold": "ct", "pred": "with contrast", "answer_type": "closed", "latency_s": 2.4321789999994508, "n_tokens": 3}
+{"sample_id": "vqarad_test_156", "question": "what imaging modality is used?", "gold": "ct", "pred": "ct", "answer_type": "closed", "latency_s": 2.881215200002771, "n_tokens": 2}
+{"sample_id": "vqarad_test_157", "question": "is the cardiac silhouette small/stretched", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.5804161000014574, "n_tokens": 2}
+{"sample_id": "vqarad_test_158", "question": "in which lobe do you see an abnormal mass in the above images?", "gold": "right upper lobe", "pred": "left lower lobe", "answer_type": "open", "latency_s": 2.627227999997558, "n_tokens": 4}
+{"sample_id": "vqarad_test_159", "question": "where is the abnormal mass located with respect to the lungs?", "gold": "right upper lobe", "pred": "right", "answer_type": "open", "latency_s": 2.4359798000004957, "n_tokens": 2}
+{"sample_id": "vqarad_test_160", "question": "what imaging modality was used to take this image?", "gold": "xray", "pred": "xray plain film", "answer_type": "closed", "latency_s": 2.904263500000525, "n_tokens": 5}
+{"sample_id": "vqarad_test_161", "question": "where is the abnormality?", "gold": "right posteroinferior cerebellum", "pred": "right cerebellum", "answer_type": "open", "latency_s": 2.669904200000019, "n_tokens": 3}
+{"sample_id": "vqarad_test_162", "question": "what abnormality is present?", "gold": "bleeding in the right posteroinferior cerebellum", "pred": "right vertebral artery stenosis", "answer_type": "open", "latency_s": 2.901910199998383, "n_tokens": 5}
+{"sample_id": "vqarad_test_163", "question": "is free air present in this image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3538939999998547, "n_tokens": 2}
+{"sample_id": "vqarad_test_164", "question": "is there free air in the abdomen?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.41568819999884, "n_tokens": 2}
+{"sample_id": "vqarad_test_165", "question": "are the ventricles enlarged?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.394600299998274, "n_tokens": 2}
+{"sample_id": "vqarad_test_166", "question": "is the size of the ventricle abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4336717999976827, "n_tokens": 2}
+{"sample_id": "vqarad_test_167", "question": "how is the patient positioned for this scan?", "gold": "supine (see air-fluid level)", "pred": "seated", "answer_type": "open", "latency_s": 2.413681300000462, "n_tokens": 2}
+{"sample_id": "vqarad_test_168", "question": "is there evidence of pulmonary edema?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4006895999991684, "n_tokens": 2}
+{"sample_id": "vqarad_test_169", "question": "what is the hypodensity in the liver?", "gold": "gallbladder", "pred": "fat", "answer_type": "closed", "latency_s": 2.366116000001057, "n_tokens": 2}
+{"sample_id": "vqarad_test_170", "question": "is there a hypodense mass in the liver", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4084183999984816, "n_tokens": 2}
+{"sample_id": "vqarad_test_171", "question": "is this patient male or female?", "gold": "female", "pred": "female", "answer_type": "closed", "latency_s": 2.4445826999981364, "n_tokens": 2}
+{"sample_id": "vqarad_test_172", "question": "what is the patient's gender?", "gold": "female", "pred": "man", "answer_type": "closed", "latency_s": 2.4422429999976885, "n_tokens": 2}
+{"sample_id": "vqarad_test_173", "question": "is the trachea normal?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.356168999998772, "n_tokens": 2}
+{"sample_id": "vqarad_test_174", "question": "is the trachea midline?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6838468000023568, "n_tokens": 2}
+{"sample_id": "vqarad_test_175", "question": "is there a pneumothorax present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.699669099998573, "n_tokens": 2}
+{"sample_id": "vqarad_test_176", "question": "is there free air in the thorax?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.446336400000291, "n_tokens": 2}
+{"sample_id": "vqarad_test_177", "question": "what is located immediately inferior to the right hemidiaphragm?", "gold": "the liver", "pred": "right lung base", "answer_type": "closed", "latency_s": 2.612289199998486, "n_tokens": 4}
+{"sample_id": "vqarad_test_178", "question": "can a mass in the pancreatic head cause a liver injury?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3847199000010733, "n_tokens": 2}
+{"sample_id": "vqarad_test_179", "question": "is there enlargement of the pulmonary vasculature?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4472091999996337, "n_tokens": 2}
+{"sample_id": "vqarad_test_180", "question": "does the liver show an enhancing mass or lesion?", "gold": "no", "pred": "none", "answer_type": "closed", "latency_s": 2.432202899999538, "n_tokens": 2}
+{"sample_id": "vqarad_test_181", "question": "is there an enhancing lesion in the liver?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3850767000003543, "n_tokens": 2}
+{"sample_id": "vqarad_test_182", "question": "what are the black areas at the top of the image?", "gold": "maxillary sinuses", "pred": "eustachian tubes", "answer_type": "closed", "latency_s": 2.8918444999981148, "n_tokens": 6}
+{"sample_id": "vqarad_test_183", "question": "what does the least dense region represent", "gold": "maxillary sinuses", "pred": "nucleus pulposus", "answer_type": "closed", "latency_s": 2.744839700000739, "n_tokens": 5}
+{"sample_id": "vqarad_test_184", "question": "what is the orientation of the patient?", "gold": "lying supine with their feet towards the screen", "pred": "axial", "answer_type": "open", "latency_s": 2.348845500000607, "n_tokens": 2}
+{"sample_id": "vqarad_test_185", "question": "is this a coronal section?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3925568999984534, "n_tokens": 2}
+{"sample_id": "vqarad_test_186", "question": "are there any skeletal joints in the ct?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.9304354000014428, "n_tokens": 2}
+{"sample_id": "vqarad_test_187", "question": "what skeletal joint is seen in this image?", "gold": "sacroiliac joint", "pred": "hip", "answer_type": "closed", "latency_s": 2.564393000000564, "n_tokens": 2}
+{"sample_id": "vqarad_test_188", "question": "can a patient with a metal implant get a cxr?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.5769798000001174, "n_tokens": 2}
+{"sample_id": "vqarad_test_189", "question": "is the lesion on the left or right?", "gold": "right", "pred": "right", "answer_type": "closed", "latency_s": 2.472083600001497, "n_tokens": 2}
+{"sample_id": "vqarad_test_190", "question": "is the cardiac contour normal?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.696660099998553, "n_tokens": 2}
+{"sample_id": "vqarad_test_191", "question": "what side is the lesion on?", "gold": "right", "pred": "right", "answer_type": "closed", "latency_s": 2.4276836999997613, "n_tokens": 2}
+{"sample_id": "vqarad_test_192", "question": "what are the hyperdensities on the periphery of the image?", "gold": "ribs", "pred": "teeth", "answer_type": "closed", "latency_s": 2.50078719999874, "n_tokens": 2}
+{"sample_id": "vqarad_test_193", "question": "what are the hyperdense opacities located around the periphery?", "gold": "ribs", "pred": "fat", "answer_type": "closed", "latency_s": 2.399912500000937, "n_tokens": 2}
+{"sample_id": "vqarad_test_194", "question": "are there skull fractures present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3844429000018863, "n_tokens": 2}
+{"sample_id": "vqarad_test_195", "question": "is the skull fractured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.505320100000972, "n_tokens": 2}
+{"sample_id": "vqarad_test_196", "question": "is there sign of a skull fracture?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.43222749999768, "n_tokens": 2}
+{"sample_id": "vqarad_test_197", "question": "is the skull fractured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.749261100001604, "n_tokens": 2}
+{"sample_id": "vqarad_test_198", "question": "what is better identified on a pa cxr vs a lateral cxr?", "gold": "right vs left sided pathology", "pred": "pa cxr", "answer_type": "open", "latency_s": 2.9082135999997263, "n_tokens": 4}
+{"sample_id": "vqarad_test_199", "question": "does this image show a pneumothorax?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.5529308000004676, "n_tokens": 2}
+{"sample_id": "vqarad_test_200", "question": "is there a pneumothorax present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.427539100001013, "n_tokens": 2}
+{"sample_id": "vqarad_test_201", "question": "is the cardiac silhouette less than half the lateral diameter of the chest wall?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4462156999979925, "n_tokens": 2}
+{"sample_id": "vqarad_test_202", "question": "are the hemidiaphragms flattened?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.434171499997319, "n_tokens": 2}
+{"sample_id": "vqarad_test_203", "question": "is the diaphragm flat on either side?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.5505414999970526, "n_tokens": 2}
+{"sample_id": "vqarad_test_204", "question": "is there any abnormality in this image?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.421257699999842, "n_tokens": 2}
+{"sample_id": "vqarad_test_205", "question": "are there lesions in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4211467999994056, "n_tokens": 2}
+{"sample_id": "vqarad_test_206", "question": "is this an mri?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.402122399998916, "n_tokens": 2}
+{"sample_id": "vqarad_test_207", "question": "are there clearly defined cardiac borders in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5279789000014716, "n_tokens": 2}
+{"sample_id": "vqarad_test_208", "question": "which plane is this image in?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.367125400000077, "n_tokens": 2}
+{"sample_id": "vqarad_test_209", "question": "name one organ that is captured by this image.", "gold": "intestines", "pred": "left rectus abdominus", "answer_type": "closed", "latency_s": 2.8837277999991784, "n_tokens": 7}
+{"sample_id": "vqarad_test_210", "question": "what is wrong with the ventricles?", "gold": "lateral and third ventricular hydrocephalus", "pred": "no effacement", "answer_type": "open", "latency_s": 2.6901523000015004, "n_tokens": 5}
+{"sample_id": "vqarad_test_211", "question": "what ventricular abnormalities are seen?", "gold": "lateral and third ventricular hydrocephalus", "pred": "none", "answer_type": "open", "latency_s": 2.7337725999968825, "n_tokens": 2}
+{"sample_id": "vqarad_test_212", "question": "is there a left apical pneumothorax?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.459800399999949, "n_tokens": 2}
+{"sample_id": "vqarad_test_213", "question": "is there a localized mass?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3915335000019695, "n_tokens": 2}
+{"sample_id": "vqarad_test_214", "question": "is there a focal mass present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.576773400000093, "n_tokens": 2}
+{"sample_id": "vqarad_test_215", "question": "is there air trapped in the body?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.88390470000013, "n_tokens": 2}
+{"sample_id": "vqarad_test_216", "question": "is there free air present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.83964510000078, "n_tokens": 2}
+{"sample_id": "vqarad_test_217", "question": "are there pulmonary findings?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.8150703999999678, "n_tokens": 2}
+{"sample_id": "vqarad_test_218", "question": "is there any abnormality in the lungs?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6256915999983903, "n_tokens": 2}
+{"sample_id": "vqarad_test_219", "question": "are there abnormal findings?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5625663999999233, "n_tokens": 2}
+{"sample_id": "vqarad_test_220", "question": "is anything not normal in the image?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5335813999990933, "n_tokens": 2}
+{"sample_id": "vqarad_test_221", "question": "what is the condition?", "gold": "diverticulitis", "pred": "diverticuli", "answer_type": "closed", "latency_s": 3.268043600000965, "n_tokens": 4}
+{"sample_id": "vqarad_test_222", "question": "what is the pathology?", "gold": "diverticulitis", "pred": "diverticuli", "answer_type": "closed", "latency_s": 3.275512299998809, "n_tokens": 4}
+{"sample_id": "vqarad_test_223", "question": "how is the patient oriented?", "gold": "posterior-anterior", "pred": "right", "answer_type": "closed", "latency_s": 2.572576900001877, "n_tokens": 2}
+{"sample_id": "vqarad_test_224", "question": "is the outline of visceral pleura visible in the upper left lung field?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.702328999999736, "n_tokens": 2}
+{"sample_id": "vqarad_test_225", "question": "in what plane was this image taken?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.428282799999579, "n_tokens": 2}
+{"sample_id": "vqarad_test_226", "question": "is the heart enlarged?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.365982899998926, "n_tokens": 2}
+{"sample_id": "vqarad_test_227", "question": "is cardiomegaly present?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.404869800000597, "n_tokens": 2}
+{"sample_id": "vqarad_test_228", "question": "what are the bright specks in the gallbladder", "gold": "gallstones", "pred": "cystic lesions", "answer_type": "closed", "latency_s": 2.511737400000129, "n_tokens": 3}
+{"sample_id": "vqarad_test_229", "question": "are gallstones identifiable?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.393958999997267, "n_tokens": 2}
+{"sample_id": "vqarad_test_230", "question": "is air present in the bowels?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.518810300000041, "n_tokens": 2}
+{"sample_id": "vqarad_test_231", "question": "is there bowel gas?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.2328271999977005, "n_tokens": 2}
+{"sample_id": "vqarad_test_232", "question": "what two tributaries of blood vessels are impacted?", "gold": "left aca and mca", "pred": "basilar artery and right vertebral artery", "answer_type": "open", "latency_s": 2.3663420000011683, "n_tokens": 8}
+{"sample_id": "vqarad_test_233", "question": "which blood vessels are affected?", "gold": "left aca and mca", "pred": "aorta, basilar artery", "answer_type": "open", "latency_s": 2.2486073000000033, "n_tokens": 6}
+{"sample_id": "vqarad_test_234", "question": "what organ is affected by pathology in this image?", "gold": "brain", "pred": "brain", "answer_type": "closed", "latency_s": 1.9398297000007005, "n_tokens": 2}
+{"sample_id": "vqarad_test_235", "question": "is there slight dilation of the right renal pelvis?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.221466800001508, "n_tokens": 2}
+{"sample_id": "vqarad_test_236", "question": "what structures are involved?", "gold": "caudate, putamen, left parietal", "pred": "cortical and subcortical brain tissue", "answer_type": "open", "latency_s": 2.6041328999999678, "n_tokens": 9}
+{"sample_id": "vqarad_test_237", "question": "is there evidence of a pneumoperitoneum?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.0537383999981103, "n_tokens": 2}
+{"sample_id": "vqarad_test_238", "question": "is there free air underneath the diaphragm?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.1223701999988407, "n_tokens": 2}
+{"sample_id": "vqarad_test_239", "question": "what organ system is shown?", "gold": "brain", "pred": "brain", "answer_type": "closed", "latency_s": 2.1619327000007615, "n_tokens": 2}
+{"sample_id": "vqarad_test_240", "question": "what structure is depicted?", "gold": "brain", "pred": "left occipital lobe", "answer_type": "closed", "latency_s": 2.715892199998052, "n_tokens": 6}
+{"sample_id": "vqarad_test_241", "question": "what pathology does the image represent", "gold": "kidney cyst", "pred": "exophytic cyst", "answer_type": "closed", "latency_s": 2.5757735000006505, "n_tokens": 5}
+{"sample_id": "vqarad_test_242", "question": "what is the mass most likely?", "gold": "kidney cyst", "pred": "exophytic cyst", "answer_type": "closed", "latency_s": 2.7469180000007327, "n_tokens": 5}
+{"sample_id": "vqarad_test_243", "question": "are the borders of the mass well-defined?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4400374999968335, "n_tokens": 2}
+{"sample_id": "vqarad_test_244", "question": "are the borders of the mass well-defined and is the interior of the mass homogenous?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.550726699999359, "n_tokens": 2}
+{"sample_id": "vqarad_test_245", "question": "is the interior of the mass homogenous?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.459679999999935, "n_tokens": 2}
+{"sample_id": "vqarad_test_246", "question": "is there enlargement of the right renal pelvis?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.452620100000786, "n_tokens": 2}
+{"sample_id": "vqarad_test_247", "question": "is the mass well circumscribed?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4369692000000214, "n_tokens": 2}
+{"sample_id": "vqarad_test_248", "question": "is the mass homogenous?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.7249860999982047, "n_tokens": 2}
+{"sample_id": "vqarad_test_249", "question": "is the mass well circumscribed and homogenous?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.541740500000742, "n_tokens": 2}
+{"sample_id": "vqarad_test_250", "question": "how was the image taken?", "gold": "axial", "pred": "mri", "answer_type": "closed", "latency_s": 2.5867142000024614, "n_tokens": 3}
+{"sample_id": "vqarad_test_251", "question": "what plane was used in this image?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.3988468000025023, "n_tokens": 2}
+{"sample_id": "vqarad_test_252", "question": "what are the two humps\" at the base on the image signifying?\"", "gold": "diaphragm", "pred": "lungs", "answer_type": "closed", "latency_s": 2.7505654000015056, "n_tokens": 2}
+{"sample_id": "vqarad_test_253", "question": "are liver findings normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5001335000015388, "n_tokens": 2}
+{"sample_id": "vqarad_test_254", "question": "does the liver look normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4901755999999295, "n_tokens": 2}
+{"sample_id": "vqarad_test_255", "question": "is there air outside the bowel walls?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.502085399999487, "n_tokens": 2}
+{"sample_id": "vqarad_test_256", "question": "is pneumoperitoneum evident?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4893212000024505, "n_tokens": 2}
+{"sample_id": "vqarad_test_257", "question": "has the midline of the mediastinum shifted?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.9841353000010713, "n_tokens": 2}
+{"sample_id": "vqarad_test_258", "question": "what organ system is visualized?", "gold": "chest", "pred": "cardiopulmonary", "answer_type": "closed", "latency_s": 2.6365456999992603, "n_tokens": 4}
+{"sample_id": "vqarad_test_259", "question": "is the air under the diaphragm pathologic?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4503201999978046, "n_tokens": 2}
+{"sample_id": "vqarad_test_260", "question": "is there free air under the diaphragm?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.677470699996775, "n_tokens": 2}
+{"sample_id": "vqarad_test_261", "question": "is there biliary duct dilation?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.494446600001538, "n_tokens": 2}
+{"sample_id": "vqarad_test_262", "question": "which ventricle is the mass located in?", "gold": "4th ventricle", "pred": "third ventricle", "answer_type": "closed", "latency_s": 2.501542000001791, "n_tokens": 3}
+{"sample_id": "vqarad_test_263", "question": "is this a normal liver?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4380021000033594, "n_tokens": 2}
+{"sample_id": "vqarad_test_264", "question": "is there contrast used?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4403754999984812, "n_tokens": 2}
+{"sample_id": "vqarad_test_265", "question": "is there contrast in the patient's arteries and veins?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.527775400001701, "n_tokens": 2}
+{"sample_id": "vqarad_test_266", "question": "is the lesion hyperdense?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.444881699997495, "n_tokens": 2}
+{"sample_id": "vqarad_test_267", "question": "is the air under the diaphragm pathologic?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.5397800999999163, "n_tokens": 2}
+{"sample_id": "vqarad_test_268", "question": "is there a mediastinal shift?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4608516999978747, "n_tokens": 2}
+{"sample_id": "vqarad_test_269", "question": "is there free air under the diaphragm?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.439797000002727, "n_tokens": 2}
+{"sample_id": "vqarad_test_270", "question": "what modality is used to take this image?", "gold": "xr", "pred": "x-ray", "answer_type": "closed", "latency_s": 2.598063400000683, "n_tokens": 4}
+{"sample_id": "vqarad_test_271", "question": "is the aorta size abnormal?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4124706000002334, "n_tokens": 2}
+{"sample_id": "vqarad_test_272", "question": "is the aorta dilated?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6474347000003036, "n_tokens": 2}
+{"sample_id": "vqarad_test_273", "question": "which lung lobe has the least opacities?", "gold": "upper left", "pred": "right lower lobe", "answer_type": "closed", "latency_s": 2.737455599999521, "n_tokens": 4}
+{"sample_id": "vqarad_test_274", "question": "term for the enhancement of the luminal surface seen in the image?", "gold": "mucosal hyperemia", "pred": "air fluid level", "answer_type": "closed", "latency_s": 2.6275588999997126, "n_tokens": 4}
+{"sample_id": "vqarad_test_275", "question": "is there contrast in the patient's small bowel?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.429980199998681, "n_tokens": 2}
+{"sample_id": "vqarad_test_276", "question": "the hyperattenuating ovoid mass is lateral to what structure?", "gold": "ascending colon", "pred": "left lateral to the left kidney", "answer_type": "closed", "latency_s": 2.924687400001858, "n_tokens": 7}
+{"sample_id": "vqarad_test_277", "question": "what do the two small hyperintensities indicate?", "gold": "yes", "pred": "lymph nodes", "answer_type": "closed", "latency_s": 2.524669000002177, "n_tokens": 3}
+{"sample_id": "vqarad_test_278", "question": "is the abdominal aorta within normal size limits?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4304126999995788, "n_tokens": 2}
+{"sample_id": "vqarad_test_279", "question": "is the left lung field more radioopaque than the right side?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4732440000007045, "n_tokens": 2}
+{"sample_id": "vqarad_test_280", "question": "can the patient's encephalon be seen in this image?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4524678999987373, "n_tokens": 2}
+{"sample_id": "vqarad_test_281", "question": "are the clavicles fractured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.730007000001933, "n_tokens": 2}
+{"sample_id": "vqarad_test_282", "question": "which kidney has fluid around it?", "gold": "right", "pred": "left", "answer_type": "closed", "latency_s": 2.919177600000694, "n_tokens": 2}
+{"sample_id": "vqarad_test_283", "question": "is pneumo intestinalis present?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.498550399999658, "n_tokens": 2}
+{"sample_id": "vqarad_test_284", "question": "is this image abnormal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6210086999999476, "n_tokens": 2}
+{"sample_id": "vqarad_test_285", "question": "were both sides affected?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.364664599997923, "n_tokens": 2}
+{"sample_id": "vqarad_test_286", "question": "what is on the anterior wall of the right chest?", "gold": "mediport", "pred": "one lesion", "answer_type": "closed", "latency_s": 2.515241299999616, "n_tokens": 3}
+{"sample_id": "vqarad_test_287", "question": "is there hydronephrosis in the patient's kidneys?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3791979000016, "n_tokens": 2}
+{"sample_id": "vqarad_test_288", "question": "are the kidney present?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3767742999989423, "n_tokens": 2}
+{"sample_id": "vqarad_test_289", "question": "is there an air-fluid level?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4258491000000504, "n_tokens": 2}
+{"sample_id": "vqarad_test_290", "question": "is the left lung field more white?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.503052600000956, "n_tokens": 2}
+{"sample_id": "vqarad_test_291", "question": "is there a chest tube placed?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4473505999994813, "n_tokens": 2}
+{"sample_id": "vqarad_test_292", "question": "is there evidence of pneumoperitoneum?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.506539200003317, "n_tokens": 2}
+{"sample_id": "vqarad_test_293", "question": "is this a contrast-enhanced ct?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.686232600000949, "n_tokens": 2}
+{"sample_id": "vqarad_test_294", "question": "are nodules present in both lungs?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4226209000007657, "n_tokens": 2}
+{"sample_id": "vqarad_test_295", "question": "where is the location of the mass?", "gold": "anterior mediastinum", "pred": "right side of the thoracic cavity", "answer_type": "closed", "latency_s": 2.9309237000015855, "n_tokens": 7}
+{"sample_id": "vqarad_test_296", "question": "are the structures in the pancreas cystic or solid?", "gold": "cystic", "pred": "solid", "answer_type": "closed", "latency_s": 2.74589510000078, "n_tokens": 2}
+{"sample_id": "vqarad_test_297", "question": "is there an air-fluid level?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.3816578000005393, "n_tokens": 2}
+{"sample_id": "vqarad_test_298", "question": "is there free air in the abdomen?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.463242400001036, "n_tokens": 2}
+{"sample_id": "vqarad_test_299", "question": "how large is the mass?", "gold": "5mm", "pred": "5cm", "answer_type": "closed", "latency_s": 2.6243269000005967, "n_tokens": 4}
+{"sample_id": "vqarad_test_300", "question": "are there ekg leads on this patient?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.5705481999975746, "n_tokens": 2}
+{"sample_id": "vqarad_test_301", "question": "is the liver normal?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.404313099999854, "n_tokens": 2}
+{"sample_id": "vqarad_test_302", "question": "is this a normal image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3807645000015327, "n_tokens": 2}
+{"sample_id": "vqarad_test_303", "question": "are the nodules well circumscribed?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.397225400000025, "n_tokens": 2}
+{"sample_id": "vqarad_test_304", "question": "is this a normal image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3688128999965556, "n_tokens": 2}
+{"sample_id": "vqarad_test_305", "question": "is the appendix enlarged?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.8881096999975853, "n_tokens": 2}
+{"sample_id": "vqarad_test_306", "question": "what image plane is this?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.4607249000000593, "n_tokens": 2}
+{"sample_id": "vqarad_test_307", "question": "what modality was used?", "gold": "plain film", "pred": "x-ray", "answer_type": "closed", "latency_s": 2.6025353000004543, "n_tokens": 4}
+{"sample_id": "vqarad_test_308", "question": "is there air present under the diaphragm?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.6680168000020785, "n_tokens": 2}
+{"sample_id": "vqarad_test_309", "question": "is this image normal or abnormal?", "gold": "abnormal", "pred": "abnormal", "answer_type": "closed", "latency_s": 2.416549200002919, "n_tokens": 2}
+{"sample_id": "vqarad_test_310", "question": "what modality was used for this image?", "gold": "mri", "pred": "mr - t2 weighted", "answer_type": "closed", "latency_s": 2.88557839999703, "n_tokens": 7}
+{"sample_id": "vqarad_test_311", "question": "where are the signals most intense?", "gold": "frontal and occipital", "pred": "bilateral", "answer_type": "open", "latency_s": 2.4067142000021704, "n_tokens": 2}
+{"sample_id": "vqarad_test_312", "question": "is this a typical liver?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4283677999992506, "n_tokens": 2}
+{"sample_id": "vqarad_test_313", "question": "where are the infarcts?", "gold": "basal ganglia, cerebellum, cerebral cortex", "pred": "diffuse", "answer_type": "open", "latency_s": 2.4164219000012963, "n_tokens": 2}
+{"sample_id": "vqarad_test_314", "question": "is there a shift of midline structures?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.44881400000304, "n_tokens": 2}
+{"sample_id": "vqarad_test_315", "question": "is there fat stranding?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4686417000011716, "n_tokens": 2}
+{"sample_id": "vqarad_test_316", "question": "the hypointense nature of the hemorrhage signifies what in terms of the timeline?", "gold": "early hemorrhage", "pred": "recent", "answer_type": "closed", "latency_s": 2.513407399997959, "n_tokens": 2}
+{"sample_id": "vqarad_test_317", "question": "is the spleen present?", "gold": "on the patient's left", "pred": "yes", "answer_type": "open", "latency_s": 2.402594899998803, "n_tokens": 2}
+{"sample_id": "vqarad_test_318", "question": "is the left kidney abnormal?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4170421000017086, "n_tokens": 2}
+{"sample_id": "vqarad_test_319", "question": "is there any adenopathy?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4306943000010506, "n_tokens": 2}
+{"sample_id": "vqarad_test_320", "question": "which side of the lungs are hyperinflated?", "gold": "bilateral lungs", "pred": "left", "answer_type": "closed", "latency_s": 2.5165763000004517, "n_tokens": 2}
+{"sample_id": "vqarad_test_321", "question": "are the bronchial airways enlarged?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.6877606000016385, "n_tokens": 2}
+{"sample_id": "vqarad_test_322", "question": "what type of mri modality is used?", "gold": "dwi diffusion weighted", "pred": "t2", "answer_type": "open", "latency_s": 2.550850600000558, "n_tokens": 3}
+{"sample_id": "vqarad_test_323", "question": "describe the lung abnormalities?", "gold": "pulmonary nodules", "pred": "pleural effusion", "answer_type": "closed", "latency_s": 2.6992802000022493, "n_tokens": 5}
+{"sample_id": "vqarad_test_324", "question": "is this a normal image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.552377299998625, "n_tokens": 2}
+{"sample_id": "vqarad_test_325", "question": "is there cortical atrophy?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.8843219000009412, "n_tokens": 2}
+{"sample_id": "vqarad_test_326", "question": "are the hepatic lesions ring enhancing?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4963207000000693, "n_tokens": 2}
+{"sample_id": "vqarad_test_327", "question": "what image modality is used?", "gold": "ct", "pred": "ct", "answer_type": "closed", "latency_s": 2.3981244999995397, "n_tokens": 2}
+{"sample_id": "vqarad_test_328", "question": "are the costophrenic angles preserved?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.487828299999819, "n_tokens": 2}
+{"sample_id": "vqarad_test_329", "question": "is the right diaphragm visualized?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.435250200000155, "n_tokens": 2}
+{"sample_id": "vqarad_test_330", "question": "is the abdominal aorta enlarged?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4449656999968283, "n_tokens": 2}
+{"sample_id": "vqarad_test_331", "question": "is there hilar lymphadenopathy?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3696390999975847, "n_tokens": 2}
+{"sample_id": "vqarad_test_332", "question": "is the gastric bubble shown on the left or right side of the patient?", "gold": "right side", "pred": "right side", "answer_type": "closed", "latency_s": 2.5258572999991884, "n_tokens": 3}
+{"sample_id": "vqarad_test_333", "question": "where is the opacity located?", "gold": "right of the midline, superior to the right hilum", "pred": "right lung base", "answer_type": "open", "latency_s": 2.7339397000032477, "n_tokens": 4}
+{"sample_id": "vqarad_test_334", "question": "is there vascular pathology in this image?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3066493999976956, "n_tokens": 2}
+{"sample_id": "vqarad_test_335", "question": "what abnormalities are seen within the lungs?", "gold": "pulmonary nodules", "pred": "pleural effusion", "answer_type": "closed", "latency_s": 2.144471200001135, "n_tokens": 5}
+{"sample_id": "vqarad_test_336", "question": "is there evidence of rib fracture?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 1.91269640000246, "n_tokens": 2}
+{"sample_id": "vqarad_test_337", "question": "how big is the mass in cm?", "gold": "2.5cm x 1.7cm x 1.6cm", "pred": "10", "answer_type": "open", "latency_s": 2.237140699999145, "n_tokens": 4}
+{"sample_id": "vqarad_test_338", "question": "are pleural opacities located on the left, right, or both sides of the lung?", "gold": "both", "pred": "both sides", "answer_type": "closed", "latency_s": 2.11162499999773, "n_tokens": 3}
+{"sample_id": "vqarad_test_339", "question": "are the pleural opacities bilateral or unilateral?", "gold": "bilateral", "pred": "bilateral", "answer_type": "closed", "latency_s": 2.127912899999501, "n_tokens": 2}
+{"sample_id": "vqarad_test_340", "question": "is the appendix non-enlarged?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.1344391999991785, "n_tokens": 2}
+{"sample_id": "vqarad_test_341", "question": "is the appendix normal in size?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3914635000001, "n_tokens": 2}
+{"sample_id": "vqarad_test_342", "question": "is this patient in a supine position?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.1663227999997616, "n_tokens": 2}
+{"sample_id": "vqarad_test_343", "question": "is the patient lying supine?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.23183280000012, "n_tokens": 2}
+{"sample_id": "vqarad_test_344", "question": "what is the location of the three circular opacities?", "gold": "stomach", "pred": "right lung base", "answer_type": "closed", "latency_s": 2.7082424000000174, "n_tokens": 4}
+{"sample_id": "vqarad_test_345", "question": "where are the three circular opacities located?", "gold": "stomach", "pred": "right lung base", "answer_type": "closed", "latency_s": 3.0207686000030662, "n_tokens": 4}
+{"sample_id": "vqarad_test_346", "question": "what is under the right hemidiaphragm?", "gold": "free air", "pred": "right lung wedge biopsy", "answer_type": "closed", "latency_s": 3.2818369999986317, "n_tokens": 5}
+{"sample_id": "vqarad_test_347", "question": "is this an axial view of the brain?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4342097000007925, "n_tokens": 2}
+{"sample_id": "vqarad_test_348", "question": "does the liver contain at least one hypodensity?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.438086400001339, "n_tokens": 2}
+{"sample_id": "vqarad_test_349", "question": "is there a hypodensity located in the liver?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6598843000028864, "n_tokens": 2}
+{"sample_id": "vqarad_test_350", "question": "was this image taken by x-ray?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.4375137999995786, "n_tokens": 2}
+{"sample_id": "vqarad_test_351", "question": "how is the artifact in this image categorized?", "gold": "motion", "pred": "cortical and subcortical", "answer_type": "closed", "latency_s": 2.981509499997628, "n_tokens": 7}
+{"sample_id": "vqarad_test_352", "question": "what type of artifact is shown in this image?", "gold": "motion", "pred": "cystic", "answer_type": "closed", "latency_s": 2.4090636000000814, "n_tokens": 2}
+{"sample_id": "vqarad_test_353", "question": "is this an axial or saggital view of the brain?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.496376799997961, "n_tokens": 2}
+{"sample_id": "vqarad_test_354", "question": "what cross section of the brain is this image?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.415700499997911, "n_tokens": 2}
+{"sample_id": "vqarad_test_355", "question": "did this patient receive iv contrast?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4269186000019545, "n_tokens": 2}
+{"sample_id": "vqarad_test_356", "question": "was this patient given iv contrast?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3844657000008738, "n_tokens": 2}
+{"sample_id": "vqarad_test_357", "question": "what is the abnormality by the right hemidiaphragm?", "gold": "free air", "pred": "right hemidiaphragm is weak", "answer_type": "closed", "latency_s": 3.0413241000023845, "n_tokens": 8}
+{"sample_id": "vqarad_test_358", "question": "is this a t1 weighted, t2 weighted, or flair image?", "gold": "flair", "pred": "flair", "answer_type": "closed", "latency_s": 2.6851473999995505, "n_tokens": 2}
+{"sample_id": "vqarad_test_359", "question": "what is the imaging modality?", "gold": "mr-flair", "pred": "mr-t2 weighted", "answer_type": "closed", "latency_s": 2.8766795999981696, "n_tokens": 7}
+{"sample_id": "vqarad_test_360", "question": "what are the hyperdense lesions noted at the edges of the aorta?", "gold": "calcified atherosclerosis", "pred": "calcifications", "answer_type": "open", "latency_s": 2.5302023999975063, "n_tokens": 3}
+{"sample_id": "vqarad_test_361", "question": "what are the hyperintensities surrounding the aorta?", "gold": "calcified atherosclerosis", "pred": "calcifications", "answer_type": "open", "latency_s": 2.5102541000014753, "n_tokens": 3}
+{"sample_id": "vqarad_test_362", "question": "are the lungs hyperinflated?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.313799499999732, "n_tokens": 2}
+{"sample_id": "vqarad_test_363", "question": "is there hypoinflation or hyperinflation of the lung", "gold": "hyperinflation", "pred": "hypoinflation", "answer_type": "closed", "latency_s": 2.025058600000193, "n_tokens": 4}
+{"sample_id": "vqarad_test_364", "question": "does the left hemidiaphragm appear flat?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 1.944784700001037, "n_tokens": 2}
+{"sample_id": "vqarad_test_365", "question": "is there flattening of the left hemidiaphragm?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.253407700001844, "n_tokens": 2}
+{"sample_id": "vqarad_test_366", "question": "are the small bubbles of air seen normal or abnormal?", "gold": "abnormal", "pred": "normal", "answer_type": "closed", "latency_s": 2.0689180999979726, "n_tokens": 2}
+{"sample_id": "vqarad_test_367", "question": "the small bubbles of air seen in the lumen are normal or abnormal?", "gold": "abnormal", "pred": "normal", "answer_type": "closed", "latency_s": 2.137518999999884, "n_tokens": 2}
+{"sample_id": "vqarad_test_368", "question": "is this in the posterior anterior plane?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.045767800002068, "n_tokens": 2}
+{"sample_id": "vqarad_test_369", "question": "what is the sequence of this mri?", "gold": "t2-weighted", "pred": "t2 weighted", "answer_type": "closed", "latency_s": 2.250872199998412, "n_tokens": 4}
+{"sample_id": "vqarad_test_370", "question": "what pathology is seen in this image?", "gold": "soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy", "pred": "aorta is enlarged", "answer_type": "open", "latency_s": 2.295457299998816, "n_tokens": 4}
+{"sample_id": "vqarad_test_371", "question": "what is wrong with the patient's scan?", "gold": "soft tissue mass in the region of the terminal ileum with mesenteric lymphadenopathy", "pred": "not enough contrast", "answer_type": "open", "latency_s": 2.7856313999982376, "n_tokens": 4}
+{"sample_id": "vqarad_test_372", "question": "are the sulci abnormal?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.2815839999966556, "n_tokens": 2}
+{"sample_id": "vqarad_test_373", "question": "do the sulci look abnormal in this image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.32164929999999, "n_tokens": 2}
+{"sample_id": "vqarad_test_374", "question": "the image probably had what incidental finding?", "gold": "cavum vergae", "pred": "infarct", "answer_type": "closed", "latency_s": 2.5375175999979547, "n_tokens": 3}
+{"sample_id": "vqarad_test_375", "question": "what was probably found incidentally on this image?", "gold": "cavum vergae", "pred": "hyperintensity of the left basal ganglia", "answer_type": "closed", "latency_s": 3.1200532000002568, "n_tokens": 9}
+{"sample_id": "vqarad_test_376", "question": "is this a ct or an mri?", "gold": "mri", "pred": "mri", "answer_type": "closed", "latency_s": 2.607314500000939, "n_tokens": 3}
+{"sample_id": "vqarad_test_377", "question": "was a ct or mri used to take the above image?", "gold": "mri", "pred": "mri", "answer_type": "closed", "latency_s": 2.575142899997445, "n_tokens": 3}
+{"sample_id": "vqarad_test_378", "question": "this image is taken in what plane?", "gold": "axial", "pred": "axial", "answer_type": "closed", "latency_s": 2.402268900001218, "n_tokens": 2}
+{"sample_id": "vqarad_test_379", "question": "how would you describe the spleen abnormality", "gold": "hypodense lesion", "pred": "isointense", "answer_type": "closed", "latency_s": 2.6118948000003, "n_tokens": 4}
+{"sample_id": "vqarad_test_380", "question": "are the ventricles an abnormal size?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3410891000021365, "n_tokens": 2}
+{"sample_id": "vqarad_test_381", "question": "is the size of the ventricles abnormal?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.5014250999993237, "n_tokens": 2}
+{"sample_id": "vqarad_test_382", "question": "is there any tracheal deviation present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.475797600000078, "n_tokens": 2}
+{"sample_id": "vqarad_test_383", "question": "is the trachea deviated in this image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.571255699996982, "n_tokens": 2}
+{"sample_id": "vqarad_test_384", "question": "this image is consistent with what condition?", "gold": "appendicitis", "pred": "appendicitis", "answer_type": "closed", "latency_s": 2.7735450999971363, "n_tokens": 4}
+{"sample_id": "vqarad_test_385", "question": "what condition does the patient have?", "gold": "appendicitis", "pred": "appendicitis", "answer_type": "closed", "latency_s": 2.5853588999998465, "n_tokens": 4}
+{"sample_id": "vqarad_test_386", "question": "where is there obstruction present?", "gold": "proximal aspect of the appendix", "pred": "pancreas", "answer_type": "open", "latency_s": 2.362745000002178, "n_tokens": 2}
+{"sample_id": "vqarad_test_387", "question": "where is obstruction present, if any?", "gold": "proximal aspect of the appendix", "pred": "right colon", "answer_type": "open", "latency_s": 2.500324599997839, "n_tokens": 3}
+{"sample_id": "vqarad_test_388", "question": "is the gi tract is highlighted by contrast?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4781173000010313, "n_tokens": 2}
+{"sample_id": "vqarad_test_389", "question": "do you see cardiomegaly?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.4536312999989605, "n_tokens": 2}
+{"sample_id": "vqarad_test_390", "question": "what is abnormal about the spleen?", "gold": "hypodense lesion", "pred": "non-functioning", "answer_type": "closed", "latency_s": 2.634032300000399, "n_tokens": 4}
+{"sample_id": "vqarad_test_391", "question": "is there cardiomegaly present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.40903199999957, "n_tokens": 2}
+{"sample_id": "vqarad_test_392", "question": "is the image of the gastrointestinal system?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4096797999991395, "n_tokens": 2}
+{"sample_id": "vqarad_test_393", "question": "which plane is this image taken?", "gold": "pa", "pred": "pa", "answer_type": "closed", "latency_s": 2.397244199997658, "n_tokens": 2}
+{"sample_id": "vqarad_test_394", "question": "are there multiple or just 1 metastatic focus?", "gold": "one", "pred": "just 1", "answer_type": "closed", "latency_s": 2.6767762999988918, "n_tokens": 4}
+{"sample_id": "vqarad_test_395", "question": "how many lesions are in the spleen?", "gold": "one", "pred": "1", "answer_type": "closed", "latency_s": 2.5323366000011447, "n_tokens": 3}
+{"sample_id": "vqarad_test_396", "question": "is there cardiomyopathy?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.664351600000373, "n_tokens": 2}
+{"sample_id": "vqarad_test_397", "question": "what is abnormal about the pancreas?", "gold": "enlarged", "pred": "fatty infiltration", "answer_type": "closed", "latency_s": 2.5835219000000507, "n_tokens": 3}
+{"sample_id": "vqarad_test_398", "question": "why is the pancreas abnormal?", "gold": "enlarged", "pred": "fatty infiltration", "answer_type": "closed", "latency_s": 2.440555700002733, "n_tokens": 3}
+{"sample_id": "vqarad_test_399", "question": "what abnormalities are in the lung apices?", "gold": "nodular opacities", "pred": "nodules", "answer_type": "closed", "latency_s": 2.442469900001015, "n_tokens": 2}
+{"sample_id": "vqarad_test_400", "question": "what is seen in the lung apices?", "gold": "nodular opacities", "pred": "nodules", "answer_type": "closed", "latency_s": 2.4959249999992608, "n_tokens": 2}
+{"sample_id": "vqarad_test_401", "question": "are the lungs normal?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.538811500002339, "n_tokens": 2}
+{"sample_id": "vqarad_test_402", "question": "is the image study normal?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.3737572000027285, "n_tokens": 2}
+{"sample_id": "vqarad_test_403", "question": "how would you describe the abnormalities", "gold": "ring-enhancing lesions", "pred": "cystic", "answer_type": "open", "latency_s": 2.4212281000000075, "n_tokens": 2}
+{"sample_id": "vqarad_test_404", "question": "are the lesions ring-enhancing?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.3788429999985965, "n_tokens": 2}
+{"sample_id": "vqarad_test_405", "question": "what lobe is the lesion located in?", "gold": "right temporal lobe", "pred": "left temporal lobe", "answer_type": "open", "latency_s": 2.6954294000024674, "n_tokens": 4}
+{"sample_id": "vqarad_test_406", "question": "where is the abnormality located?", "gold": "right temporal lobe", "pred": "left temporal lobe", "answer_type": "open", "latency_s": 2.5602164000010816, "n_tokens": 4}
+{"sample_id": "vqarad_test_407", "question": "are >12 ribs present in the image?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3885340000015276, "n_tokens": 2}
+{"sample_id": "vqarad_test_408", "question": "how would you describe the aortopulmonary window?", "gold": "middle mogul", "pred": "annular", "answer_type": "closed", "latency_s": 2.724086599999282, "n_tokens": 3}
+{"sample_id": "vqarad_test_409", "question": "what characteristic finding do you see in the aortopulmonary window?", "gold": "middle mogul", "pred": "prominence of the left heart silhouette", "answer_type": "closed", "latency_s": 2.8900100999999268, "n_tokens": 7}
+{"sample_id": "vqarad_test_410", "question": "which sign do you see in the aortopulmonary window in this image?", "gold": "middle mogul", "pred": "prominence of the left heart", "answer_type": "closed", "latency_s": 2.8667108999979973, "n_tokens": 6}
+{"sample_id": "vqarad_test_411", "question": "where is the diffuse pleural thickening?", "gold": "right lung", "pred": "right lung", "answer_type": "closed", "latency_s": 2.550903399998788, "n_tokens": 3}
+{"sample_id": "vqarad_test_412", "question": "which lung is abnormal?", "gold": "right lung", "pred": "right", "answer_type": "closed", "latency_s": 2.4216137000003073, "n_tokens": 2}
+{"sample_id": "vqarad_test_413", "question": "is the mass calcified?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.6071351999999024, "n_tokens": 2}
+{"sample_id": "vqarad_test_414", "question": "does this look like a healthy liver?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.3911698999982036, "n_tokens": 2}
+{"sample_id": "vqarad_test_415", "question": "is the liver normal?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.4476790000007895, "n_tokens": 2}
+{"sample_id": "vqarad_test_416", "question": "is this a normal x ray?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.567518200001359, "n_tokens": 2}
+{"sample_id": "vqarad_test_417", "question": "is the right hemidiaphragm normal?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.456243100001302, "n_tokens": 2}
+{"sample_id": "vqarad_test_418", "question": "does this represent adequate inspiratory effort?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4229389000029187, "n_tokens": 2}
+{"sample_id": "vqarad_test_419", "question": "what kind of image is this?", "gold": "x-ray", "pred": "xray plain film", "answer_type": "closed", "latency_s": 2.717851100002008, "n_tokens": 5}
+{"sample_id": "vqarad_test_420", "question": "is this in a coronal plane?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.5998042000028363, "n_tokens": 2}
+{"sample_id": "vqarad_test_421", "question": "is the surrounding phlegmon normal?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.440300300000672, "n_tokens": 2}
+{"sample_id": "vqarad_test_422", "question": "is the fat surrounding the pancreas normal?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.3991014000021096, "n_tokens": 2}
+{"sample_id": "vqarad_test_423", "question": "are lung markings present in the entire thoracic cavity?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.4168305000021064, "n_tokens": 2}
+{"sample_id": "vqarad_test_424", "question": "is there a pneumothorax present?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.412378599998192, "n_tokens": 2}
+{"sample_id": "vqarad_test_425", "question": "is there more than one organ system present in the image?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.5311559999972815, "n_tokens": 2}
+{"sample_id": "vqarad_test_426", "question": "how many instances of intussusception are in the image?", "gold": "one", "pred": "2", "answer_type": "closed", "latency_s": 2.9130121000016516, "n_tokens": 3}
+{"sample_id": "vqarad_test_427", "question": "is there more than one intussusception present?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.6160978999978397, "n_tokens": 2}
+{"sample_id": "vqarad_test_428", "question": "which side is more clearly visualized?", "gold": "left", "pred": "left", "answer_type": "closed", "latency_s": 2.6453317000014067, "n_tokens": 2}
+{"sample_id": "vqarad_test_429", "question": "is there a rib fracture?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.279211299999588, "n_tokens": 2}
+{"sample_id": "vqarad_test_430", "question": "which lung is clearer?", "gold": "left", "pred": "right", "answer_type": "closed", "latency_s": 2.190824400000565, "n_tokens": 2}
+{"sample_id": "vqarad_test_431", "question": "is the diaphragm clearly visualized on both sides of the thorax?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.202026700000715, "n_tokens": 2}
+{"sample_id": "vqarad_test_432", "question": "is the diaphragm obscured?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.2211070000012114, "n_tokens": 2}
+{"sample_id": "vqarad_test_433", "question": "is the heart wider than more than half the width of the thorax?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.428541799999948, "n_tokens": 2}
+{"sample_id": "vqarad_test_434", "question": "how wide is the heart compared to the thorax?", "gold": "it is less than half the width of the thorax", "pred": "7cm", "answer_type": "open", "latency_s": 2.6061542999996163, "n_tokens": 4}
+{"sample_id": "vqarad_test_435", "question": "is there evidence of subdiaphragmatic free air on the left?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.217235799998889, "n_tokens": 2}
+{"sample_id": "vqarad_test_436", "question": "is the free air under the left hemidiaphragm pathologic?", "gold": "no", "pred": "yes", "answer_type": "closed", "latency_s": 2.3083510999967984, "n_tokens": 2}
+{"sample_id": "vqarad_test_437", "question": "is the gallbladder present?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.298083300000144, "n_tokens": 2}
+{"sample_id": "vqarad_test_438", "question": "what is the dense mass visualized in the liver?", "gold": "blood vessel", "pred": "hepatic artery head", "answer_type": "closed", "latency_s": 2.374216100000922, "n_tokens": 4}
+{"sample_id": "vqarad_test_439", "question": "where is free air trapped subcutaneously in this image?", "gold": "above the clavicles bilaterally", "pred": "right subclavian vein", "answer_type": "open", "latency_s": 2.582657700000709, "n_tokens": 6}
+{"sample_id": "vqarad_test_440", "question": "is there evidence of any fractures of the ribs?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.212037199999031, "n_tokens": 2}
+{"sample_id": "vqarad_test_441", "question": "is there free air in the supraclavicular fossae?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.2681580999997095, "n_tokens": 2}
+{"sample_id": "vqarad_test_442", "question": "where is the ascending colon?", "gold": "posterior to the appendix", "pred": "left side", "answer_type": "open", "latency_s": 2.347146900003281, "n_tokens": 3}
+{"sample_id": "vqarad_test_443", "question": "what structure lies directly posterior to the appendix in this image?", "gold": "psoas muscle", "pred": "large bowel", "answer_type": "closed", "latency_s": 2.3560417000007874, "n_tokens": 3}
+{"sample_id": "vqarad_test_444", "question": "are the borders of the heart clearly visualized?", "gold": "yes", "pred": "yes", "answer_type": "closed", "latency_s": 2.2180270999997447, "n_tokens": 2}
+{"sample_id": "vqarad_test_445", "question": "where is the subcutaneous air collection?", "gold": "on the right shoulder.", "pred": "right sided pleural space", "answer_type": "open", "latency_s": 2.5801046999986283, "n_tokens": 6}
+{"sample_id": "vqarad_test_446", "question": "is there subcutaneous air present in the right neck?", "gold": "yes", "pred": "no", "answer_type": "closed", "latency_s": 2.406065499999386, "n_tokens": 2}
+{"sample_id": "vqarad_test_447", "question": "is this image taken above the diaphragm?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.2683732000004966, "n_tokens": 2}
+{"sample_id": "vqarad_test_448", "question": "what is in the left apex?", "gold": "a bullous lesion", "pred": "lung nodules", "answer_type": "open", "latency_s": 2.3177265000012994, "n_tokens": 3}
+{"sample_id": "vqarad_test_449", "question": "is a pneumothorax present in the left apex?", "gold": "no", "pred": "no", "answer_type": "closed", "latency_s": 2.2270022000011522, "n_tokens": 2}
+{"sample_id": "vqarad_test_450", "question": "where is the lesion located?", "gold": "anterior mediastinum", "pred": "right lung hilum", "answer_type": "closed", "latency_s": 2.5750769000005675, "n_tokens": 6}
